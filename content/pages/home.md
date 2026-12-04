@@ -19,10 +19,10 @@ llm_citation_note: ""
 hero_image:  
 ---
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 2-col -->
 ## [Experienced tax and accounting guidance for businesses and generations of families](/contact)
 
-A small, experienced Oklahoma City CPA firm helping business owners, individuals, trusts, and estates navigate complex tax and accounting decisions—with personal attention and relationships built to last.
+A small, experienced Oklahoma City CPA firm helping business owners, individuals, trusts, and estates navigate complex tax and accounting decisions, with personal attention and relationships built to last.
 
 [Discuss Your Needs](/contact)
 
@@ -58,13 +58,15 @@ Estate planning and trust tax services for high-net-worth individuals and famili
 
 Tax preparation and strategic planning to maximize tax savings for individuals and families.
 
-### Trusted accounting and advisory expertise in the Oklahoma City metro
+<!-- block: content-prose -->
+## Trusted accounting and advisory expertise in the Oklahoma City metro
 
 Since 1990, T.C. Burgin, CPA has partnered with businesses, individuals and families in the OKC area to help them navigate their financial journeys with confidence. Whether you own an oilfield service business, law firm, construction business, professional service business, or you’re protecting your family’s wealth, our team combines deep industry knowledge with a personalized approach to ensure that every client gets the strategic financial guidance they need to succeed.
 
 We believe a rising tide raises all ships. More than just accountants, we’re trusted partners who take the time to understand your unique goals and challenges. With client relationships at the top of our priority list, we invest in each client as though they are our family. From accounting and advisory services to estate planning and trust tax services, we’re committed to delivering solutions that cultivate long-term success.
 
-### **Accounting professionals who speak your language.**
+<!-- block: industry-cards | variant: 3-col | theme: ink -->
+## **Accounting professionals who speak your language.**
 
 Our team has specialized experience with these niches:
 
