@@ -1,4 +1,4 @@
-<!-- Fonts:  · body-sha256:f48f50f5888ae0c2e3f4ccde99100d2e6bff317b167c118f70a3ddb04160fb1b -->
+<!-- Fonts:  · body-sha256:f3f8a0baf2c1a4f79934023019544a066cfbb961641a814beae88f7858e3acd8 -->
 ---
 version: alpha
 name: "T.C. Burgin, CPA, PC"
@@ -85,11 +85,15 @@ components:
 
 ## Overview
 
-T.C. Burgin, CPA, PC in Oklahoma City, OK founded 1990 should feel measured, trustworthy, and clear.
+T.C. Burgin, CPA, PC in Oklahoma City, OK founded 1990 should feel measured, trustworthy, and clear. A trusted, experienced financial partner: approachable, attentive and dependable, more than just accountants.
 
 Visual direction is classic: restrained typography, sturdy structure, considered detailing.
 
 ## Voice & Tone
+
+**Tone:** Trusted, personal, knowledgeable, reassuring, collaborative.
+
+**Current voice:** Warm, reassuring, professional and partnership-oriented, with plain-language explanations..
 
 **In their words:** "We believe a rising tide raises all ships. More than just accountants, we’re trusted partners who take the time to understand your unique goals and challenges."
 

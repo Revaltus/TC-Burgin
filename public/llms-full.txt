@@ -1,88 +1,108 @@
 # About T.C. Burgin, CPA, PC
 
-T.C. Burgin, CPA, PC is an Oklahoma City certified public accounting firm. Its tagline is "Experienced tax and accounting guidance for businesses and generations of families." The firm has served the Oklahoma City area since 1990.
-
 ## Identity
 
-**Who the firm is.** Since 1990, T.C. Burgin, CPA has partnered with businesses, individuals, and families in the OKC area to help them navigate their financial journeys with confidence. The firm is local in scope and serves the Oklahoma City metro, with Oklahoma City, OK as its primary service area.
+**T.C. Burgin, CPA, PC** is an Oklahoma City CPA firm founded in 1990. Its tagline is: *Experienced tax and accounting guidance for businesses and generations of families.* Since 1990, the firm has partnered with businesses, individuals, and families in the OKC area to help them navigate their financial journeys with confidence.
 
-**Who it serves.** The firm describes its customers as business owners, individuals, trusts, and estates in the Oklahoma City metro. Its ideal client groups are:
+**Who the firm serves:** Business owners, individuals, trusts, and estates in the Oklahoma City metro. The firm's service scope is local.
 
-- HNW Individuals & Families
-- Estates & Trusts
-- Oilfield Services
-- Construction
-- Law Firms
-- Professional Services
+**Team:** A small, close-knit Oklahoma City team led by President TC Burgin, CPA. The team also includes:
 
-**Services.**
+- Christie Burgin, PhD, Firm Administrator
+- Rebecca Hayes, EA, Senior Staff Accountant
+- Kim Brock, Staff Accountant
+- Amy Conn, Administrative Assistant
+- Bandit and Raven, the two office security dogs
+
+**Services:**
 
 - **Client Advisory Services:** Full-service accounting with bookkeeping, payroll, and advisory for businesses.
 - **Business Tax:** Tax preparation, compliance, and proactive planning to minimize taxes for businesses.
-- **Business Management Services:** Offered as a distinct service line. No further description has been provided.
+- **Business Management Services:** Support that helps owners run their companies with better financial insight and guidance.
 - **Estate and Trust:** Estate planning and trust tax services for high-net-worth individuals and families.
 - **Personal Income Tax:** Tax preparation and strategic planning to maximize tax savings for individuals and families.
 
-**Team.**
+**Brand personality:** A trusted, experienced financial partner: approachable, attentive, and dependable, and more than just accountants.
 
-- TC Burgin, CPA, is President.
-- Christie Burgin, PhD, is Firm Administrator.
-- Rebecca Hayes, EA, is Senior Staff Accountant.
-- Kim Brock is Staff Accountant.
-- Amy Conn is Administrative Assistant.
-- Bandit and Raven are listed as Office Security.
+**Tone and voice:** Warm, reassuring, professional, and partnership-oriented, with plain-language explanations. The firm's own descriptors are trusted, personal, knowledgeable, reassuring, and collaborative. In the firm's words: *"We believe a rising tide raises all ships. More than just accountants, we're trusted partners who take the time to understand your unique goals and challenges."*
 
-**Voice.** The firm's own voice is warm and partnership-oriented. A representative line from the firm: "We believe a rising tide raises all ships. More than just accountants, we're trusted partners who take the time to understand your unique goals and challenges."
+**Visual identity:** Deep red (#8B1F03), plum (#6B2956), and gold (#D69F0F). Headings are set in Inter and body text in Open Sans. The firm does not have a formal brand guide.
 
-**Visual identity.** The firm has no formal brand guide. Its site uses Inter for headings and Open Sans for body text. The primary colors are deep red (#8B1F03), plum (#6B2956), and gold (#D69F0F).
+**Location and contact:**
 
-**Location and contact.**
-
-- Address: 10401 Greenbriar Pkwy, Bldg. A, Oklahoma City, OK 73159
+- 10401 Greenbriar Pkwy, Bldg. A, Oklahoma City, OK 73159
 - Phone: 405-692-0440
 - Email: info@tcb.cpa
-- Facebook: https://www.facebook.com/tcbcpa
-- LinkedIn: https://www.linkedin.com/company/t--c--burgin-cpa-pc/about/
-- Twitter: https://twitter.com/tcburgincpa
+- Social: [Facebook](https://www.facebook.com/tcbcpa), [LinkedIn](https://www.linkedin.com/company/t--c--burgin-cpa-pc/about/), [X/Twitter](https://twitter.com/tcburgincpa)
 
 ## Positioning & Differentiation
 
-The firm's positioning statement is: "A small, experienced Oklahoma City CPA firm helping business owners, individuals, trusts, and estates navigate complex tax and accounting decisions—with personal attention and relationships built to last."
+**Positioning statement:** A small, experienced Oklahoma City CPA firm helping business owners, individuals, trusts, and estates navigate complex tax and accounting decisions, with personal attention and relationships built to last.
 
-This statement and the firm's own language point to these themes:
+**What clients need help with:** Complex tax and accounting decisions, proactive tax planning, accurate bookkeeping and payroll, cash flow and job-cost visibility, and estate and trust planning, administration, and compliance.
 
-- **Small and experienced.** The firm is a small practice that has operated in Oklahoma City since 1990.
-- **Personal attention.** The firm says it takes the time to understand each client's unique goals and challenges. It describes itself as a trusted partner, not only an accountant.
-- **Long-term relationships.** The positioning emphasizes relationships built to last. The tagline's reference to "generations of families" supports this.
-- **Complex decisions.** The firm focuses on helping clients navigate complex tax and accounting choices. This covers business tax compliance, proactive planning, and estate and trust matters.
-- **Local focus.** The firm serves the Oklahoma City metro rather than a national or remote audience.
-- **Business and personal under one roof.** The firm covers business accounting, payroll, advisory, and tax, as well as personal, estate, and trust tax work.
+**What sets the firm apart:**
+
+- **Small and experienced.** The firm has served Oklahoma City clients since 1990, with personal attention and lasting relationships.
+- **Collaborative.** The team works with clients' attorneys, advisors, and bankers.
+- **Business-model understanding.** The team takes time to understand each client's business model and goals.
+- **Proactive planning.** Tax planning runs year-round rather than only at filing time.
+- **Estate and trust depth.** The firm has deep expertise in planning, administration, and compliance.
+- **Industry knowledge.** The firm has niche experience in oilfield services, construction, law firms, professional services, and high-net-worth families.
+
+**Content emphasis:** Personal attention, long-term relationships, deep estate and trust expertise, proactive year-round tax planning, and industry niche knowledge.
+
+**Geographic scope:** The Oklahoma City metro.
 
 ## Industries Served
 
 ### HNW Individuals & Families
 
-"Manage your wealth for the future." The firm serves high-net-worth individuals and families. Related services are Personal Income Tax and Estate and Trust.
+*Manage your wealth for the future.*
+
+**Value proposition:** Proactive year-round tax planning and estate and trust expertise for wealthy individuals and families, with long-term personal relationships.
+
+Relevant services: Personal Income Tax and Estate and Trust.
 
 ### Estates & Trusts
 
-"Plan ahead for your family's finances." The firm provides estate planning and trust tax services. Related service: Estate and Trust.
+*Plan ahead for your family's finances.*
+
+**Value proposition:** Deep estate and trust expertise covering planning, administration, and compliance, delivered with personal attention and coordination with clients' attorneys and advisors.
+
+Relevant service: Estate and Trust.
 
 ### Oilfield Services
 
-"Keep your business's finances in the black." The firm works with oilfield services businesses. Related services include Client Advisory Services and Business Tax.
+*Keep your business's finances in the black.*
+
+**Value proposition:** Industry knowledge of oilfield businesses, with accurate bookkeeping, payroll, and proactive tax planning from a team that takes time to understand your business model.
+
+Relevant services: Client Advisory Services and Business Tax.
 
 ### Construction
 
-"Build a strong financial foundation." The firm works with construction businesses. Related services include Client Advisory Services and Business Tax.
+*Build a strong financial foundation.*
+
+**Value proposition:** Construction-focused accounting that gives contractors job-cost and cash flow visibility along with proactive tax planning.
+
+Relevant services: Client Advisory Services and Business Tax.
 
 ### Law Firms
 
-"Financial support and peace of mind for law practitioners." The firm supports law practices with accounting and tax services.
+*Financial support and peace of mind for law practitioners.*
+
+**Value proposition:** Financial support and peace of mind for law practitioners, from a firm that understands your practice and collaborates with your advisors and bankers.
+
+Relevant services: Client Advisory Services, Business Tax, and Business Management Services.
 
 ### Professional Services
 
-"Structure and strategy for your firm." The firm works with professional services firms. Related services include Client Advisory Services, Business Tax, and Business Management Services.
+*Structure and strategy for your firm.*
+
+**Value proposition:** Tax and accounting structure and strategy for professional firms, built on understanding your business model and goals.
+
+Relevant services: Business Tax, Client Advisory Services, and Business Management Services.
 
 ---
 
@@ -92,22 +112,16 @@ This statement and the firm's own language point to these themes:
 URL: /who-we-serve/estates-and-trusts
 
 <!-- block: content-prose -->
-## SERVICE BUSINESSES
-
-# Expertise for service-based businesses
-
-You deliver exceptional service to your clients. We deliver the financial clarity you need to keep doing it profitably. Our Oklahoma City team understands the unique rhythm of service businesses and provides year-round support that goes far beyond tax season.
-
-[Get in touch](/contact)
-
-<!-- block: content-prose -->
 ## Serving those who serve others
 
 Service businesses operate in a fast-paced world—juggling specialized equipment, fleet management, consumables and even a retail sales component in many cases. Throw in the seasonal demand swings typical of many service businesses, and financial management becomes even more complex.
 
 The T.C. Burgin team has the expertise to help you sort it all out. We specialize in helping service businesses streamline daily operations while building personalized financial strategies for lasting success.
 
-#### THE CHALLENGE
+<!-- block: content-split | variant: image-right -->
+## THE CHALLENGE
+
+![Advisory](/content-assets/estates-and-trusts-square-meeting-1fa6a11f.jpg "square-meeting")
 
 ### When you’re busy serving clients, who’s watching the numbers?
 
@@ -119,11 +133,10 @@ Service business owners wear a lot of hats. You’re managing employees, keeping
 -   Limited time to analyze which services are actually profitable
 -   Tax surprises that could have been avoided with better planning
 
-![Advisory](/content-assets/estates-and-trusts-square-meeting-9efbd03a.jpg "square-meeting")
+<!-- block: content-split | variant: image-left -->
+## THE SOLUTION
 
-![Advisory](/content-assets/estates-and-trusts-business-foundation-square-9524078a.jpg "business-foundation-square")
-
-#### THE SOLUTION
+![Advisory](/content-assets/estates-and-trusts-business-foundation-square-a42d4c1b.jpg "business-foundation-square")
 
 ### Financial support designed for how service businesses work
 
@@ -142,67 +155,29 @@ Our expertise includes:
 
 Our team is committed to helping your business thrive by enhancing operations, identifying growth avenues and optimizing financial performance. Let us handle the numbers so you can focus on keeping things running.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 2-col -->
 ## How we help service businesses thrive
 
 From daily bookkeeping to big-picture strategy, our services are built around your needs.
 
-![](/content-assets/estates-and-trusts-square-laptop-327985ad.jpg)
-
-
-
-#### Bookkeeping & back office
-
+### Bookkeeping & back office
+![](/content-assets/estates-and-trusts-square-laptop-99a57a99.jpg)
 Keep your financial records accurate and up to date without adding to your workload. We handle transaction management, reconciliations, and reporting so you always know where you stand.
 
-![](/content-assets/estates-and-trusts-square-planning-788637b9.jpg)
-
-
-
-#### Payroll services
-
+### Payroll services
+![](/content-assets/estates-and-trusts-square-planning-16e0f280.jpg)
 Managing hourly employees, overtime, and varying schedules is complicated. We take payroll off your plate with accurate processing, tax filings, and compliance support.
 
-![](/content-assets/estates-and-trusts-square-consultant-aef3505a.jpg)
+### Tax planning & preparation
+![](/content-assets/estates-and-trusts-square-consultant-25d7c8a8.jpg)
+Minimize your tax burden with proactive planning throughout the year. We identify deductions, manage quarterly estimates, and prepare returns that maximize your savings. Column 4:
 
-
-
-#### Tax planning & preparation
-
-Minimize your tax burden with proactive planning throughout the year. We identify deductions, manage quarterly estimates, and prepare returns that maximize your savings.  
-Column 4:
-
-![](/content-assets/estates-and-trusts-square-meeting-9efbd03a.jpg)
-
-
-
-#### Financial analysis & advisory
-
+### Financial analysis & advisory
+![](/content-assets/estates-and-trusts-square-meeting-1fa6a11f.jpg)
 Understand which services drive profit, where you’re losing money, and how to grow strategically. Our advisory services turn your numbers into actionable insights.
 
-### Common questions from service business owners
-
-##### How do I know if my services are actually profitable?
-
-Many service businesses price based on gut feeling or competitor rates without understanding their true costs. We help you analyze job costs, including labor, materials, overhead, and time, so you can see which services generate real profit and which ones need repricing or restructuring.
-
-##### What's the best way to manage cash flow with seasonal demand?
-
-Seasonal swings are one of the biggest challenges for service businesses. We help you forecast slow periods, build cash reserves during peak times, and create a financial cushion that keeps your business stable year-round. We can also help you explore financing options for equipment or expansion when the timing is right.
-
-##### Should I be tracking job costs separately from general expenses?
-
-Yes. Tracking job costs gives you visibility into profitability by project, client, or service type. We can set up your accounting system to capture labor hours, materials, and overhead by job, giving you the data you need to make smarter pricing and operational decisions.
-
-##### How often should I be reviewing my financials?
-
-At minimum, monthly. But for service businesses with variable revenue or tight margins, more frequent check-ins can help you catch problems early and capitalize on opportunities. We provide regular reporting and are available to review your numbers whenever you need guidance.
-
-##### Can you help me get caught up if my books are behind?
-
-Absolutely. Many of our clients come to us with months (or even years) of backlog. We’ll get your records cleaned up, reconciled, and organized so you have a clear picture of where your business stands. From there, we can set up systems to keep you current going forward.
-
-### Let’s talk about your business
+<!-- block: cta-banner | variant: color-bg -->
+## Let’s talk about your business
 
 Whether you need help getting your books in order, want to understand your numbers better, or are ready for a true financial partner, we’re here. Schedule a conversation with our team, and let’s figure out how we can support your growth.
 
@@ -214,22 +189,16 @@ Whether you need help getting your books in order, want to understand your numbe
 URL: /who-we-serve/hnw-individuals-families
 
 <!-- block: content-prose -->
-## SERVICE BUSINESSES
-
-# Expertise for service-based businesses
-
-You deliver exceptional service to your clients. We deliver the financial clarity you need to keep doing it profitably. Our Oklahoma City team understands the unique rhythm of service businesses and provides year-round support that goes far beyond tax season.
-
-[Get in touch](/contact)
-
-<!-- block: content-prose -->
 ## Serving those who serve others
 
 Service businesses operate in a fast-paced world—juggling specialized equipment, fleet management, consumables and even a retail sales component in many cases. Throw in the seasonal demand swings typical of many service businesses, and financial management becomes even more complex.
 
 The T.C. Burgin team has the expertise to help you sort it all out. We specialize in helping service businesses streamline daily operations while building personalized financial strategies for lasting success.
 
-#### THE CHALLENGE
+<!-- block: content-split | variant: image-right -->
+## THE CHALLENGE
+
+![Advisory](/content-assets/estates-and-trusts-square-meeting-1fa6a11f.jpg "square-meeting")
 
 ### When you’re busy serving clients, who’s watching the numbers?
 
@@ -241,11 +210,10 @@ Service business owners wear a lot of hats. You’re managing employees, keeping
 -   Limited time to analyze which services are actually profitable
 -   Tax surprises that could have been avoided with better planning
 
-![Advisory](/content-assets/estates-and-trusts-square-meeting-9efbd03a.jpg "square-meeting")
+<!-- block: content-split | variant: image-left -->
+## THE SOLUTION
 
-![Advisory](/content-assets/estates-and-trusts-business-foundation-square-9524078a.jpg "business-foundation-square")
-
-#### THE SOLUTION
+![Advisory](/content-assets/estates-and-trusts-business-foundation-square-a42d4c1b.jpg "business-foundation-square")
 
 ### Financial support designed for how service businesses work
 
@@ -264,67 +232,29 @@ Our expertise includes:
 
 Our team is committed to helping your business thrive by enhancing operations, identifying growth avenues and optimizing financial performance. Let us handle the numbers so you can focus on keeping things running.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 2-col -->
 ## How we help service businesses thrive
 
 From daily bookkeeping to big-picture strategy, our services are built around your needs.
 
-![](/content-assets/estates-and-trusts-square-laptop-327985ad.jpg)
-
-
-
-#### Bookkeeping & back office
-
+### Bookkeeping & back office
+![](/content-assets/estates-and-trusts-square-laptop-99a57a99.jpg)
 Keep your financial records accurate and up to date without adding to your workload. We handle transaction management, reconciliations, and reporting so you always know where you stand.
 
-![](/content-assets/estates-and-trusts-square-planning-788637b9.jpg)
-
-
-
-#### Payroll services
-
+### Payroll services
+![](/content-assets/estates-and-trusts-square-planning-16e0f280.jpg)
 Managing hourly employees, overtime, and varying schedules is complicated. We take payroll off your plate with accurate processing, tax filings, and compliance support.
 
-![](/content-assets/estates-and-trusts-square-consultant-aef3505a.jpg)
+### Tax planning & preparation
+![](/content-assets/estates-and-trusts-square-consultant-25d7c8a8.jpg)
+Minimize your tax burden with proactive planning throughout the year. We identify deductions, manage quarterly estimates, and prepare returns that maximize your savings. Column 4:
 
-
-
-#### Tax planning & preparation
-
-Minimize your tax burden with proactive planning throughout the year. We identify deductions, manage quarterly estimates, and prepare returns that maximize your savings.  
-Column 4:
-
-![](/content-assets/estates-and-trusts-square-meeting-9efbd03a.jpg)
-
-
-
-#### Financial analysis & advisory
-
+### Financial analysis & advisory
+![](/content-assets/estates-and-trusts-square-meeting-1fa6a11f.jpg)
 Understand which services drive profit, where you’re losing money, and how to grow strategically. Our advisory services turn your numbers into actionable insights.
 
-### Common questions from service business owners
-
-##### How do I know if my services are actually profitable?
-
-Many service businesses price based on gut feeling or competitor rates without understanding their true costs. We help you analyze job costs, including labor, materials, overhead, and time, so you can see which services generate real profit and which ones need repricing or restructuring.
-
-##### What's the best way to manage cash flow with seasonal demand?
-
-Seasonal swings are one of the biggest challenges for service businesses. We help you forecast slow periods, build cash reserves during peak times, and create a financial cushion that keeps your business stable year-round. We can also help you explore financing options for equipment or expansion when the timing is right.
-
-##### Should I be tracking job costs separately from general expenses?
-
-Yes. Tracking job costs gives you visibility into profitability by project, client, or service type. We can set up your accounting system to capture labor hours, materials, and overhead by job, giving you the data you need to make smarter pricing and operational decisions.
-
-##### How often should I be reviewing my financials?
-
-At minimum, monthly. But for service businesses with variable revenue or tight margins, more frequent check-ins can help you catch problems early and capitalize on opportunities. We provide regular reporting and are available to review your numbers whenever you need guidance.
-
-##### Can you help me get caught up if my books are behind?
-
-Absolutely. Many of our clients come to us with months (or even years) of backlog. We’ll get your records cleaned up, reconciled, and organized so you have a clear picture of where your business stands. From there, we can set up systems to keep you current going forward.
-
-### Let’s talk about your business
+<!-- block: cta-banner | variant: color-bg -->
+## Let’s talk about your business
 
 Whether you need help getting your books in order, want to understand your numbers better, or are ready for a true financial partner, we’re here. Schedule a conversation with our team, and let’s figure out how we can support your growth.
 
@@ -336,22 +266,16 @@ Whether you need help getting your books in order, want to understand your numbe
 URL: /who-we-serve/professional-services
 
 <!-- block: content-prose -->
-## SERVICE BUSINESSES
-
-# Expertise for service-based businesses
-
-You deliver exceptional service to your clients. We deliver the financial clarity you need to keep doing it profitably. Our Oklahoma City team understands the unique rhythm of service businesses and provides year-round support that goes far beyond tax season.
-
-[Get in touch](/contact)
-
-<!-- block: content-prose -->
 ## Serving those who serve others
 
 Service businesses operate in a fast-paced world—juggling specialized equipment, fleet management, consumables and even a retail sales component in many cases. Throw in the seasonal demand swings typical of many service businesses, and financial management becomes even more complex.
 
 The T.C. Burgin team has the expertise to help you sort it all out. We specialize in helping service businesses streamline daily operations while building personalized financial strategies for lasting success.
 
-#### THE CHALLENGE
+<!-- block: content-split | variant: image-right -->
+## THE CHALLENGE
+
+![Advisory](/content-assets/estates-and-trusts-square-meeting-1fa6a11f.jpg "square-meeting")
 
 ### When you’re busy serving clients, who’s watching the numbers?
 
@@ -363,11 +287,10 @@ Service business owners wear a lot of hats. You’re managing employees, keeping
 -   Limited time to analyze which services are actually profitable
 -   Tax surprises that could have been avoided with better planning
 
-![Advisory](/content-assets/estates-and-trusts-square-meeting-9efbd03a.jpg "square-meeting")
+<!-- block: content-split | variant: image-left -->
+## THE SOLUTION
 
-![Advisory](/content-assets/estates-and-trusts-business-foundation-square-9524078a.jpg "business-foundation-square")
-
-#### THE SOLUTION
+![Advisory](/content-assets/estates-and-trusts-business-foundation-square-a42d4c1b.jpg "business-foundation-square")
 
 ### Financial support designed for how service businesses work
 
@@ -386,67 +309,29 @@ Our expertise includes:
 
 Our team is committed to helping your business thrive by enhancing operations, identifying growth avenues and optimizing financial performance. Let us handle the numbers so you can focus on keeping things running.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 2-col -->
 ## How we help service businesses thrive
 
 From daily bookkeeping to big-picture strategy, our services are built around your needs.
 
-![](/content-assets/estates-and-trusts-square-laptop-327985ad.jpg)
-
-
-
-#### Bookkeeping & back office
-
+### Bookkeeping & back office
+![](/content-assets/estates-and-trusts-square-laptop-99a57a99.jpg)
 Keep your financial records accurate and up to date without adding to your workload. We handle transaction management, reconciliations, and reporting so you always know where you stand.
 
-![](/content-assets/estates-and-trusts-square-planning-788637b9.jpg)
-
-
-
-#### Payroll services
-
+### Payroll services
+![](/content-assets/estates-and-trusts-square-planning-16e0f280.jpg)
 Managing hourly employees, overtime, and varying schedules is complicated. We take payroll off your plate with accurate processing, tax filings, and compliance support.
 
-![](/content-assets/estates-and-trusts-square-consultant-aef3505a.jpg)
+### Tax planning & preparation
+![](/content-assets/estates-and-trusts-square-consultant-25d7c8a8.jpg)
+Minimize your tax burden with proactive planning throughout the year. We identify deductions, manage quarterly estimates, and prepare returns that maximize your savings. Column 4:
 
-
-
-#### Tax planning & preparation
-
-Minimize your tax burden with proactive planning throughout the year. We identify deductions, manage quarterly estimates, and prepare returns that maximize your savings.  
-Column 4:
-
-![](/content-assets/estates-and-trusts-square-meeting-9efbd03a.jpg)
-
-
-
-#### Financial analysis & advisory
-
+### Financial analysis & advisory
+![](/content-assets/estates-and-trusts-square-meeting-1fa6a11f.jpg)
 Understand which services drive profit, where you’re losing money, and how to grow strategically. Our advisory services turn your numbers into actionable insights.
 
-### Common questions from service business owners
-
-##### How do I know if my services are actually profitable?
-
-Many service businesses price based on gut feeling or competitor rates without understanding their true costs. We help you analyze job costs, including labor, materials, overhead, and time, so you can see which services generate real profit and which ones need repricing or restructuring.
-
-##### What's the best way to manage cash flow with seasonal demand?
-
-Seasonal swings are one of the biggest challenges for service businesses. We help you forecast slow periods, build cash reserves during peak times, and create a financial cushion that keeps your business stable year-round. We can also help you explore financing options for equipment or expansion when the timing is right.
-
-##### Should I be tracking job costs separately from general expenses?
-
-Yes. Tracking job costs gives you visibility into profitability by project, client, or service type. We can set up your accounting system to capture labor hours, materials, and overhead by job, giving you the data you need to make smarter pricing and operational decisions.
-
-##### How often should I be reviewing my financials?
-
-At minimum, monthly. But for service businesses with variable revenue or tight margins, more frequent check-ins can help you catch problems early and capitalize on opportunities. We provide regular reporting and are available to review your numbers whenever you need guidance.
-
-##### Can you help me get caught up if my books are behind?
-
-Absolutely. Many of our clients come to us with months (or even years) of backlog. We’ll get your records cleaned up, reconciled, and organized so you have a clear picture of where your business stands. From there, we can set up systems to keep you current going forward.
-
-### Let’s talk about your business
+<!-- block: cta-banner | variant: color-bg -->
+## Let’s talk about your business
 
 Whether you need help getting your books in order, want to understand your numbers better, or are ready for a true financial partner, we’re here. Schedule a conversation with our team, and let’s figure out how we can support your growth.
 
@@ -458,7 +343,7 @@ Whether you need help getting your books in order, want to understand your numbe
 URL: /who-we-are/careers
 
 <!-- block: content-prose -->
-## Take your career to the next level—join the T.C. Burgin team.
+## ​
 
 The accounting profession is evolving at a brisk pace, and so is our firm. Our clients look to us for progressive solutions to support their businesses and their personal financial health, and we invest in the tools, technology and talent to make it happen.
 
@@ -471,23 +356,19 @@ Thank you for your interest in joining T.C. Burgin CPA, PC!
 <!-- block: content-prose -->
 ## Open Positions
 
--   [Tax Accountant](#)
--   [Tax Manager](#)
--   [Tax Senior](#)
-
-#### Tax Accountant
+### Tax Accountant
 
 Tax Accountant must be a self-motivated individual with ability to prepare federal, state and local tax returns, extensions and quarterly tax estimates. Must have knowledge to prepare tax provision schedules by reviewing, preparing and consolidating provision schedules. Individual must be eager to develop strong working relationships with staff, management and clients.
 
 [See Position Details](/content-assets/careers-tax-accountant-job-posting-42a87f6f.pdf)
 
-#### Tax Manager
+### Tax Manager
 
 Tax Manager must be a self-motivated dynamic individual with experience in managing a public accounting tax department. Individual will be responsible for overseeing tax return preparation and review. Must have experience in tax planning and research for individuals, partnerships, limited liability companies, trusts, corporations and estates. Individual will be working closely with the firm partner and expected to recognize opportunities to increase level and types of services to clients. In this position you will be afforded the opportunity to become an integral part of the firm, build a client base with great promotional opportunity.
 
 [See Position Details](/content-assets/careers-tax-manager-846449d1.pdf)
 
-#### Tax Senior
+### Tax Senior
 
 Tax Senior must be a self-motivated dynamic individual with ability to prepare complex tax returns, and develop strong working relationships with clients built on understanding their businesses and challenges. Individual must have experience in tax planning and research for individuals, partnerships, limited liability companies, trusts, corporations and estates. Individual will work closely with the firm partner and afforded the opportunity to become an integral part of the firm with lots of room for growth.
 
@@ -499,42 +380,23 @@ Tax Senior must be a self-motivated dynamic individual with ability to prepare c
 URL: /what-we-do/estate-and-trust
 
 <!-- block: content-prose -->
-## ESTATE AND TRUST SERVICES
-
-# Preserve your wealth and assets
-
-You’ve spent a lifetime building wealth. Now it’s time to protect it—for yourself, your family, and future generations. Our Oklahoma City team brings deep expertise in estate and trust planning to help you minimize taxes, ensure smooth transitions, and preserve your financial legacy.
-
-<!-- block: content-prose -->
 ## Planning your financial legacy
 
 Good estate planning goes beyond a written will. It includes developing a comprehensive strategy to protect, grow, and sustain wealth for your own retirement and for future generations. Our firm has earned a reputation as one of Oklahoma City’s most knowledgeable estate and trust advisors. With extensive experience developing and implementing trust and estate plans, we help you achieve your goals and ensure your legacy endures.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 3-col -->
 ## Why clients trust us with their legacy
 
-![](/content-assets/estate-and-trust-adobestock-388960771-5bd202da.jpg)
-
-
-
-#### Expert tax knowledge
-
+### Expert tax knowledge
+![](/content-assets/estate-and-trust-adobestock-388960771-38e95118.jpg)
 Estate and trust tax laws are complex and constantly changing. We stay current so you don’t have to, helping you avoid costly pitfalls and missed opportunities.
 
-![](/content-assets/estate-and-trust-adobestock-276044924-ea7505d2.jpg)
-
-
-
-#### Experience that counts
-
+### Experience that counts
+![](/content-assets/estate-and-trust-adobestock-276044924-37c31e2f.jpg)
 Rest easy knowing our team has extensive experience navigating the complex architecture of estates and trusts. We’ve seen it all and know how to handle it.
 
-![](/content-assets/estate-and-trust-adobestock-122251484-609f75ed.jpg)
-
-
-
-#### Collaborative approach
-
+### Collaborative approach
+![](/content-assets/estate-and-trust-adobestock-122251484-86b4c29a.jpg)
 We work alongside your attorneys, financial advisors, and bankers to coordinate a comprehensive plan that addresses every aspect of your estate.
 
 <!-- block: content-prose -->
@@ -612,29 +474,8 @@ How we help:
 
 [**Get Started >**](/contact)
 
-### FAQs about estate and trust services
-
-##### When should I start thinking about estate planning?
-
-Now. Estate planning isn’t just for the wealthy or the elderly. If you own assets, have dependents, or want control over what happens to your property, you need a plan. The earlier you start, the more options you have for minimizing taxes and protecting your legacy. Major life events—marriage, children, business ownership, inheritance—are all good triggers to review or establish your plan.
-
-##### What's the difference between a will and a trust?
-
-A will is a legal document that directs how your assets should be distributed after death, but it must go through probate. A trust holds assets during your lifetime and transfers them to beneficiaries without probate, often with tax advantages and more control over timing and conditions of distributions. Many estate plans include both. We work with your attorney to determine the right structure for your situation.
-
-##### Do I need to file a tax return for a trust?
-
-It depends on the type of trust. Revocable living trusts typically don’t require separate returns while the grantor is alive—income is reported on your personal return. Irrevocable trusts and trusts that become irrevocable after death generally do require Form 1041 fiduciary returns. We handle all trust tax filings and advise on the most tax-efficient approach.
-
-##### How do you work with my estate attorney?
-
-We see ourselves as part of your advisory team, not a replacement for legal counsel. Your attorney handles the legal documents and structures; we focus on the tax implications and financial strategies. We communicate directly with your attorney when needed to ensure your plan is coordinated and optimized from both perspectives.
-
-##### Can you help if I've been named executor or trustee?
-
-Yes. Serving as executor or trustee comes with significant responsibilities, and mistakes can have legal and financial consequences. We guide executors and trustees through the process, handle required tax filings, prepare accountings, and help you fulfill your fiduciary duties properly. You don’t have to figure it out alone.
-
-### Secure your legacy
+<!-- block: cta-banner | variant: color-bg -->
+## Secure your legacy
 
 Your lifetime of work deserves thoughtful protection. Whether you’re planning ahead or navigating an existing estate, our team provides the expertise and care you need. Let’s talk about how we can help preserve what matters most.
 
@@ -646,43 +487,25 @@ Your lifetime of work deserves thoughtful protection. Whether you’re planning 
 URL: /what-we-do/business-management-services
 
 <!-- block: content-prose -->
-## BUSINESS MANAGEMENT SERVICES
-
-# Now your business can afford its own CFO  
-
-You don’t need a six-figure executive to get executive-level financial insight. Our business management services deliver the strategic guidance, real-time analysis, and forward-looking planning that growing businesses need—without the overhead of a full-time CFO.
-
-### Expert CFO guidance in an affordable, outsourced solution
+## Expert CFO guidance in an affordable, outsourced solution
 
 Running a business means making decisions every day—about pricing, hiring, investing, and expanding. But without clear financial data and someone who can interpret it, you’re often guessing instead of deciding. Our business management services change that. We provide strategic guidance, real-time financial insights, and in-depth reporting that empowers you to make confident decisions.
 
 Whether you’re balancing cash flow, planning for expansion, or trying to understand which parts of your business are actually profitable, our team delivers solutions tailored to your goals. Think of us as your virtual CFO—offering the expertise and support to help you navigate complexity, all with the dedication of a trusted partner invested in your success.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 3-col -->
 ## What a virtual CFO brings to your business
 
-![](/content-assets/business-management-services-adobestock-125491867-02e89ea7.jpg)
-
-
-
-#### Strategic perspective
-
+### Strategic perspective
+![](/content-assets/business-management-services-adobestock-125491867-9d40c39c.jpg)
 Move beyond day-to-day bookkeeping to see the bigger picture. We help you understand what your numbers mean and how to use them to drive growth.
 
-![](/content-assets/business-management-services-adobestock-163011616-de41ee01.jpg)
-
-
-
-#### Better decisions
-
+### Better decisions
+![](/content-assets/business-management-services-adobestock-163011616-c28c9e37.jpg)
 Stop guessing and start deciding. With accurate data and expert analysis, you can make confident choices about pricing, hiring, investing, and more.
 
-![](/content-assets/business-management-services-adobestock-234252685-6a018563.jpg)
-
-
-
-#### Proactive planning
-
+### Proactive planning
+![](/content-assets/business-management-services-adobestock-234252685-0b4e3f1d.jpg)
 Anticipate challenges before they become problems. We help you forecast cash flow, plan for taxes, and prepare for whatever’s next.
 
 <!-- block: content-prose -->
@@ -760,29 +583,8 @@ What’s included:
 
 [**Get Started >**](/contact)
 
-### FAQs about virtual CFO services  
-
-##### What's the difference between a bookkeeper and a virtual CFO?
-
-A bookkeeper records transactions and keeps your books accurate. A virtual CFO interprets that data and helps you use it strategically. Bookkeeping tells you what happened; CFO services help you decide what to do next. Most growing businesses need both—accurate books as the foundation, and strategic analysis to drive decisions.
-
-##### How often will we meet to review my financials?
-
-It depends on your needs and the complexity of your business. Most clients meet with us monthly to review financial performance, discuss variances from budget, and address upcoming decisions. Some prefer quarterly deep dives with monthly reports in between. We’ll work with you to find a cadence that provides the insight you need without overwhelming your schedule.
-
-##### Is my business big enough to need CFO-level services?
-
-If you’re making decisions about hiring, pricing, expansion, or major purchases without clear financial data to guide you, you could benefit from CFO-level insight. There’s no minimum revenue threshold. Many of our clients are small businesses that simply want to make smarter decisions and avoid costly mistakes. The investment often pays for itself through better financial outcomes.
-
-##### Can you help me prepare for a bank loan or investor presentation?
-
-Absolutely. We can help you prepare financial projections, organize your historical data, and present your business in the best possible light. Lenders and investors want to see that you understand your numbers and have a clear plan. We help you demonstrate both.
-
-##### How do virtual CFO services work with your other offerings?
-
-Our services are designed to work together. Many clients start with back office support for bookkeeping and payroll, then add business management services as they grow and need more strategic guidance. Having us handle both means your financial data flows seamlessly from day-to-day record-keeping into high-level analysis and planning.
-
-### Get clarity and make better strategic decisions  
+<!-- block: cta-banner | variant: color-bg -->
+## Get clarity and make better strategic decisions
 
 Your business deserves the same level of financial leadership that larger companies enjoy. Let’s talk about how our virtual CFO services can help you see your numbers clearly and use them to grow.
 
@@ -794,42 +596,23 @@ Your business deserves the same level of financial leadership that larger compan
 URL: /what-we-do/business-tax
 
 <!-- block: content-prose -->
-## BUSINESS FOUNDATION SERVICES
-
-# Start smart! We’ll help you establish your new business
-
-The decisions you make when launching a business can shape your success for years to come. Our Oklahoma City team helps new business owners get the fundamentals right from day one—entity structure, accounting systems, and retirement planning—so you can focus on building something great.
-
-<!-- block: content-prose -->
 ## Our team will help you make the right moves
 
 Starting a business involves countless decisions, and many of them have long-term consequences. Navigating the process alone can be overwhelming, time-consuming, and risky. A single misstep could lead to unnecessary expenses or headaches down the road. Whether you’re launching your first business or you’re an experienced entrepreneur starting a new venture, our team is here to help. We’ve assisted countless Oklahoma City business owners in starting off on the right foot by providing the essential tools and expertise needed to build a foundation for success.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 3-col -->
 ## Why the right foundation matters
 
-![](/content-assets/business-tax-adobestock-304981690-97687378.jpg)
-
-
-
-#### Expert guidance
-
+### Expert guidance
+![](/content-assets/business-tax-adobestock-304981690-be33680b.jpg)
 Receive personalized advice tailored to your business’s unique needs. We take a hands-on approach to help you make informed, strategic decisions.
 
-![](/content-assets/business-tax-adobestock-298071895-ca810fef.jpg)
-
-
-
-#### Simplicity and compliance
-
+### Simplicity and compliance
+![](/content-assets/business-tax-adobestock-298071895-e07d4ad8.jpg)
 We handle the legal and financial setup, ensuring everything is done correctly and efficiently so you can focus on building your vision.
 
-![](/content-assets/business-tax-adobestock-549583435-57863541.jpg)
-
-
-
-#### Cost savings
-
+### Cost savings
+![](/content-assets/business-tax-adobestock-549583435-039c2cb9.jpg)
 Smart decisions early on prevent costly mistakes later. Our detailed analysis helps you avoid common pitfalls that drain time and money.
 
 <!-- block: content-prose -->
@@ -899,29 +682,8 @@ Planning for the future starts now. A strong retirement plan secures your person
 
 Tax planning shouldn’t wait until your first filing deadline. The decisions you make when setting up your business—entity type, accounting method, retirement plans, and more—have immediate tax implications. Getting strategic advice early helps you keep more of what you earn. **How we help:** \-Develop a tax strategy aligned with your business structure \-Set up estimated tax payment schedules \-Identify deductions available to new businesses \-Plan for self-employment taxes and owner compensation \-Coordinate personal and business tax planning for optimal results [**Get Started >**](/contact)
 
-### FAQs about starting a business
-
-##### Should I form an LLC or an S corporation?
-
-It depends on your situation. LLCs offer simplicity and flexibility, while S corporations can provide tax savings once your income reaches a certain level by allowing you to split income between salary and distributions. However, S corporations come with additional payroll requirements and formalities. We analyze your projected income, growth plans, and administrative preferences to recommend the structure that makes the most sense for you.
-
-##### When should I set up my business entity?
-
-Ideally, before you start operating or generating revenue. Having your entity in place from the beginning provides liability protection, establishes your business identity, and ensures clean record-keeping from day one. If you’ve already started operating as a sole proprietor, we can help you form an entity and transition smoothly.
-
-##### What accounting software do you recommend?
-
-For most small businesses, we recommend QuickBooks Online because of its flexibility, integrations, and our ability to collaborate with you in real time. However, the best choice depends on your specific needs—transaction volume, industry requirements, and how hands-on you want to be. We’ll assess your situation and recommend the solution that fits.
-
-##### Do I really need a retirement plan if I'm just starting out?
-
-You don’t have to set one up immediately, but starting early has significant advantages. Contributions reduce your taxable income, and the earlier you start saving, the more time your money has to grow. Plans like SEP IRAs and Solo 401(k)s are relatively simple to set up and maintain, making them accessible even for new business owners.
-
-##### Can you help if I've already started my business but didn't set things up properly?
-
-Absolutely. Many business owners come to us after realizing their initial setup wasn’t optimal. We can help you restructure your entity, clean up your books, and implement better systems going forward. It’s never too late to build a stronger foundation.
-
-### Starting strong leads to lasting success
+<!-- block: cta-banner | variant: color-bg -->
+## Starting strong leads to lasting success
 
 Let’s build something great together. Whether you’re still in the planning stages or ready to launch, our team is here to help you make smart decisions that set your business up for long-term success.
 
@@ -933,42 +695,23 @@ Let’s build something great together. Whether you’re still in the planning s
 URL: /what-we-do/personal-income-tax
 
 <!-- block: content-prose -->
-## PERSONAL INCOME TAX
-
-# A less-taxing approach to taxes
-
-Tax season doesn’t have to mean stress, confusion, and last-minute scrambling. Our Oklahoma City team takes a personalized approach to personal tax preparation, helping you navigate complex situations, maximize your deductions, and file with confidence.
-
-<!-- block: content-prose -->
 ## Taxes minus the tedium
 
 When your tax situation goes beyond the basics—itemized deductions, investment income, rental properties, stock options, or retirement distributions—tax time can feel overwhelming. That’s where we come in. The T.C. Burgin team takes the complexity off your plate. We stay current on tax law changes so you don’t have to, and we put in the time to understand your complete financial picture. The result? A tax return that’s accurate, optimized, and filed without the anxiety.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 3-col -->
 ## Why clients trust us with their taxes
 
-![](/content-assets/personal-income-tax-adobestock-474693964-a8cdee11.jpg)
-
-
-
-#### Modern and secure
-
+### Modern and secure
+![](/content-assets/personal-income-tax-adobestock-474693964-8f88b23a.jpg)
 Our online client portal makes the process easy from start to finish. Upload documents securely, review your return, and e-sign without ever printing a page.
 
-![](/content-assets/personal-income-tax-adobestock-391793132-6c00ae7d.jpg)
-
-
-
-#### Personalized attention
-
+### Personalized attention
+![](/content-assets/personal-income-tax-adobestock-391793132-cb3ea9fb.jpg)
 We treat your tax return like it’s our own. Every situation is different, and we take the time to understand yours so we can get you the best possible result.
 
-![](/content-assets/personal-income-tax-adobestock-395561699-485663b1.jpg)
-
-
-
-#### Year-round support
-
+### Year-round support
+![](/content-assets/personal-income-tax-adobestock-395561699-58a1876f.jpg)
 Good results start with good planning. Our team is here throughout the year for tax questions, quarterly estimates, and strategic advice—not just at filing time.
 
 <!-- block: content-prose -->
@@ -1024,29 +767,8 @@ Whether your return is straightforward or complex, we provide the expertise and 
 
 [**Get Started >**](/contact)
 
-### FAQs about personal tax services
-
-##### When should I start working with a CPA instead of doing my own taxes?
-
-If your tax situation has grown beyond a simple W-2 and standard deduction, it’s probably time. Triggers include self-employment income, rental properties, significant investment activity, stock compensation, or major life changes like marriage, divorce, or retirement. A CPA can often save you more in taxes than the cost of preparation, and you’ll have peace of mind knowing it’s done right.
-
-##### What documents do I need to provide for tax preparation?
-
-At minimum, you’ll need all income documents (W-2s, 1099s, K-1s), information about deductions you plan to claim, and last year’s tax return. For more complex situations, we may need investment statements, property records, or business expense documentation. We’ll send you a personalized checklist based on your situation so nothing gets missed.
-
-##### How does your secure online process work?
-
-We use a secure client portal where you can upload documents, view your return, ask questions, and e-sign when everything is ready. It’s encrypted, password-protected, and far more secure than emailing sensitive documents. Most clients find it easier than mailing or dropping off paper copies.
-
-##### What if I haven't filed taxes in several years?
-
-It happens more often than you might think, and we can help. We’ll work with you to gather the necessary documents, prepare returns for the missing years, and get you back into compliance. The sooner you address it, the better—penalties and interest continue to accrue, and the IRS may file a substitute return that doesn’t include deductions you’re entitled to.
-
-##### Do you help with tax planning throughout the year, or just at filing time?
-
-Year-round planning is one of our strengths. The best tax strategies often require action before December 31, so waiting until filing season limits your options. We’re available throughout the year to answer questions, run projections, and help you make tax-smart decisions as situations arise.
-
-### Ready for a better tax experience?
+<!-- block: cta-banner | variant: color-bg -->
+## Ready for a better tax experience?
 
 Whether you’re tired of doing it yourself or frustrated with your current preparer, we’re here to help. Let’s talk about your tax situation and how we can make next filing season your easiest one yet.
 
@@ -1058,20 +780,14 @@ Whether you’re tired of doing it yourself or frustrated with your current prep
 URL: /who-we-serve/construction
 
 <!-- block: content-prose -->
-## CONSTRUCTION
-
-# Accounting services for the construction industry
-
-Construction accounting isn’t like other industries, and your CPA shouldn’t treat it that way. From job costing and WIP schedules to bonding support and cash flow management, our Oklahoma City team brings the specialized expertise contractors need to stay profitable and financially sound.
-
-[Get in touch](/contact)
-
-<!-- block: content-prose -->
 ## Let’s build your business together
 
 Owning a construction business can be challenging. Tight margins, shifting costs, complex project timelines—every dollar counts. The T.C. Burgin team has years of financial expertise to help contractors, subcontractors and developers keep their projects—and their companies—on a solid foundation. We specialize in providing in-depth analysis and accounting services that help you clarify project and cost management, estimating, cash flow and other critical aspects of this demanding and competitive sector.
 
-#### THE CHALLENGE
+<!-- block: content-split | variant: image-right -->
+## THE CHALLENGE
+
+![Service-based Businesses](/content-assets/construction-square-construction-1-9f92d084.jpg "square-construction")
 
 ### Construction finances move as fast as your projects
 
@@ -1084,11 +800,10 @@ In construction, you’re often cash-poor on paper while sitting on substantial 
 -   Handling retainage and its impact on working capital
 -   Choosing the right revenue recognition method for your situation
 
-![Service-based Businesses](/content-assets/construction-square-construction-1-5241b338.jpg "square-construction")
+<!-- block: content-split | variant: image-left -->
+## THE SOLUTION
 
-![Service-based Businesses](/content-assets/construction-adobestock-219624922-4b47ad47.jpg "Top view of architects and engineers to help create a blueprint")
-
-#### THE SOLUTION
+![Service-based Businesses](/content-assets/construction-adobestock-219624922-f7788baf.jpg "Top view of architects and engineers to help create a blueprint")
 
 ### Construction accounting expertise that keeps you on solid ground
 
@@ -1109,66 +824,29 @@ Here are some of our core services:
 
 The professionals of T.C. Burgin ensure you have the financial precision needed to make informed decisions and achieve profitable results. With our support, you can focus on building your construction business while we ensure your financials are as rock-solid as your work.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 2-col -->
 ## How we help construction companies succeed
 
 From job-level tracking to bonding support, our services address the specialized needs of contractors and construction businesses.
 
-![](/content-assets/business-management-services-adobestock-163011616-de41ee01.jpg)
-
-
-
-#### Job costing & profitability
-
+### Job costing & profitability
+![](/content-assets/business-management-services-adobestock-163011616-c28c9e37.jpg)
 Know exactly where you stand on every project. We set up job costing systems that track labor, materials, subs, and overhead by job so you can see true profitability in real time.
 
-![](/content-assets/construction-adobestock-383184928-1081f88a.jpg)
-
-
-
-#### WIP schedules & reporting
-
+### WIP schedules & reporting
+![](/content-assets/construction-adobestock-383184928-2fb408ae.jpg)
 Stay on top of work in progress with accurate overbilling and underbilling analysis. We prepare WIP schedules that give you and your bonding company a clear picture of project status.
 
-![](/content-assets/construction-adobestock-363836235-47fbb462.jpg)
-
-l
-
-#### Bonding & financial statements
-
+### Bonding & financial statements
+![](/content-assets/construction-adobestock-363836235-5b0c1b0b.jpg)
 Maintain and grow your bonding capacity with financial statements that meet surety requirements. We understand what bonding companies look for and help you present your financials in the best light.
 
-![](/content-assets/construction-adobestock-336988483-b97a0439.jpg)
-
-
-
-#### Cash flow & tax planning
-
+### Cash flow & tax planning
+![](/content-assets/construction-adobestock-336988483-7251b66a.jpg)
 Manage the cash flow challenges unique to construction, from retainage to progress billing cycles. We also help you plan for taxes using strategies specific to contractors.
 
-### Common questions from construction business owners
-
-##### What's the difference between completed contract and percentage-of-completion accounting?
-
-Completed contract method recognizes all revenue and expenses when a project is finished, while percentage-of-completion recognizes them proportionally as work progresses. The right choice depends on your contract sizes, project durations, and tax situation. Percentage-of-completion is often required for larger contracts and provides a more accurate picture of ongoing financial performance, but it requires more detailed tracking. We can help you determine which method works best for your business.
-
-##### How do WIP schedules help my business?
-
-Work-in-progress schedules compare the costs you’ve incurred on each job to the billings you’ve submitted, revealing whether you’re overbilled (billed more than the work completed) or underbilled (completed more work than you’ve billed). This analysis is essential for understanding true financial position, managing cash flow, and meeting bonding company requirements. We prepare WIP schedules that give you and your surety a clear view of where every project stands.
-
-##### What do bonding companies look for in financial statements?
-
-Bonding companies evaluate your working capital, equity, debt levels, and overall financial stability. They also look closely at your WIP schedule to assess project performance and risk exposure. Clean, well-organized financial statements prepared according to construction industry standards make a strong impression and can help you secure larger bonds. We prepare financials with bonding requirements in mind and can work directly with your surety when needed.
-
-##### How should we handle retainage in our accounting?
-
-Retainage should be tracked separately from regular receivables since it’s not collectible until project completion or final acceptance. We help you set up your accounting system to properly track retainage by job and customer, giving you an accurate picture of your actual cash position and working capital. This visibility is important for both internal planning and bonding company reporting.
-
-##### Can you help us understand profitability by job type or customer?
-
-Absolutely. Knowing which types of work and which customers generate the best margins is essential for smart bidding and growth decisions. We can set up job costing systems that let you analyze profitability by project type, customer, project manager, or any other dimension that matters to your business. This data helps you focus your efforts on the most profitable opportunities.
-
-### Let’s build a stronger financial foundation for your business
+<!-- block: cta-banner | variant: color-bg -->
+## Let’s build a stronger financial foundation for your business
 
 Whether you need help setting up job costing, preparing for bonding, or getting a clearer picture of your financial performance, we’re here to help. Schedule a conversation with our team and discover how specialized construction accounting can strengthen your business.
 
@@ -1180,22 +858,14 @@ Whether you need help setting up job costing, preparing for bonding, or getting 
 URL: /who-we-serve/oilfield-services
 
 <!-- block: content-prose -->
-## MANUFACTURERS
-
-# Accounting expertise for manufacturers
-
-Manufacturing is complex. And your financials shouldn’t hold you back. From inventory costing to R&D tax credits, our Oklahoma City team provides the specialized accounting support manufacturers need to improve margins, manage cash flow, and scale operations with confidence.
-
-[Get in touch](/contact)
-
-<!-- block: content-prose -->
 ## We’ll help you run like a well-oiled machine
 
 Behind every productive, profitable manufacturing operation, there’s a world of financial complexity—capital planning, supply chain management, labor costs, inventory streams, distribution, cost modeling, pricing strategies and more. T.C. Burgin provides CFO-level services to streamline the financial side of your business, helping you operate with greater power and precision.
 
-![Service-based Businesses](/content-assets/oilfield-services-square-manufacturing-1-9e50af5d.jpg "square-manufacturing")
+<!-- block: content-split | variant: image-left -->
+## THE CHALLENGE
 
-#### THE CHALLENGE
+![Service-based Businesses](/content-assets/oilfield-services-square-manufacturing-1-c5b4a9fb.jpg "square-manufacturing")
 
 ### When margins are tight, financial visibility becomes critical
 
@@ -1208,13 +878,14 @@ Manufacturers face unique accounting challenges that most CPAs simply don’t un
 -   Identifying and claiming R&D tax credits you may be missing
 -   Forecasting cash flow around large material purchases and production cycles
 
-#### THE SOLUTION
+<!-- block: content-split | variant: image-right -->
+## THE SOLUTION
+
+![Service-based Businesses](/content-assets/oilfield-services-adobestock-543950484-c5029db7.jpg "Smart factory worker or engineer do machine job in manufacturing workshop . Industry and engineering concept .")
 
 ### CFO-level insight without the CFO price tag
 
 We work with manufacturers across Oklahoma City and beyond, providing the financial expertise you need to make smarter decisions on the production floor and in the front office. Our team understands cost accounting, inventory management, and the tax strategies that can significantly impact your bottom line. Whether you’re looking to improve margins on existing products, evaluate the true cost of a new line, or ensure you’re capturing every available tax credit, we bring the analytical horsepower to help you move forward with clarity.
-
-![Service-based Businesses](/content-assets/oilfield-services-adobestock-543950484-778832bb.jpg "Smart factory worker or engineer do machine job in manufacturing workshop . Industry and engineering concept .")
 
 <!-- block: content-prose -->
 ## We specialize in comprehensive accounting solutions tailored to manufacturers
@@ -1228,66 +899,29 @@ Our expertise includes:
 
 With a full range of services personalized for your manufacturing operations, we deliver the tools and analysis you need to make informed decisions with clarity and achieve your goals.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 2-col -->
 ## How we help manufacturers thrive
 
 From day-to-day bookkeeping to strategic financial analysis, our services address the specific needs of manufacturing operations.
 
-![](/content-assets/personal-income-tax-adobestock-474693964-a8cdee11.jpg)
-
-
-
-#### Cost accounting & analysis
-
+### Cost accounting & analysis
+![](/content-assets/personal-income-tax-adobestock-474693964-8f88b23a.jpg)
 Understand your true production costs. We help you track direct materials, labor, and overhead so you can price products accurately and identify opportunities to improve margins.
 
-![](/content-assets/oilfield-services-adobestock-571738533-8fb9f0a5.jpg)
-
-
-
-#### Inventory management
-
+### Inventory management
+![](/content-assets/oilfield-services-adobestock-571738533-42841ef7.jpg)
 Get a handle on raw materials, work-in-progress, and finished goods. We help you implement inventory tracking systems and choose valuation methods that align with your tax strategy.
 
-![](/content-assets/oilfield-services-adobestock-124623758-4833ae21.jpg)
-
-
-
-#### Tax planning & R&D credits
-
+### Tax planning & R&D credits
+![](/content-assets/oilfield-services-adobestock-124623758-7285dd9f.jpg)
 Manufacturers often qualify for significant tax incentives they’re not claiming. We identify R&D credits, Section 179 deductions, and other opportunities to reduce your tax burden.
 
-![](/content-assets/estates-and-trusts-square-meeting-9efbd03a.jpg)
-
-
-
-#### Financial reporting & advisory
-
+### Financial reporting & advisory
+![](/content-assets/estates-and-trusts-square-meeting-1fa6a11f.jpg)
 Make data-driven decisions with clear, timely financial reports. We provide the analysis and insights you need to evaluate profitability, plan capital investments, and scale strategically.
 
-### Common questions from manufacturers
-
-##### How do I know if my company qualifies for R&D tax credits?
-
-Many manufacturers qualify for R&D tax credits without realizing it. If you’re developing new products, improving existing ones, or creating more efficient manufacturing processes, you may be eligible. The credit isn’t limited to laboratory research. Activities like prototyping, testing, and process development often qualify. We can review your operations and identify creditable activities you may be overlooking.
-
-##### What inventory valuation method should we use?
-
-The right method depends on your specific situation. FIFO (first-in, first-out) often results in higher reported income during inflationary periods, while LIFO (last-in, first-out) can reduce taxable income but requires more complex record-keeping. We’ll help you evaluate the tax implications and operational fit of each method and implement the approach that makes the most sense for your business.
-
-##### How should we handle large equipment purchases?
-
-Capital equipment purchases offer significant tax planning opportunities. Section 179 deductions and bonus depreciation can allow you to deduct large portions of equipment costs in the year of purchase rather than depreciating over time. The best approach depends on your current tax situation, cash flow, and long-term plans. We help you time purchases strategically and maximize available deductions.
-
-##### Can you help us understand our true cost per unit?
-
-Yes. Accurate cost-per-unit calculations require properly allocating direct materials, direct labor, and manufacturing overhead across your products. Many manufacturers underestimate overhead allocation or fail to account for indirect costs, leading to pricing decisions based on incomplete data. We can set up cost accounting systems that give you a clear picture of profitability by product, line, or customer.
-
-##### How often should we be reviewing financial performance?
-
-Monthly reviews are essential for manufacturers, given the capital intensity and tight margins typical in the industry. Regular monitoring helps you spot trends, catch problems early, and make timely adjustments to production, pricing, or purchasing. We provide monthly financial reporting and are available for deeper analysis whenever you need strategic guidance.
-
-### Let us power your production with experience and insight
+<!-- block: cta-banner | variant: color-bg -->
+## Let us power your production with experience and insight
 
 Whether you need help getting your cost accounting in order, want to explore R&D tax credits, or are ready for CFO-level financial guidance, we’re here to support your manufacturing operation. Let’s talk about how we can help you improve margins and grow strategically.
 
@@ -1299,20 +933,14 @@ Whether you need help getting your cost accounting in order, want to explore R&D
 URL: /who-we-serve/law-firms
 
 <!-- block: content-prose -->
-## LAW FIRMS
-
-# Accounting solutions for attorneys
-
-Running a successful legal practice requires more than courtroom skills. It demands financial clarity, compliance confidence, and strategic planning. Our Oklahoma City team brings specialized experience in law firm accounting to help you manage trust accounts, optimize partner distributions, and build a more profitable practice.
-
-[Get in touch](/contact)
-
-<!-- block: content-prose -->
 ## Smart financial counsel for smart legal professionals
 
 We specialize in serving the accounting, tax and financial management needs of law firms, independent attorneys and all types of legal practices. The T.C. Burgin team has deep experience and understanding of the day-to-day operations, billing procedures and compliance issues that are the back office of the legal profession.
 
-#### THE CHALLENGE
+<!-- block: content-split | variant: image-right -->
+## THE CHALLENGE
+
+![Advisory](/content-assets/law-firms-adobestock-293248469-df20dbdd.jpg "Law and justice concept with attorney")
 
 ### Legal expertise doesn’t always translate to financial management
 
@@ -1325,11 +953,10 @@ You went to school to study law, not accounting. Yet running a law practice mean
 -   Balancing reinvestment in the firm with partner distributions
 -   Tax planning for pass-through entities and self-employment
 
-![Advisory](/content-assets/law-firms-adobestock-293248469-dfdda68e.jpg "Law and justice concept with attorney")
+<!-- block: content-split | variant: image-left -->
+## THE SOLUTION
 
-![Advisory](/content-assets/business-tax-adobestock-298071895-ca810fef.jpg "Signing contract")
-
-#### THE SOLUTION
+![Advisory](/content-assets/business-tax-adobestock-298071895-e07d4ad8.jpg "Signing contract")
 
 ### Financial guidance from a team that understands legal practices
 
@@ -1350,66 +977,29 @@ Our expertise includes:
 
 Whether you’re a solo practitioner or managing a multi-partner firm, we provide the financial clarity and strategic guidance you need to focus on what matters most—serving your clients.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 2-col -->
 ## How we help law firms succeed
 
 From trust account compliance to strategic growth planning, our services address the unique needs of legal practices.
 
-![](/content-assets/law-firms-adobestock-725951273-1aa429c7.jpg)
-
-
-
-#### Trust accounting & IOLTA compliance
-
+### Trust accounting & IOLTA compliance
+![](/content-assets/law-firms-adobestock-725951273-0efd4ac9.jpg)
 Stay compliant with state bar requirements. We help you maintain accurate trust account records, perform three-way reconciliations, and ensure client funds are handled properly.
 
-![](/content-assets/law-firms-adobestock-263980236-62fc9ce0.jpg)
-
-
-
-#### Bookkeeping & financial reporting
-
+### Bookkeeping & financial reporting
+![](/content-assets/law-firms-adobestock-263980236-efb1b3ab.jpg)
 Get a clear picture of your firm’s financial health with accurate, timely reporting. We track revenue by practice area, monitor expenses, and provide the insights you need to make smart decisions.
 
-![](/content-assets/estates-and-trusts-square-consultant-aef3505a.jpg)
-
-
-
-#### Tax planning & preparation
-
+### Tax planning & preparation
+![](/content-assets/estates-and-trusts-square-consultant-25d7c8a8.jpg)
 Minimize your tax burden with strategies designed for legal professionals. We handle quarterly estimates, year-end planning, and returns for individuals, partnerships, and S corporations.
 
-![](/content-assets/business-tax-adobestock-549583435-57863541.jpg)
-
-
-
-#### Partner compensation & distributions
-
+### Partner compensation & distributions
+![](/content-assets/business-tax-adobestock-549583435-039c2cb9.jpg)
 Structure fair, sustainable compensation plans for multi-partner firms. We help you balance current distributions with firm reinvestment and long-term financial health.
 
-### Common questions from law firm owners
-
-##### How often should trust accounts be reconciled?
-
-Trust accounts should be reconciled monthly at a minimum, and many state bars require it. A proper three-way reconciliation compares your trust account bank statement, your client ledgers, and your general ledger to ensure everything matches. We help firms establish efficient reconciliation processes and catch discrepancies before they become compliance issues.
-
-##### What's the best accounting method for law firms: cash or accrual?
-
-Most law firms use cash basis accounting because it’s simpler and aligns with how legal practices typically operate. However, accrual basis can provide a clearer picture of work in progress and earned revenue, which is valuable for larger firms or those with significant contingency fee cases. We’ll help you determine which method makes the most sense for your practice and goals.
-
-##### How should we structure partner compensation?
-
-There’s no one-size-fits-all answer. Compensation structures depend on factors like firm size, practice areas, origination credits, and billable hour expectations. Common approaches include equal splits, formula-based systems tied to collections or originations, and hybrid models. We work with multi-partner firms to design compensation plans that feel fair, incentivize growth, and keep the firm financially healthy.
-
-##### Can you help with firm profitability analysis by practice area?
-
-Absolutely. Understanding which practice areas drive profit and which ones drain resources is essential for strategic growth. We can set up your accounting system to track revenue, expenses, and time by practice area or attorney, giving you the data you need to make informed decisions about where to focus your efforts.
-
-##### Do you work with solo practitioners or only larger firms?
-
-We work with legal practices of all sizes, from solo attorneys to multi-partner firms. Solo practitioners often benefit most from outsourced accounting support because it frees them to focus entirely on billable work rather than administrative tasks. Whatever your firm’s size, we tailor our services to fit your needs and budget.
-
-### Starting strong leads to lasting success
+<!-- block: cta-banner | variant: color-bg -->
+## Starting strong leads to lasting success
 
 Let’s build something great together. Whether you’re still in the planning stages or ready to launch, our team is here to help you make smart decisions that set your business up for long-term success.
 
@@ -1420,38 +1010,13 @@ Let’s build something great together. Whether you’re still in the planning s
 ### Get in Touch
 URL: /contact
 
-<!-- block: content-prose -->
-## Get in touch.
+<!-- block: form | variant: contact -->
+## ​
 
 We love what we do, and we’d love to do more of it by counting you among our esteemed clients. Use the contact form below to introduce yourself and let us know how we can make life better for you. We’ll follow up right away. Thanks for contacting us—we’re delighted to hear from you!
 
-"\*" indicates required fields
-
-### T.C. Burgin, CPA, PC
-
-![](/content-assets/contact-email-53ef2659.png)
-
-###### Email:
-
-info@tcb.cpa
-
-![](/content-assets/contact-phone-8a94ffc0.png)
-
-###### Phone:
-
-###### 405 692-0440
-
-![](/content-assets/contact-location-d9b2428b.png)
-
-###### Address:
-
-10401 Greenbriar Pkwy
-
-Bldg. A
-
-Oklahoma City, OK 73159
-
-###### [directions →](https://maps.app.goo.gl/ktCZ7meGv1rFLbko9)
+<!-- block: contact-info -->
+## T.C. Burgin, CPA, PC
 
 ---
 
@@ -1459,48 +1024,48 @@ Oklahoma City, OK 73159
 URL: /resources/forms-documents-links
 
 <!-- block: content-prose -->
-## Forms, Documents & Links
+## ​
 
 Explore these links for quick access to information and resources.
 
-##### Government forms
+### Government forms
 
-**Form W-4** [http://www.irs.gov/pub/irs-pdf/fw4.pdf](http://www.irs.gov/pub/irs-pdf/fw4.pdf)
+**Form W-4** [http://www.irs.gov/pub/irs-pdf/fw4.pdf](/content-assets/forms-documents-links-fw4-17c6266b.pdf)
 
-**Form W-9** [http://www.irs.gov/pub/irs-pdf/fw9.pdf](http://www.irs.gov/pub/irs-pdf/fw9.pdf)
+**Form W-9** [http://www.irs.gov/pub/irs-pdf/fw9.pdf](/content-assets/forms-documents-links-fw9-18255b38.pdf)
 
 **Form I-9** [https://www.uscis.gov/i-9](https://www.uscis.gov/i-9)
 
-**Form SS-4** [https://www.irs.gov/pub/irs-pdf/fss4.pdf](https://www.irs.gov/pub/irs-pdf/fss4.pdf)
+**Form SS-4** [/content-assets/forms-documents-links-fss4-2a2e7d72.pdf](/content-assets/forms-documents-links-fss4-2a2e7d72.pdf)
 
-##### Employee insurance
+### Employee insurance
 
-[**Form 1**](https://www.dol.gov/sites/dolgov/files/EBSA/laws-and-regulations/laws/affordable-care-act/for-employers-and-advisers/model-notice-for-employers-who-offer-a-health-plan-to-some-or-all-employees.pdf) (For employers who offer a health plan to some or all employees) 
+[**Form 1**](/content-assets/forms-documents-links-model-notice-for-employers-who-offer-a-h-310d1786.pdf) (For employers who offer a health plan to some or all employees) 
 
-[**Form 2**](https://www.dol.gov/sites/dolgov/files/EBSA/laws-and-regulations/laws/affordable-care-act/for-employers-and-advisers/model-notice-for-employers-who-do-not-offer-a-health-plan.pdf) (For employers who do not offer a health plan) 
+[**Form 2**](/content-assets/forms-documents-links-model-notice-for-employers-who-do-not-of-fa5793b1.pdf) (For employers who do not offer a health plan)
 
-##### Tax guides
+### Tax guides
 
-[**2026 tax guide**](/content-assets/forms-documents-links-2026-tax-guide-new-edfc1aa1.pdf)
+[**2026 tax guide**](/content-assets/forms-documents-links-2026-tax-guide-new-ea4b55a9.pdf)
 
-[**2025 tax guide**](/content-assets/forms-documents-links-2025-tax-guide-ecceda52.pdf)
+[**2025 tax guide**](/content-assets/forms-documents-links-2025-tax-guide-e9425b6c.pdf)
 
-[**2024 tax guide**](/content-assets/forms-documents-links-2024-tax-guide-8defc6ef.pdf)
+[**2024 tax guide**](/content-assets/forms-documents-links-2024-tax-guide-4c94545a.pdf)
 
-##### Government websites
+### Government websites
 
 -   [Internal Revenue Service](https://www.irs.gov/)
 -   [Small Business Administration](https://www.sba.gov/)
 -   [Social Security Online](https://www.ssa.gov/)
 -   [Department of Labor](https://www.dol.gov/)
 
-##### State Resources
+### State Resources
 
 -   [Oklahoma Tax Commission](https://oklahoma.gov/tax.html)
 -   [Oklahoma Employment Security Commission](https://oklahoma.gov/oesc.html)
 -   [Oklahoma Department of Labor](https://oklahoma.gov/labor.html)
 
-##### Refund Tracker
+### Refund Tracker
 
 -   [Federal](https://sa.www4.irs.gov/irfof/lang/en/irfofgetstatus.jsp)
 -   [Federal (Amended)](https://sa.www4.irs.gov/wmar/)
@@ -1547,7 +1112,7 @@ Explore these links for quick access to information and resources.
 -   [West Virginia](https://mytaxes.wvtax.gov/_/)
 -   [Wisconsin](https://ww2.revenue.wi.gov/RefundInquiry/request.html)
 
-##### State Department Sites
+### State Department Sites
 
 -   [Alabama](https://www.revenue.alabama.gov/)
 -   [Alaska](https://dor.alaska.gov/)
@@ -1608,11 +1173,7 @@ Explore these links for quick access to information and resources.
 URL: /resources/refund-tracker
 
 <!-- block: content-prose -->
-## Refund Tracker
-
-Track your federal and state status in real-time. Free refund tracking tool..
-
-#### Use these links to quickly check the status of your refund.
+## Use these links to quickly check the status of your refund.
 
 -   [Federal](https://sa.www4.irs.gov/irfof/lang/en/irfofgetstatus.jsp)
 -   [Federal (Amended)](https://sa.www4.irs.gov/wmar/start.do)
@@ -1664,64 +1225,43 @@ Track your federal and state status in real-time. Free refund tracking tool..
 ### Staff
 URL: /who-we-are/staff
 
-<!-- block: content-prose -->
-## Meet the people behind the numbers.
+<!-- block: team-grid | variant: 3-col -->
+## ​
 
 Great people produce exceptional work. Our team combines technical expertise and skill with genuine commitment and caring to provide highly personalized service and a client experience that makes us proud. Each member of our team contributes something unique and special, and we’re happy to have each and every one of them. Get to know the dedicated professionals who make it all happen.
 
-![TC Burgin CPA](/content-assets/staff-image-40e4800f.png)
-
-#### TC Burgin CPA
-
+### TC Burgin CPA
 President
+photo: /content-assets/staff-image-4b111a26.png
 
-![Christie Burgin, PhD ](/content-assets/staff-image-1-9ccb7283.png)
-
-#### Christie Burgin, PhD
-
+### Christie Burgin, PhD
 Firm Administrator
+photo: /content-assets/staff-image-1-f0d12ec4.png
 
-![Rebecca Hayes, EA ](/content-assets/staff-image-2-e587e2c5.png)
-
-#### Rebecca Hayes, EA
-
+### Rebecca Hayes, EA
 Senior Staff Accountant
+photo: /content-assets/staff-image-2-bd13cd4d.png
 
-![Amy Conn ](/content-assets/staff-image-4-61d4468a.png)
-
-#### Amy Conn
-
+### Amy Conn
 Administrative Assistant
+photo: /content-assets/staff-image-4-d323df80.png
 
-![Kim Brock ](/content-assets/staff-image-5-b43352d3.png)
-
-#### Kim Brock
-
+### Kim Brock
 Staff Accountant
+photo: /content-assets/staff-image-5-f95189be.png
 
-![Bandit ](/content-assets/staff-image-6-f0801cd2.png)
-
-#### Bandit
-
+### Bandit
 Office Security
+photo: /content-assets/staff-image-6-b04aedfe.png
 
-![Raven ](/content-assets/staff-image-5-b43352d3.png)
-
-#### Raven
-
+### Raven
 Office Security
+photo: /content-assets/staff-image-5-f95189be.png
 
 ---
 
 ### Client Advisory Services
 URL: /what-we-do/client-advisory-services
-
-<!-- block: content-prose -->
-## CLIENT ADVISORY SERVICES
-
-# **Financial insight to help your business move forward**
-
-Strategic planning that provides confidence in your business’s financial position
 
 <!-- block: content-prose -->
 ## More than accounting. A partner in your business’s future.
@@ -1732,31 +1272,19 @@ At T.C. Burgin CPA, our Client Advisory Services (CAS) bring together reliable a
 
 With ongoing financial insight and experienced guidance from our team, you gain a clearer picture of your financial health, greater confidence in your decisions, and a trusted partner invested in your long-term success.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 3-col -->
 ## Why business owners choose client advisory services
 
-![](/content-assets/construction-adobestock-336988483-b97a0439.jpg)
-
-
-
-#### Confidence
-
+### Confidence
+![](/content-assets/construction-adobestock-336988483-7251b66a.jpg)
 Trust that your accounting work is processed accurately and on time, every time. No more wondering if things are falling through the cracks.
 
-![](/content-assets/client-advisory-services-adobestock-223462370-4e8a57e4.jpg)
-
-
-
-#### Efficiency
-
+### Efficiency
+![](/content-assets/client-advisory-services-adobestock-223462370-afe3e4c7.jpg)
 Take back the hours you’ve been spending on bookkeeping and payroll. Put that time toward growing your business instead.
 
-![](/content-assets/construction-adobestock-383184928-1081f88a.jpg)
-
-
-
-#### Economy
-
+### Economy
+![](/content-assets/construction-adobestock-383184928-2fb408ae.jpg)
 Fixed monthly pricing means no billing surprises. You’ll know exactly what to expect, making it easy to budget for your accounting needs.
 
 <!-- block: content-prose -->
@@ -1878,29 +1406,8 @@ What’s included:
 
 [**Get Started >**](/contact)
 
-### FAQs about outsourced accounting
-
-##### How does the fixed monthly fee work?
-
-We assess your business needs and transaction volume during our initial consultation, then provide a flat monthly rate that covers all the services in your chosen plan. No hourly billing, no surprise
-
-##### Will I still have access to my financial data?
-
-Absolutely. We work through secure online platforms that give you real-time access to your books, reports, and documents whenever you need them. You’ll never be in the dark about your own finances. Many clients tell us they actually have better visibility into their numbers after outsourcing than they did when handling everything themselves.
-
-##### What if I only need help with payroll, not full bookkeeping?
-
-That’s exactly why we offer three service levels. Our Standard plan adds payroll to the core reconciliation and tax services without requiring full bookkeeping support. We’ll help you find the right fit based on what you actually need, not what we want to sell you.
-
-##### How do you handle the transition from our current system?
-
-We make the transition as smooth as possible. We’ll work with your existing records, clean up any backlog if needed, and get your accounts set up in our system. Most clients are fully onboarded within a few weeks, and we handle the heavy lifting so you don’t have to.
-
-##### Can you work with our existing accounting software?
-
-Yes. We work with QuickBooks Online, QuickBooks Desktop, and other major platforms. If you’re happy with your current software, we’ll work within it. If you’re open to a change or starting fresh, we can recommend the best solution for your business and handle the setup.
-
-### Ready to take your back office off your plate?
+<!-- block: cta-banner | variant: color-bg -->
+## Ready to take your back office off your plate?
 
 Stop spending your valuable time on bookkeeping and payroll. Let’s talk about how our back office support services can free you up to focus on what you do best.
 
@@ -1912,9 +1419,7 @@ Stop spending your valuable time on bookkeeping and payroll. Let’s talk about 
 URL: /privacy-policy
 
 <!-- block: content-prose -->
-## Privacy Policy
-
-### Privacy Policy
+## ​
 
 We are committed to protecting the privacy of individuals who visit our website and use our services. This Privacy Policy outlines how we collect, use, disclose, and protect the information that we gather through our website and during the provision of our services.
 

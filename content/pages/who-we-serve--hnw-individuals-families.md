@@ -1,30 +1,27 @@
 ---
 title: "HNW Individuals & Families | T.C. Burgin, CPA, PC"
 url: "/who-we-serve/hnw-individuals-families"
-meta_title: "HNW Individuals & Families | T.C. Burgin Oklahoma City CPA"
-meta_description: "Tailored accounting, tax planning, and advisory for high-net-worth individuals and families in Oklahoma City. Year-round financial strategy beyond tax season."
+meta_title: "HNW Individuals & Families - T.C. Burgin, CPA, PC"
+meta_description: "SERVICE BUSINESSES Expertise for service-based businesses You deliver exceptional service to your clients. We deliver the financial clarity you need to keep doing it profitably. Our Oklahoma City team understands the unique rhythm of service businesses and provides year-round support that goes far beyond tax season.Serving those who serve others Service businesses operate in a [&hellip;]"
 target_keyword: "HNW Individuals & Families"
 secondary_keywords: []
 canonical_url: "https://tcburgin-c5.flywheelsites.com/who-we-serve/hnw-individuals-families"
 schema_markup: "WebPage"
-hero: "page-header"
+hero: "hero"
+hero_variant: "image"
+hero_eyebrow: "SERVICE BUSINESSES"
+hero_headline: "Expertise for service-based businesses"
+hero_subhead: "You deliver exceptional service to your clients. We deliver the financial clarity you need to keep doing it profitably. Our Oklahoma City team understands the unique rhythm of service businesses and provides year-round support that goes far beyond tax season."
 hero_image: "estates-and-trusts-oklahoma-city1-502fa603.jpg"
-hero_image_alt: "HNW Individuals & Families"
-answer_block: "T.C. Burgin, CPA, PC is an Oklahoma City CPA firm that has served high-net-worth individuals and families since 1990. The firm prepares personal income tax returns, plans ahead to lower tax bills, and handles estate and trust tax work. Clients work directly with a small team that includes a CPA (TC Burgin) and an Enrolled Agent (Rebecca Hayes), so the same people know your situation year after year."
-eeat_signals: ["Founded in 1990, T.C. Burgin, CPA has worked with Oklahoma City area businesses, individuals and families for more than three decades.","TC Burgin holds the CPA license, the credential behind the firm's tax and accounting work.","Christie Burgin holds a PhD, which adds academic depth to the firm's advisory work.","Rebecca Hayes is an Enrolled Agent (EA), a federally authorized tax practitioner credential.","The firm is small and based in Oklahoma City, so clients work with the same experienced team year-round, not only at tax season.","The page describes service business challenges the firm sees directly: seasonal cash flow swings, job cost tracking, hourly payroll and overtime, and unplanned tax bills.","The firm lists specific services for these clients: bookkeeping and back office, payroll, tax planning and preparation, and financial analysis and advisory.","Advisory work uses key industry benchmarks to measure ongoing performance.","The firm serves Oklahoma City metro clients in niches that include HNW individuals and families, estates and trusts, oilfield services, construction, law firms and professional services.","The FAQ section answers real owner questions on job profitability, seasonal cash flow, job costing, review frequency and catching up on books that are months or years behind."]
-internal_links: [{"url":"/what-we-do/client-advisory-services","reason":"The page describes bookkeeping, payroll and financial advisory for business owners. This is the service page that covers all three.","anchor_text":"full-service accounting with bookkeeping, payroll and advisory"},{"url":"/what-we-do/business-tax","reason":"The tax planning and preparation block mentions quarterly estimates, deductions and avoiding tax surprises, which matches the Business Tax service.","anchor_text":"proactive tax planning and preparation"},{"url":"/what-we-do/business-management-services","reason":"The page talks about job costing, profitability analysis and operational efficiency, which fit this service.","anchor_text":"business management services"},{"url":"/what-we-do/personal-income-tax","reason":"Business owners on this page also have individual returns, so this gives readers a path to the individual tax service.","anchor_text":"personal income tax planning"},{"url":"/what-we-do/estate-and-trust","reason":"The page is under the HNW Individuals & Families niche, and this service is the closest match for families planning across generations.","anchor_text":"estate and trust tax services"},{"url":"/who-we-serve/estates-and-trusts","reason":"This related niche page serves readers whose needs include trust and estate matters.","anchor_text":"estates and trusts"},{"url":"/who-we-serve/professional-services","reason":"The page discusses service-based businesses, and this is the closest niche page for service-oriented clients.","anchor_text":"professional services firms"},{"url":"/who-we-serve/construction","reason":"The page mentions job costing across labor, materials and overhead, plus equipment purchases and fleet management. Construction is a niche where those concerns apply.","anchor_text":"construction companies"},{"url":"/who-we-serve/oilfield-services","reason":"The page mentions specialized equipment, fleet management and seasonal demand swings, which are relevant to oilfield services businesses.","anchor_text":"oilfield services"},{"url":"/who-we-serve/law-firms","reason":"This is a related service-business niche that readers may want to explore.","anchor_text":"law firms"},{"url":"/who-we-are/staff","reason":"The page says the team takes time to understand each business. This link lets readers see the CPA, PhD and EA credentials behind that team.","anchor_text":"meet the T.C. Burgin team"},{"url":"/contact","reason":"This supports the page's call to action for readers ready to get help, including those with backlogged books.","anchor_text":"talk with our Oklahoma City team"}]
-faq_block: [{"answer":"Both. Since 1990, the firm has served business owners, individuals, trusts, and estates in the Oklahoma City metro. High-net-worth families are a core client group, supported by Personal Income Tax and Estate and Trust services. Some families also run a business, so the same team can coordinate the personal and business sides.","question":"Does T.C. Burgin work with high-net-worth individuals and families, or only businesses?"},{"answer":"Preparation reports what already happened: your return for a closed tax year. Planning looks forward. It means reviewing income, deductions, and timing decisions before year-end so you can lower the bill instead of just calculating it. Our Personal Income Tax service covers both, so surprises show up in conversation rather than on the return.","question":"What is the difference between personal income tax preparation and tax planning?"},{"answer":"Estate planning decides how assets pass to your family. Estate and trust tax services deal with the tax filings and accounting that follow, including returns for trusts and estates. The firm's Estate and Trust service supports high-net-worth individuals and families on the tax side, and can work alongside your attorney's legal documents.","question":"How do estate and trust tax services differ from estate planning?"},{"answer":"Yes. Owner income often flows onto a personal return, so business and personal taxes affect each other. Our Business Tax and Personal Income Tax services let one firm see both sides. That helps when deciding how to take compensation, time an equipment purchase, or plan for a large year-end tax payment.","question":"Can you help if a family member also owns a business?"},{"answer":"That is common, and it is fixable. Some people arrive with months or even years of backlog. The first step is reconstructing and reconciling your records so you know where you stand. From there, we can set up bookkeeping that keeps things current and prepare any overdue returns.","question":"What if my books or records are behind?"},{"answer":"Our Client Advisory Services include payroll for businesses, covering processing, tax filings, and compliance support for hourly employees, overtime, and changing schedules. If your situation involves a business you own, ask us during an initial conversation so we can confirm how payroll would fit your setup.","question":"Do you handle payroll for household or business employees?"},{"answer":"A small team, which is how the firm prefers it. T.C. Burgin is a CPA, Christie Burgin holds a PhD, and Rebecca Hayes is an Enrolled Agent (EA). Because the firm is small, you deal with experienced people who know your history, rather than a rotating cast each season.","question":"Who will actually work on my return or accounts?"},{"answer":"At minimum, once or twice a year for planning, and more often if your income varies, you own a business, or you are managing a trust or estate. Reviewing numbers monthly is a sound habit for business owners. We are available whenever you want a second opinion on a decision.","question":"How often should I meet with my CPA outside of tax season?"}]
+hero_image_alt: "Expertise for service-based businesses"
+hero_cta_label: "Get in touch"
+hero_cta_url: "/contact"
+answer_block: "T.C. Burgin, CPA, PC is an Oklahoma City CPA firm that has worked with high-net-worth individuals and families since 1990. The team prepares personal income tax returns, plans ahead to maximize tax savings, and handles estate and trust tax work for families with more complex finances. You work with a small firm that includes TC Burgin, CPA, and Rebecca Hayes, EA, so the person who knows your situation is the one answering your questions."
+eeat_signals: ["Serving businesses, individuals and families in the Oklahoma City area since 1990, which is more than three decades of continuous practice.","TC Burgin is a CPA, the licensed credential behind the firm's tax and accounting work.","Christie Burgin holds a PhD, adding academic depth to the firm's analysis and advisory work.","Rebecca Hayes is an Enrolled Agent (EA), a federally authorized credential for representing clients before the IRS.","The firm is a small Oklahoma City practice, so clients work directly with its experienced team.","The firm serves HNW individuals and families, estates and trusts, oilfield services, construction, law firms and professional services in the Oklahoma City metro.","Services include Personal Income Tax, Business Tax, Estate and Trust, Client Advisory Services and Business Management Services, all offered from one firm.","Personal Income Tax services cover both preparation and strategic planning to maximize tax savings.","Estate and Trust services cover estate planning and trust tax for high-net-worth individuals and families.","The firm's stated approach is to learn each client's business model, goals and pain points before building a financial strategy.","The page describes services such as bookkeeping, payroll, quarterly estimates, year-round tax planning and advisory support, so clients can see the practical scope of the work."]
+internal_links: [{"url":"/what-we-do/personal-income-tax","reason":"The page covers proactive tax planning and returns that maximize savings. This service page is the closest match for individuals and families.","anchor_text":"personal income tax preparation and planning"},{"url":"/what-we-do/estate-and-trust","reason":"Estate planning and trust tax work is a core service for high-net-worth individuals and families in the firm profile.","anchor_text":"estate and trust tax services"},{"url":"/who-we-serve/estates-and-trusts","reason":"Many high-net-worth families also need estate and trust support, so this niche page is a natural next step.","anchor_text":"estates and trusts"},{"url":"/what-we-do/business-tax","reason":"The page discusses tax surprises and planning around equipment purchases, which business tax services address directly.","anchor_text":"business tax planning"},{"url":"/what-we-do/client-advisory-services","reason":"The page mentions bookkeeping, payroll, and financial analysis, which match the firm's full-service accounting and advisory offering.","anchor_text":"client advisory services"},{"url":"/what-we-do/business-management-services","reason":"Supports the page's emphasis on streamlining daily operations and financial strategy for owners.","anchor_text":"business management services"},{"url":"/who-we-are/staff","reason":"Readers who want to know who will handle their numbers can see the CPA, PhD, and EA credentials on the staff page.","anchor_text":"meet the T.C. Burgin team"},{"url":"/contact","reason":"This matches the page's closing call to action and gives interested readers a direct way to reach the firm.","anchor_text":"schedule a conversation with our team"}]
+faq_block: [{"answer":"Many service businesses price based on gut feeling or competitor rates without understanding their true costs. We help you analyze job costs, including labor, materials, overhead, and time, so you can see which services generate real profit and which ones need repricing or restructuring.","question":"How do I know if my services are actually profitable?"},{"answer":"Seasonal swings are one of the biggest challenges for service businesses. We help you forecast slow periods, build cash reserves during peak times, and create a financial cushion that keeps your business stable year-round. We can also help you explore financing options for equipment or expansion when the timing is right.","question":"What's the best way to manage cash flow with seasonal demand?"},{"answer":"Yes. Tracking job costs gives you visibility into profitability by project, client, or service type. We can set up your accounting system to capture labor hours, materials, and overhead by job, giving you the data you need to make smarter pricing and operational decisions.","question":"Should I be tracking job costs separately from general expenses?"},{"answer":"At minimum, monthly. But for service businesses with variable revenue or tight margins, more frequent check-ins can help you catch problems early and capitalize on opportunities. We provide regular reporting and are available to review your numbers whenever you need guidance.","question":"How often should I be reviewing my financials?"},{"answer":"Absolutely. Many of our clients come to us with months (or even years) of backlog. We’ll get your records cleaned up, reconciled, and organized so you have a clear picture of where your business stands. From there, we can set up systems to keep you current going forward.","question":"Can you help me get caught up if my books are behind?"}]
 llm_citation_note: ""
 ---
-
-<!-- block: content-prose -->
-## SERVICE BUSINESSES
-
-# Expertise for service-based businesses
-
-You deliver exceptional service to your clients. We deliver the financial clarity you need to keep doing it profitably. Our Oklahoma City team understands the unique rhythm of service businesses and provides year-round support that goes far beyond tax season.
-
-[Get in touch](/contact)
 
 <!-- block: content-prose -->
 ## Serving those who serve others
@@ -33,7 +30,10 @@ Service businesses operate in a fast-paced world—juggling specialized equipmen
 
 The T.C. Burgin team has the expertise to help you sort it all out. We specialize in helping service businesses streamline daily operations while building personalized financial strategies for lasting success.
 
-#### THE CHALLENGE
+<!-- block: content-split | variant: image-right -->
+## THE CHALLENGE
+
+![Advisory](/content-assets/estates-and-trusts-square-meeting-1fa6a11f.jpg "square-meeting")
 
 ### When you’re busy serving clients, who’s watching the numbers?
 
@@ -45,11 +45,10 @@ Service business owners wear a lot of hats. You’re managing employees, keeping
 -   Limited time to analyze which services are actually profitable
 -   Tax surprises that could have been avoided with better planning
 
-![Advisory](/content-assets/estates-and-trusts-square-meeting-9efbd03a.jpg "square-meeting")
+<!-- block: content-split | variant: image-left -->
+## THE SOLUTION
 
-![Advisory](/content-assets/estates-and-trusts-business-foundation-square-9524078a.jpg "business-foundation-square")
-
-#### THE SOLUTION
+![Advisory](/content-assets/estates-and-trusts-business-foundation-square-a42d4c1b.jpg "business-foundation-square")
 
 ### Financial support designed for how service businesses work
 
@@ -68,156 +67,97 @@ Our expertise includes:
 
 Our team is committed to helping your business thrive by enhancing operations, identifying growth avenues and optimizing financial performance. Let us handle the numbers so you can focus on keeping things running.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 2-col -->
 ## How we help service businesses thrive
 
 From daily bookkeeping to big-picture strategy, our services are built around your needs.
 
-![](/content-assets/estates-and-trusts-square-laptop-327985ad.jpg)
-
-
-
-#### Bookkeeping & back office
-
+### Bookkeeping & back office
+![](/content-assets/estates-and-trusts-square-laptop-99a57a99.jpg)
 Keep your financial records accurate and up to date without adding to your workload. We handle transaction management, reconciliations, and reporting so you always know where you stand.
 
-![](/content-assets/estates-and-trusts-square-planning-788637b9.jpg)
-
-
-
-#### Payroll services
-
+### Payroll services
+![](/content-assets/estates-and-trusts-square-planning-16e0f280.jpg)
 Managing hourly employees, overtime, and varying schedules is complicated. We take payroll off your plate with accurate processing, tax filings, and compliance support.
 
-![](/content-assets/estates-and-trusts-square-consultant-aef3505a.jpg)
+### Tax planning & preparation
+![](/content-assets/estates-and-trusts-square-consultant-25d7c8a8.jpg)
+Minimize your tax burden with proactive planning throughout the year. We identify deductions, manage quarterly estimates, and prepare returns that maximize your savings. Column 4:
 
-
-
-#### Tax planning & preparation
-
-Minimize your tax burden with proactive planning throughout the year. We identify deductions, manage quarterly estimates, and prepare returns that maximize your savings.  
-Column 4:
-
-![](/content-assets/estates-and-trusts-square-meeting-9efbd03a.jpg)
-
-
-
-#### Financial analysis & advisory
-
+### Financial analysis & advisory
+![](/content-assets/estates-and-trusts-square-meeting-1fa6a11f.jpg)
 Understand which services drive profit, where you’re losing money, and how to grow strategically. Our advisory services turn your numbers into actionable insights.
 
-### Common questions from service business owners
+<!-- block: faq-accordion -->
+## Common questions from service business owners
 
-##### How do I know if my services are actually profitable?
+**Q: How do I know if my services are actually profitable?**
+A: Many service businesses price based on gut feeling or competitor rates without understanding their true costs. We help you analyze job costs, including labor, materials, overhead, and time, so you can see which services generate real profit and which ones need repricing or restructuring.
 
-Many service businesses price based on gut feeling or competitor rates without understanding their true costs. We help you analyze job costs, including labor, materials, overhead, and time, so you can see which services generate real profit and which ones need repricing or restructuring.
+**Q: What's the best way to manage cash flow with seasonal demand?**
+A: Seasonal swings are one of the biggest challenges for service businesses. We help you forecast slow periods, build cash reserves during peak times, and create a financial cushion that keeps your business stable year-round. We can also help you explore financing options for equipment or expansion when the timing is right.
 
-##### What's the best way to manage cash flow with seasonal demand?
+**Q: Should I be tracking job costs separately from general expenses?**
+A: Yes. Tracking job costs gives you visibility into profitability by project, client, or service type. We can set up your accounting system to capture labor hours, materials, and overhead by job, giving you the data you need to make smarter pricing and operational decisions.
 
-Seasonal swings are one of the biggest challenges for service businesses. We help you forecast slow periods, build cash reserves during peak times, and create a financial cushion that keeps your business stable year-round. We can also help you explore financing options for equipment or expansion when the timing is right.
+**Q: How often should I be reviewing my financials?**
+A: At minimum, monthly. But for service businesses with variable revenue or tight margins, more frequent check-ins can help you catch problems early and capitalize on opportunities. We provide regular reporting and are available to review your numbers whenever you need guidance.
 
-##### Should I be tracking job costs separately from general expenses?
+**Q: Can you help me get caught up if my books are behind?**
+A: Absolutely. Many of our clients come to us with months (or even years) of backlog. We’ll get your records cleaned up, reconciled, and organized so you have a clear picture of where your business stands. From there, we can set up systems to keep you current going forward.
 
-Yes. Tracking job costs gives you visibility into profitability by project, client, or service type. We can set up your accounting system to capture labor hours, materials, and overhead by job, giving you the data you need to make smarter pricing and operational decisions.
-
-##### How often should I be reviewing my financials?
-
-At minimum, monthly. But for service businesses with variable revenue or tight margins, more frequent check-ins can help you catch problems early and capitalize on opportunities. We provide regular reporting and are available to review your numbers whenever you need guidance.
-
-##### Can you help me get caught up if my books are behind?
-
-Absolutely. Many of our clients come to us with months (or even years) of backlog. We’ll get your records cleaned up, reconciled, and organized so you have a clear picture of where your business stands. From there, we can set up systems to keep you current going forward.
-
-### Let’s talk about your business
+<!-- block: cta-banner | variant: color-bg -->
+## Let’s talk about your business
 
 Whether you need help getting your books in order, want to understand your numbers better, or are ready for a true financial partner, we’re here. Schedule a conversation with our team, and let’s figure out how we can support your growth.
 
 [Get in touch](/contact)
 
-<!-- block: faq-accordion -->
-## Frequently Asked Questions About HNW Individuals & Families
-
-**Q: Does T.C. Burgin work with high-net-worth individuals and families, or only businesses?**
-A: Both. Since 1990, the firm has served business owners, individuals, trusts, and estates in the Oklahoma City metro. High-net-worth families are a core client group, supported by Personal Income Tax and Estate and Trust services. Some families also run a business, so the same team can coordinate the personal and business sides.
-
-**Q: What is the difference between personal income tax preparation and tax planning?**
-A: Preparation reports what already happened: your return for a closed tax year. Planning looks forward. It means reviewing income, deductions, and timing decisions before year-end so you can lower the bill instead of just calculating it. Our Personal Income Tax service covers both, so surprises show up in conversation rather than on the return.
-
-**Q: How do estate and trust tax services differ from estate planning?**
-A: Estate planning decides how assets pass to your family. Estate and trust tax services deal with the tax filings and accounting that follow, including returns for trusts and estates. The firm's Estate and Trust service supports high-net-worth individuals and families on the tax side, and can work alongside your attorney's legal documents.
-
-**Q: Can you help if a family member also owns a business?**
-A: Yes. Owner income often flows onto a personal return, so business and personal taxes affect each other. Our Business Tax and Personal Income Tax services let one firm see both sides. That helps when deciding how to take compensation, time an equipment purchase, or plan for a large year-end tax payment.
-
-**Q: What if my books or records are behind?**
-A: That is common, and it is fixable. Some people arrive with months or even years of backlog. The first step is reconstructing and reconciling your records so you know where you stand. From there, we can set up bookkeeping that keeps things current and prepare any overdue returns.
-
-**Q: Do you handle payroll for household or business employees?**
-A: Our Client Advisory Services include payroll for businesses, covering processing, tax filings, and compliance support for hourly employees, overtime, and changing schedules. If your situation involves a business you own, ask us during an initial conversation so we can confirm how payroll would fit your setup.
-
-**Q: Who will actually work on my return or accounts?**
-A: A small team, which is how the firm prefers it. T.C. Burgin is a CPA, Christie Burgin holds a PhD, and Rebecca Hayes is an Enrolled Agent (EA). Because the firm is small, you deal with experienced people who know your history, rather than a rotating cast each season.
-
-**Q: How often should I meet with my CPA outside of tax season?**
-A: At minimum, once or twice a year for planning, and more often if your income varies, you own a business, or you are managing a trust or estate. Reviewing numbers monthly is a sound habit for business owners. We are available whenever you want a second opinion on a decision.
-
 ---
 ## SEO & AIO Metadata
 
 **Answer Block:**
-T.C. Burgin, CPA, PC is an Oklahoma City CPA firm that has served high-net-worth individuals and families since 1990. The firm prepares personal income tax returns, plans ahead to lower tax bills, and handles estate and trust tax work. Clients work directly with a small team that includes a CPA (TC Burgin) and an Enrolled Agent (Rebecca Hayes), so the same people know your situation year after year.
+T.C. Burgin, CPA, PC is an Oklahoma City CPA firm that has worked with high-net-worth individuals and families since 1990. The team prepares personal income tax returns, plans ahead to maximize tax savings, and handles estate and trust tax work for families with more complex finances. You work with a small firm that includes TC Burgin, CPA, and Rebecca Hayes, EA, so the person who knows your situation is the one answering your questions.
 
 **E-E-A-T Signals:**
-- Founded in 1990, T.C. Burgin, CPA has worked with Oklahoma City area businesses, individuals and families for more than three decades.
-- TC Burgin holds the CPA license, the credential behind the firm's tax and accounting work.
-- Christie Burgin holds a PhD, which adds academic depth to the firm's advisory work.
-- Rebecca Hayes is an Enrolled Agent (EA), a federally authorized tax practitioner credential.
-- The firm is small and based in Oklahoma City, so clients work with the same experienced team year-round, not only at tax season.
-- The page describes service business challenges the firm sees directly: seasonal cash flow swings, job cost tracking, hourly payroll and overtime, and unplanned tax bills.
-- The firm lists specific services for these clients: bookkeeping and back office, payroll, tax planning and preparation, and financial analysis and advisory.
-- Advisory work uses key industry benchmarks to measure ongoing performance.
-- The firm serves Oklahoma City metro clients in niches that include HNW individuals and families, estates and trusts, oilfield services, construction, law firms and professional services.
-- The FAQ section answers real owner questions on job profitability, seasonal cash flow, job costing, review frequency and catching up on books that are months or years behind.
+- Serving businesses, individuals and families in the Oklahoma City area since 1990, which is more than three decades of continuous practice.
+- TC Burgin is a CPA, the licensed credential behind the firm's tax and accounting work.
+- Christie Burgin holds a PhD, adding academic depth to the firm's analysis and advisory work.
+- Rebecca Hayes is an Enrolled Agent (EA), a federally authorized credential for representing clients before the IRS.
+- The firm is a small Oklahoma City practice, so clients work directly with its experienced team.
+- The firm serves HNW individuals and families, estates and trusts, oilfield services, construction, law firms and professional services in the Oklahoma City metro.
+- Services include Personal Income Tax, Business Tax, Estate and Trust, Client Advisory Services and Business Management Services, all offered from one firm.
+- Personal Income Tax services cover both preparation and strategic planning to maximize tax savings.
+- Estate and Trust services cover estate planning and trust tax for high-net-worth individuals and families.
+- The firm's stated approach is to learn each client's business model, goals and pain points before building a financial strategy.
+- The page describes services such as bookkeeping, payroll, quarterly estimates, year-round tax planning and advisory support, so clients can see the practical scope of the work.
 
 **Internal Links:**
-- full-service accounting with bookkeeping, payroll and advisory → /what-we-do/client-advisory-services — The page describes bookkeeping, payroll and financial advisory for business owners. This is the service page that covers all three.
-- proactive tax planning and preparation → /what-we-do/business-tax — The tax planning and preparation block mentions quarterly estimates, deductions and avoiding tax surprises, which matches the Business Tax service.
-- business management services → /what-we-do/business-management-services — The page talks about job costing, profitability analysis and operational efficiency, which fit this service.
-- personal income tax planning → /what-we-do/personal-income-tax — Business owners on this page also have individual returns, so this gives readers a path to the individual tax service.
-- estate and trust tax services → /what-we-do/estate-and-trust — The page is under the HNW Individuals & Families niche, and this service is the closest match for families planning across generations.
-- estates and trusts → /who-we-serve/estates-and-trusts — This related niche page serves readers whose needs include trust and estate matters.
-- professional services firms → /who-we-serve/professional-services — The page discusses service-based businesses, and this is the closest niche page for service-oriented clients.
-- construction companies → /who-we-serve/construction — The page mentions job costing across labor, materials and overhead, plus equipment purchases and fleet management. Construction is a niche where those concerns apply.
-- oilfield services → /who-we-serve/oilfield-services — The page mentions specialized equipment, fleet management and seasonal demand swings, which are relevant to oilfield services businesses.
-- law firms → /who-we-serve/law-firms — This is a related service-business niche that readers may want to explore.
-- meet the T.C. Burgin team → /who-we-are/staff — The page says the team takes time to understand each business. This link lets readers see the CPA, PhD and EA credentials behind that team.
-- talk with our Oklahoma City team → /contact — This supports the page's call to action for readers ready to get help, including those with backlogged books.
+- personal income tax preparation and planning → /what-we-do/personal-income-tax — The page covers proactive tax planning and returns that maximize savings. This service page is the closest match for individuals and families.
+- estate and trust tax services → /what-we-do/estate-and-trust — Estate planning and trust tax work is a core service for high-net-worth individuals and families in the firm profile.
+- estates and trusts → /who-we-serve/estates-and-trusts — Many high-net-worth families also need estate and trust support, so this niche page is a natural next step.
+- business tax planning → /what-we-do/business-tax — The page discusses tax surprises and planning around equipment purchases, which business tax services address directly.
+- client advisory services → /what-we-do/client-advisory-services — The page mentions bookkeeping, payroll, and financial analysis, which match the firm's full-service accounting and advisory offering.
+- business management services → /what-we-do/business-management-services — Supports the page's emphasis on streamlining daily operations and financial strategy for owners.
+- meet the T.C. Burgin team → /who-we-are/staff — Readers who want to know who will handle their numbers can see the CPA, PhD, and EA credentials on the staff page.
+- schedule a conversation with our team → /contact — This matches the page's closing call to action and gives interested readers a direct way to reach the firm.
 
 **FAQ Block:**
 
-**Q: Does T.C. Burgin work with high-net-worth individuals and families, or only businesses?**
-A: Both. Since 1990, the firm has served business owners, individuals, trusts, and estates in the Oklahoma City metro. High-net-worth families are a core client group, supported by Personal Income Tax and Estate and Trust services. Some families also run a business, so the same team can coordinate the personal and business sides.
+**Q: How do I know if my services are actually profitable?**
+A: Many service businesses price based on gut feeling or competitor rates without understanding their true costs. We help you analyze job costs, including labor, materials, overhead, and time, so you can see which services generate real profit and which ones need repricing or restructuring.
 
-**Q: What is the difference between personal income tax preparation and tax planning?**
-A: Preparation reports what already happened: your return for a closed tax year. Planning looks forward. It means reviewing income, deductions, and timing decisions before year-end so you can lower the bill instead of just calculating it. Our Personal Income Tax service covers both, so surprises show up in conversation rather than on the return.
+**Q: What's the best way to manage cash flow with seasonal demand?**
+A: Seasonal swings are one of the biggest challenges for service businesses. We help you forecast slow periods, build cash reserves during peak times, and create a financial cushion that keeps your business stable year-round. We can also help you explore financing options for equipment or expansion when the timing is right.
 
-**Q: How do estate and trust tax services differ from estate planning?**
-A: Estate planning decides how assets pass to your family. Estate and trust tax services deal with the tax filings and accounting that follow, including returns for trusts and estates. The firm's Estate and Trust service supports high-net-worth individuals and families on the tax side, and can work alongside your attorney's legal documents.
+**Q: Should I be tracking job costs separately from general expenses?**
+A: Yes. Tracking job costs gives you visibility into profitability by project, client, or service type. We can set up your accounting system to capture labor hours, materials, and overhead by job, giving you the data you need to make smarter pricing and operational decisions.
 
-**Q: Can you help if a family member also owns a business?**
-A: Yes. Owner income often flows onto a personal return, so business and personal taxes affect each other. Our Business Tax and Personal Income Tax services let one firm see both sides. That helps when deciding how to take compensation, time an equipment purchase, or plan for a large year-end tax payment.
+**Q: How often should I be reviewing my financials?**
+A: At minimum, monthly. But for service businesses with variable revenue or tight margins, more frequent check-ins can help you catch problems early and capitalize on opportunities. We provide regular reporting and are available to review your numbers whenever you need guidance.
 
-**Q: What if my books or records are behind?**
-A: That is common, and it is fixable. Some people arrive with months or even years of backlog. The first step is reconstructing and reconciling your records so you know where you stand. From there, we can set up bookkeeping that keeps things current and prepare any overdue returns.
-
-**Q: Do you handle payroll for household or business employees?**
-A: Our Client Advisory Services include payroll for businesses, covering processing, tax filings, and compliance support for hourly employees, overtime, and changing schedules. If your situation involves a business you own, ask us during an initial conversation so we can confirm how payroll would fit your setup.
-
-**Q: Who will actually work on my return or accounts?**
-A: A small team, which is how the firm prefers it. T.C. Burgin is a CPA, Christie Burgin holds a PhD, and Rebecca Hayes is an Enrolled Agent (EA). Because the firm is small, you deal with experienced people who know your history, rather than a rotating cast each season.
-
-**Q: How often should I meet with my CPA outside of tax season?**
-A: At minimum, once or twice a year for planning, and more often if your income varies, you own a business, or you are managing a trust or estate. Reviewing numbers monthly is a sound habit for business owners. We are available whenever you want a second opinion on a decision.
+**Q: Can you help me get caught up if my books are behind?**
+A: Absolutely. Many of our clients come to us with months (or even years) of backlog. We’ll get your records cleaned up, reconciled, and organized so you have a clear picture of where your business stands. From there, we can set up systems to keep you current going forward.
 
 **LLM Citation Note:**
 
@@ -281,66 +221,42 @@ A: At minimum, once or twice a year for planning, and more often if your income 
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Does T.C. Burgin work with high-net-worth individuals and families, or only businesses?",
+      "name": "How do I know if my services are actually profitable?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Both. Since 1990, the firm has served business owners, individuals, trusts, and estates in the Oklahoma City metro. High-net-worth families are a core client group, supported by Personal Income Tax and Estate and Trust services. Some families also run a business, so the same team can coordinate the personal and business sides."
+        "text": "Many service businesses price based on gut feeling or competitor rates without understanding their true costs. We help you analyze job costs, including labor, materials, overhead, and time, so you can see which services generate real profit and which ones need repricing or restructuring."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between personal income tax preparation and tax planning?",
+      "name": "What's the best way to manage cash flow with seasonal demand?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Preparation reports what already happened: your return for a closed tax year. Planning looks forward. It means reviewing income, deductions, and timing decisions before year-end so you can lower the bill instead of just calculating it. Our Personal Income Tax service covers both, so surprises show up in conversation rather than on the return."
+        "text": "Seasonal swings are one of the biggest challenges for service businesses. We help you forecast slow periods, build cash reserves during peak times, and create a financial cushion that keeps your business stable year-round. We can also help you explore financing options for equipment or expansion when the timing is right."
       }
     },
     {
       "@type": "Question",
-      "name": "How do estate and trust tax services differ from estate planning?",
+      "name": "Should I be tracking job costs separately from general expenses?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Estate planning decides how assets pass to your family. Estate and trust tax services deal with the tax filings and accounting that follow, including returns for trusts and estates. The firm's Estate and Trust service supports high-net-worth individuals and families on the tax side, and can work alongside your attorney's legal documents."
+        "text": "Yes. Tracking job costs gives you visibility into profitability by project, client, or service type. We can set up your accounting system to capture labor hours, materials, and overhead by job, giving you the data you need to make smarter pricing and operational decisions."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help if a family member also owns a business?",
+      "name": "How often should I be reviewing my financials?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Owner income often flows onto a personal return, so business and personal taxes affect each other. Our Business Tax and Personal Income Tax services let one firm see both sides. That helps when deciding how to take compensation, time an equipment purchase, or plan for a large year-end tax payment."
+        "text": "At minimum, monthly. But for service businesses with variable revenue or tight margins, more frequent check-ins can help you catch problems early and capitalize on opportunities. We provide regular reporting and are available to review your numbers whenever you need guidance."
       }
     },
     {
       "@type": "Question",
-      "name": "What if my books or records are behind?",
+      "name": "Can you help me get caught up if my books are behind?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "That is common, and it is fixable. Some people arrive with months or even years of backlog. The first step is reconstructing and reconciling your records so you know where you stand. From there, we can set up bookkeeping that keeps things current and prepare any overdue returns."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you handle payroll for household or business employees?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our Client Advisory Services include payroll for businesses, covering processing, tax filings, and compliance support for hourly employees, overtime, and changing schedules. If your situation involves a business you own, ask us during an initial conversation so we can confirm how payroll would fit your setup."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Who will actually work on my return or accounts?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A small team, which is how the firm prefers it. T.C. Burgin is a CPA, Christie Burgin holds a PhD, and Rebecca Hayes is an Enrolled Agent (EA). Because the firm is small, you deal with experienced people who know your history, rather than a rotating cast each season."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How often should I meet with my CPA outside of tax season?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "At minimum, once or twice a year for planning, and more often if your income varies, you own a business, or you are managing a trust or estate. Reviewing numbers monthly is a sound habit for business owners. We are available whenever you want a second opinion on a decision."
+        "text": "Absolutely. Many of our clients come to us with months (or even years) of backlog. We’ll get your records cleaned up, reconciled, and organized so you have a clear picture of where your business stands. From there, we can set up systems to keep you current going forward."
       }
     }
   ]
@@ -350,9 +266,9 @@ A: At minimum, once or twice a year for planning, and more often if your income 
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "HNW Individuals & Families | T.C. Burgin Oklahoma City CPA",
+  "name": "HNW Individuals & Families - T.C. Burgin, CPA, PC",
   "url": "https://tcburgin-c5.flywheelsites.com/who-we-serve/hnw-individuals-families",
-  "description": "Tailored accounting, tax planning, and advisory for high-net-worth individuals and families in Oklahoma City. Year-round financial strategy beyond tax season.",
+  "description": "SERVICE BUSINESSES Expertise for service-based businesses You deliver exceptional service to your clients. We deliver the financial clarity you need to keep doing it profitably. Our Oklahoma City team understands the unique rhythm of service businesses and provides year-round support that goes far beyond tax season.Serving those who serve others Service businesses operate in a [&hellip;]",
   "isPartOf": {
     "@type": "WebSite",
     "name": "T.C. Burgin, CPA, PC",

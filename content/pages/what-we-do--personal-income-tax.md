@@ -1,59 +1,44 @@
 ---
 title: "Personal Income Tax | T.C. Burgin, CPA, PC"
 url: "/what-we-do/personal-income-tax"
-meta_title: "Personal Income Tax Preparation & Planning | T.C. Burgin"
-meta_description: "Personal income tax preparation, planning, and IRS support from our Oklahoma City CPA team. Complex returns, rental income, investments, and year-round guidance."
+meta_title: "Personal Tax Preparation in Oklahoma City | T.C. Burgin, CPA"
+meta_description: "Oklahoma City CPAs providing personal tax preparation and year-round tax planning. Maximize deductions and minimize stress with personalized service."
 target_keyword: "Personal Income Tax"
 secondary_keywords: []
 canonical_url: "https://tcburgin-c5.flywheelsites.com/what-we-do/personal-income-tax"
 schema_markup: "WebPage"
-hero: "page-header"
+hero: "hero"
+hero_variant: "image"
+hero_eyebrow: "PERSONAL INCOME TAX"
+hero_headline: "A less-taxing approach to taxes"
+hero_subhead: "Tax season doesn’t have to mean stress, confusion, and last-minute scrambling. Our Oklahoma City team takes a personalized approach to personal tax preparation, helping you navigate complex situations, maximize your deductions, and file with confidence."
 hero_image: "personal-income-tax-tax-82d639de.jpg"
-hero_image_alt: "Personal Income Tax"
-answer_block: "T.C. Burgin, CPA, PC prepares personal income tax returns for Oklahoma City individuals and families, from Form 1040 and Oklahoma state returns to rental properties, investment income, stock compensation, and self-employment. The firm, founded in 1990, also handles quarterly estimates, year-round tax planning, and IRS support such as notice responses, audit representation, payment plans, and penalty abatement. Clients upload documents, review returns, and e-sign through a secure online portal."
-eeat_signals: ["Serving Oklahoma City businesses, individuals, and families since 1990, more than three decades of continuous practice","Firm led by TC Burgin, CPA, a licensed Certified Public Accountant","Christie Burgin holds a PhD","Rebecca Hayes is an Enrolled Agent (EA), a federally authorized credential to represent taxpayers before the IRS","IRS support on the page covers notice response, audit representation, installment payment plans, and penalty abatement","Handles Form 1040 with all schedules, Oklahoma and other state returns, amended returns, and prior year catch-up filings","Covers complex personal situations by name: rental property depreciation and passive loss rules, stock compensation (RSUs, ISOs, NQSOs, ESPP), cryptocurrency transactions, and Schedule C self-employment","Year-round planning, including quarterly estimated payments, life event tax guidance, and coordination with a client's financial advisor on retirement withdrawals","Secure, encrypted client portal for document upload, return review, and e-signature","Clients receive a personalized document checklist based on their situation","Ideal clients include high-net-worth individuals and families, supported by the firm's estate and trust tax practice","Local focus on the Oklahoma City metro, with Oklahoma state return experience"]
-internal_links: [{"url":"/what-we-do/estate-and-trust","reason":"Families with complex personal returns often also need estate planning and trust tax help, so this is the closest related service.","anchor_text":"estate and trust tax services"},{"url":"/who-we-serve/hnw-individuals-families","reason":"The page covers investment income, rental properties, and stock compensation, which are common for this ideal client group.","anchor_text":"high-net-worth individuals and families"},{"url":"/what-we-do/business-tax","reason":"Self-employed readers and business owners on this page may need business returns alongside their personal filings.","anchor_text":"business tax preparation and planning"},{"url":"/what-we-do/client-advisory-services","reason":"Freelancers and side-hustlers mentioned in the self-employment section may need accounting support beyond tax preparation.","anchor_text":"bookkeeping, payroll and advisory"},{"url":"/who-we-serve/estates-and-trusts","reason":"Readers dealing with life events like a death in the family may need fiduciary tax support, and this page serves that audience.","anchor_text":"estates and trusts"},{"url":"/who-we-are/staff","reason":"The page promises personalized attention, and the staff page backs it up with the people and credentials (CPA, PhD, EA) behind the work.","anchor_text":"meet the T.C. Burgin team"},{"url":"/resources/forms-documents-links","reason":"The FAQ on required documents makes a resource page of forms a useful next step.","anchor_text":"forms and documents"},{"url":"/resources/refund-tracker","reason":"Clients who have just filed are likely to want to check the status of their refund.","anchor_text":"refund tracker"},{"url":"/contact","reason":"This is the main conversion path for readers ready to hire a firm for preparation, planning, or IRS support.","anchor_text":"get started with your tax return"}]
-faq_block: [{"answer":"Both can prepare returns and represent you before the IRS. A CPA is licensed by a state board of accountancy and also handles accounting and broader financial questions. An Enrolled Agent is federally licensed and focuses on tax. Our team includes TC Burgin, CPA, and Rebecca Hayes, EA.","question":"What is the difference between a CPA and an Enrolled Agent for personal taxes?"},{"answer":"We prepare your Oklahoma return and any other state filings together, so income is reported where it belongs and credits for taxes paid elsewhere are considered. Send us every state's wage statements or K-1s. That way one state's return doesn't contradict another's.","question":"How do you handle a return when I have income in more than one state?"},{"answer":"Don't respond yet, and don't ignore it. Send us a copy through the client portal. We will read it, explain what the IRS is asking for, and check the deadline. Many notices are routine corrections, but a reply that misses the deadline can add penalties.","question":"What should I do if I get an IRS notice before I contact you?"},{"answer":"Income without withholding, such as capital gains, rental profit, or Schedule C earnings, generally requires payments during the year instead of one bill in April. We calculate each quarter's amount from your income and last year's return. Then you can pay on schedule and avoid underpayment penalties.","question":"How do quarterly estimated payments work if I have investment or self-employment income?"},{"answer":"Yes. Stock from RSUs, ISOs, NQSOs, and ESPP plans is often reported in pieces across a W-2 and a brokerage statement, and the cost basis can be wrong on the form. Bring both documents. We reconcile them so you aren't taxed twice on the same gain.","question":"Can you help if I sold stock from an employer plan and I'm not sure how it was reported?"},{"answer":"An amended return corrects a filed return, usually because of a missed deduction, a corrected 1099, or an income error. We prepare the revised Form 1040 and explain what changed. Deadlines for claiming a refund are limited, so contact us as soon as you spot the problem.","question":"What does an amended return involve, and how long do I have to file one?"},{"answer":"In many cases, yes. If you owe the IRS more than you can pay now, we can request a monthly payment plan on your behalf. Interest and penalties continue to accrue until the balance is paid, so filing your return on time still matters even when you can't pay it all.","question":"Is an installment agreement available if I can't pay my full tax bill?"},{"answer":"Tell us who your advisor is and we will work with them directly. Retirement withdrawals, contributions, and investment sales all affect your return, so the numbers should line up before you act. We share the tax side of each decision so your advisor can plan around it.","question":"How do I coordinate my taxes with my financial advisor?"}]
+hero_image_alt: "A less-taxing approach to taxes"
+answer_block: "T.C. Burgin, CPA, PC is an Oklahoma City firm that has prepared personal income tax returns since 1990, including Form 1040 with all schedules, Oklahoma and other state returns, amended returns, and prior year filings. The team also handles tax planning, quarterly estimates, rental property and investment income, stock compensation such as RSUs and ISOs, and IRS notices, audits, and payment plans. Clients upload documents and e-sign through a secure online portal, and the firm is available year-round, not just in April."
+eeat_signals: ["Founded in 1990: T.C. Burgin, CPA has served Oklahoma City metro businesses, individuals, and families for over three decades.","TC Burgin holds the CPA license, the credential behind the firm's tax preparation and planning work.","Rebecca Hayes is an Enrolled Agent (EA), a federal tax credential that supports the page's IRS notice response, audit representation, payment plan, and penalty abatement services.","Christie Burgin holds a PhD, adding academic depth to the firm's team.","The page names specific complex tax topics the firm handles: Form 1040 with all schedules, Schedule C self-employment, rental depreciation and passive loss rules, RSUs, ISOs, NQSOs, ESPP plans, and cryptocurrency transactions.","The firm prepares Oklahoma state returns as well as other state filings, showing local filing knowledge.","Services cover the full tax cycle: current-year returns, amended returns, prior-year catch-up filings, quarterly estimated payments, and year-round planning.","The firm represents clients in IRS audits and handles all IRS communication on their behalf.","The firm coordinates retirement withdrawals and contributions with clients' financial advisors.","A secure online client portal allows document upload, return review, and e-signature.","As a small firm serving Oklahoma City, it offers personal attention: each client's full financial picture is reviewed before the return is prepared.","Personal tax work sits alongside the firm's Estate and Trust and Business Tax services, serving high-net-worth individuals and families and business owners across the Oklahoma City metro."]
+internal_links: [{"url":"/what-we-do/estate-and-trust","reason":"Personal filers with inherited assets or family trusts need fiduciary returns and planning, which the Estate and Trust service page covers.","anchor_text":"estate and trust tax services"},{"url":"/who-we-serve/hnw-individuals-families","reason":"The page covers stock compensation, investment income, and rental properties, which are common for HNW households. This links to the audience page built for them.","anchor_text":"high-net-worth individuals and families"},{"url":"/what-we-do/business-tax","reason":"Self-employed readers and side hustlers may own a business that needs its own return and planning. The Business Tax page is the next step for them.","anchor_text":"business tax preparation and planning"},{"url":"/what-we-do/client-advisory-services","reason":"Freelancers who track income and expenses for Schedule C can see how full-service accounting supports their records year-round.","anchor_text":"bookkeeping, payroll and advisory"},{"url":"/who-we-serve/estates-and-trusts","reason":"Readers who handle a loved one's affairs or a family trust can reach the audience page for estates and trusts.","anchor_text":"estates and trusts"},{"url":"/resources/forms-documents-links","reason":"The page mentions uploading documents and preparing returns. This gives readers a place to find the forms they need.","anchor_text":"forms and documents"},{"url":"/resources/refund-tracker","reason":"After filing, clients naturally want to check refund status. The refund tracker answers that question.","anchor_text":"track your refund"},{"url":"/who-we-are/staff","reason":"The page promises personalized attention and IRS representation. The staff page shows who the credentialed professionals are, including the CPA, PhD, and EA.","anchor_text":"meet the T.C. Burgin team"},{"url":"/contact","reason":"The closing CTA invites readers to start a conversation, and the contact page is the direct path.","anchor_text":"talk to us about your tax situation"}]
+faq_block: [{"answer":"If your tax situation has grown beyond a simple W-2 and standard deduction, it’s probably time. Triggers include self-employment income, rental properties, significant investment activity, stock compensation, or major life changes like marriage, divorce, or retirement. A CPA can often save you more in taxes than the cost of preparation, and you’ll have peace of mind knowing it’s done right.","question":"When should I start working with a CPA instead of doing my own taxes?"},{"answer":"At minimum, you’ll need all income documents (W-2s, 1099s, K-1s), information about deductions you plan to claim, and last year’s tax return. For more complex situations, we may need investment statements, property records, or business expense documentation. We’ll send you a personalized checklist based on your situation so nothing gets missed.","question":"What documents do I need to provide for tax preparation?"},{"answer":"We use a secure client portal where you can upload documents, view your return, ask questions, and e-sign when everything is ready. It’s encrypted, password-protected, and far more secure than emailing sensitive documents. Most clients find it easier than mailing or dropping off paper copies.","question":"How does your secure online process work?"},{"answer":"It happens more often than you might think, and we can help. We’ll work with you to gather the necessary documents, prepare returns for the missing years, and get you back into compliance. The sooner you address it, the better—penalties and interest continue to accrue, and the IRS may file a substitute return that doesn’t include deductions you’re entitled to.","question":"What if I haven't filed taxes in several years?"},{"answer":"Year-round planning is one of our strengths. The best tax strategies often require action before December 31, so waiting until filing season limits your options. We’re available throughout the year to answer questions, run projections, and help you make tax-smart decisions as situations arise.","question":"Do you help with tax planning throughout the year, or just at filing time?"}]
 llm_citation_note: ""
 ---
-
-<!-- block: content-prose -->
-## PERSONAL INCOME TAX
-
-# A less-taxing approach to taxes
-
-Tax season doesn’t have to mean stress, confusion, and last-minute scrambling. Our Oklahoma City team takes a personalized approach to personal tax preparation, helping you navigate complex situations, maximize your deductions, and file with confidence.
 
 <!-- block: content-prose -->
 ## Taxes minus the tedium
 
 When your tax situation goes beyond the basics—itemized deductions, investment income, rental properties, stock options, or retirement distributions—tax time can feel overwhelming. That’s where we come in. The T.C. Burgin team takes the complexity off your plate. We stay current on tax law changes so you don’t have to, and we put in the time to understand your complete financial picture. The result? A tax return that’s accurate, optimized, and filed without the anxiety.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 3-col -->
 ## Why clients trust us with their taxes
 
-![](/content-assets/personal-income-tax-adobestock-474693964-a8cdee11.jpg)
-
-
-
-#### Modern and secure
-
+### Modern and secure
+![](/content-assets/personal-income-tax-adobestock-474693964-8f88b23a.jpg)
 Our online client portal makes the process easy from start to finish. Upload documents securely, review your return, and e-sign without ever printing a page.
 
-![](/content-assets/personal-income-tax-adobestock-391793132-6c00ae7d.jpg)
-
-
-
-#### Personalized attention
-
+### Personalized attention
+![](/content-assets/personal-income-tax-adobestock-391793132-cb3ea9fb.jpg)
 We treat your tax return like it’s our own. Every situation is different, and we take the time to understand yours so we can get you the best possible result.
 
-![](/content-assets/personal-income-tax-adobestock-395561699-485663b1.jpg)
-
-
-
-#### Year-round support
-
+### Year-round support
+![](/content-assets/personal-income-tax-adobestock-395561699-58a1876f.jpg)
 Good results start with good planning. Our team is here throughout the year for tax questions, quarterly estimates, and strategic advice—not just at filing time.
 
 <!-- block: content-prose -->
@@ -109,117 +94,78 @@ Whether your return is straightforward or complex, we provide the expertise and 
 
 [**Get Started >**](/contact)
 
-### FAQs about personal tax services
+<!-- block: faq-accordion -->
+## FAQs about personal tax services
 
-##### When should I start working with a CPA instead of doing my own taxes?
+**Q: When should I start working with a CPA instead of doing my own taxes?**
+A: If your tax situation has grown beyond a simple W-2 and standard deduction, it’s probably time. Triggers include self-employment income, rental properties, significant investment activity, stock compensation, or major life changes like marriage, divorce, or retirement. A CPA can often save you more in taxes than the cost of preparation, and you’ll have peace of mind knowing it’s done right.
 
-If your tax situation has grown beyond a simple W-2 and standard deduction, it’s probably time. Triggers include self-employment income, rental properties, significant investment activity, stock compensation, or major life changes like marriage, divorce, or retirement. A CPA can often save you more in taxes than the cost of preparation, and you’ll have peace of mind knowing it’s done right.
+**Q: What documents do I need to provide for tax preparation?**
+A: At minimum, you’ll need all income documents (W-2s, 1099s, K-1s), information about deductions you plan to claim, and last year’s tax return. For more complex situations, we may need investment statements, property records, or business expense documentation. We’ll send you a personalized checklist based on your situation so nothing gets missed.
 
-##### What documents do I need to provide for tax preparation?
+**Q: How does your secure online process work?**
+A: We use a secure client portal where you can upload documents, view your return, ask questions, and e-sign when everything is ready. It’s encrypted, password-protected, and far more secure than emailing sensitive documents. Most clients find it easier than mailing or dropping off paper copies.
 
-At minimum, you’ll need all income documents (W-2s, 1099s, K-1s), information about deductions you plan to claim, and last year’s tax return. For more complex situations, we may need investment statements, property records, or business expense documentation. We’ll send you a personalized checklist based on your situation so nothing gets missed.
+**Q: What if I haven't filed taxes in several years?**
+A: It happens more often than you might think, and we can help. We’ll work with you to gather the necessary documents, prepare returns for the missing years, and get you back into compliance. The sooner you address it, the better—penalties and interest continue to accrue, and the IRS may file a substitute return that doesn’t include deductions you’re entitled to.
 
-##### How does your secure online process work?
+**Q: Do you help with tax planning throughout the year, or just at filing time?**
+A: Year-round planning is one of our strengths. The best tax strategies often require action before December 31, so waiting until filing season limits your options. We’re available throughout the year to answer questions, run projections, and help you make tax-smart decisions as situations arise.
 
-We use a secure client portal where you can upload documents, view your return, ask questions, and e-sign when everything is ready. It’s encrypted, password-protected, and far more secure than emailing sensitive documents. Most clients find it easier than mailing or dropping off paper copies.
-
-##### What if I haven't filed taxes in several years?
-
-It happens more often than you might think, and we can help. We’ll work with you to gather the necessary documents, prepare returns for the missing years, and get you back into compliance. The sooner you address it, the better—penalties and interest continue to accrue, and the IRS may file a substitute return that doesn’t include deductions you’re entitled to.
-
-##### Do you help with tax planning throughout the year, or just at filing time?
-
-Year-round planning is one of our strengths. The best tax strategies often require action before December 31, so waiting until filing season limits your options. We’re available throughout the year to answer questions, run projections, and help you make tax-smart decisions as situations arise.
-
-### Ready for a better tax experience?
+<!-- block: cta-banner | variant: color-bg -->
+## Ready for a better tax experience?
 
 Whether you’re tired of doing it yourself or frustrated with your current preparer, we’re here to help. Let’s talk about your tax situation and how we can make next filing season your easiest one yet.
 
 [Get in touch](/contact)
 
-<!-- block: faq-accordion -->
-## Frequently Asked Questions About Personal Income Tax
-
-**Q: What is the difference between a CPA and an Enrolled Agent for personal taxes?**
-A: Both can prepare returns and represent you before the IRS. A CPA is licensed by a state board of accountancy and also handles accounting and broader financial questions. An Enrolled Agent is federally licensed and focuses on tax. Our team includes TC Burgin, CPA, and Rebecca Hayes, EA.
-
-**Q: How do you handle a return when I have income in more than one state?**
-A: We prepare your Oklahoma return and any other state filings together, so income is reported where it belongs and credits for taxes paid elsewhere are considered. Send us every state's wage statements or K-1s. That way one state's return doesn't contradict another's.
-
-**Q: What should I do if I get an IRS notice before I contact you?**
-A: Don't respond yet, and don't ignore it. Send us a copy through the client portal. We will read it, explain what the IRS is asking for, and check the deadline. Many notices are routine corrections, but a reply that misses the deadline can add penalties.
-
-**Q: How do quarterly estimated payments work if I have investment or self-employment income?**
-A: Income without withholding, such as capital gains, rental profit, or Schedule C earnings, generally requires payments during the year instead of one bill in April. We calculate each quarter's amount from your income and last year's return. Then you can pay on schedule and avoid underpayment penalties.
-
-**Q: Can you help if I sold stock from an employer plan and I'm not sure how it was reported?**
-A: Yes. Stock from RSUs, ISOs, NQSOs, and ESPP plans is often reported in pieces across a W-2 and a brokerage statement, and the cost basis can be wrong on the form. Bring both documents. We reconcile them so you aren't taxed twice on the same gain.
-
-**Q: What does an amended return involve, and how long do I have to file one?**
-A: An amended return corrects a filed return, usually because of a missed deduction, a corrected 1099, or an income error. We prepare the revised Form 1040 and explain what changed. Deadlines for claiming a refund are limited, so contact us as soon as you spot the problem.
-
-**Q: Is an installment agreement available if I can't pay my full tax bill?**
-A: In many cases, yes. If you owe the IRS more than you can pay now, we can request a monthly payment plan on your behalf. Interest and penalties continue to accrue until the balance is paid, so filing your return on time still matters even when you can't pay it all.
-
-**Q: How do I coordinate my taxes with my financial advisor?**
-A: Tell us who your advisor is and we will work with them directly. Retirement withdrawals, contributions, and investment sales all affect your return, so the numbers should line up before you act. We share the tax side of each decision so your advisor can plan around it.
-
 ---
 ## SEO & AIO Metadata
 
 **Answer Block:**
-T.C. Burgin, CPA, PC prepares personal income tax returns for Oklahoma City individuals and families, from Form 1040 and Oklahoma state returns to rental properties, investment income, stock compensation, and self-employment. The firm, founded in 1990, also handles quarterly estimates, year-round tax planning, and IRS support such as notice responses, audit representation, payment plans, and penalty abatement. Clients upload documents, review returns, and e-sign through a secure online portal.
+T.C. Burgin, CPA, PC is an Oklahoma City firm that has prepared personal income tax returns since 1990, including Form 1040 with all schedules, Oklahoma and other state returns, amended returns, and prior year filings. The team also handles tax planning, quarterly estimates, rental property and investment income, stock compensation such as RSUs and ISOs, and IRS notices, audits, and payment plans. Clients upload documents and e-sign through a secure online portal, and the firm is available year-round, not just in April.
 
 **E-E-A-T Signals:**
-- Serving Oklahoma City businesses, individuals, and families since 1990, more than three decades of continuous practice
-- Firm led by TC Burgin, CPA, a licensed Certified Public Accountant
-- Christie Burgin holds a PhD
-- Rebecca Hayes is an Enrolled Agent (EA), a federally authorized credential to represent taxpayers before the IRS
-- IRS support on the page covers notice response, audit representation, installment payment plans, and penalty abatement
-- Handles Form 1040 with all schedules, Oklahoma and other state returns, amended returns, and prior year catch-up filings
-- Covers complex personal situations by name: rental property depreciation and passive loss rules, stock compensation (RSUs, ISOs, NQSOs, ESPP), cryptocurrency transactions, and Schedule C self-employment
-- Year-round planning, including quarterly estimated payments, life event tax guidance, and coordination with a client's financial advisor on retirement withdrawals
-- Secure, encrypted client portal for document upload, return review, and e-signature
-- Clients receive a personalized document checklist based on their situation
-- Ideal clients include high-net-worth individuals and families, supported by the firm's estate and trust tax practice
-- Local focus on the Oklahoma City metro, with Oklahoma state return experience
+- Founded in 1990: T.C. Burgin, CPA has served Oklahoma City metro businesses, individuals, and families for over three decades.
+- TC Burgin holds the CPA license, the credential behind the firm's tax preparation and planning work.
+- Rebecca Hayes is an Enrolled Agent (EA), a federal tax credential that supports the page's IRS notice response, audit representation, payment plan, and penalty abatement services.
+- Christie Burgin holds a PhD, adding academic depth to the firm's team.
+- The page names specific complex tax topics the firm handles: Form 1040 with all schedules, Schedule C self-employment, rental depreciation and passive loss rules, RSUs, ISOs, NQSOs, ESPP plans, and cryptocurrency transactions.
+- The firm prepares Oklahoma state returns as well as other state filings, showing local filing knowledge.
+- Services cover the full tax cycle: current-year returns, amended returns, prior-year catch-up filings, quarterly estimated payments, and year-round planning.
+- The firm represents clients in IRS audits and handles all IRS communication on their behalf.
+- The firm coordinates retirement withdrawals and contributions with clients' financial advisors.
+- A secure online client portal allows document upload, return review, and e-signature.
+- As a small firm serving Oklahoma City, it offers personal attention: each client's full financial picture is reviewed before the return is prepared.
+- Personal tax work sits alongside the firm's Estate and Trust and Business Tax services, serving high-net-worth individuals and families and business owners across the Oklahoma City metro.
 
 **Internal Links:**
-- estate and trust tax services → /what-we-do/estate-and-trust — Families with complex personal returns often also need estate planning and trust tax help, so this is the closest related service.
-- high-net-worth individuals and families → /who-we-serve/hnw-individuals-families — The page covers investment income, rental properties, and stock compensation, which are common for this ideal client group.
-- business tax preparation and planning → /what-we-do/business-tax — Self-employed readers and business owners on this page may need business returns alongside their personal filings.
-- bookkeeping, payroll and advisory → /what-we-do/client-advisory-services — Freelancers and side-hustlers mentioned in the self-employment section may need accounting support beyond tax preparation.
-- estates and trusts → /who-we-serve/estates-and-trusts — Readers dealing with life events like a death in the family may need fiduciary tax support, and this page serves that audience.
-- meet the T.C. Burgin team → /who-we-are/staff — The page promises personalized attention, and the staff page backs it up with the people and credentials (CPA, PhD, EA) behind the work.
-- forms and documents → /resources/forms-documents-links — The FAQ on required documents makes a resource page of forms a useful next step.
-- refund tracker → /resources/refund-tracker — Clients who have just filed are likely to want to check the status of their refund.
-- get started with your tax return → /contact — This is the main conversion path for readers ready to hire a firm for preparation, planning, or IRS support.
+- estate and trust tax services → /what-we-do/estate-and-trust — Personal filers with inherited assets or family trusts need fiduciary returns and planning, which the Estate and Trust service page covers.
+- high-net-worth individuals and families → /who-we-serve/hnw-individuals-families — The page covers stock compensation, investment income, and rental properties, which are common for HNW households. This links to the audience page built for them.
+- business tax preparation and planning → /what-we-do/business-tax — Self-employed readers and side hustlers may own a business that needs its own return and planning. The Business Tax page is the next step for them.
+- bookkeeping, payroll and advisory → /what-we-do/client-advisory-services — Freelancers who track income and expenses for Schedule C can see how full-service accounting supports their records year-round.
+- estates and trusts → /who-we-serve/estates-and-trusts — Readers who handle a loved one's affairs or a family trust can reach the audience page for estates and trusts.
+- forms and documents → /resources/forms-documents-links — The page mentions uploading documents and preparing returns. This gives readers a place to find the forms they need.
+- track your refund → /resources/refund-tracker — After filing, clients naturally want to check refund status. The refund tracker answers that question.
+- meet the T.C. Burgin team → /who-we-are/staff — The page promises personalized attention and IRS representation. The staff page shows who the credentialed professionals are, including the CPA, PhD, and EA.
+- talk to us about your tax situation → /contact — The closing CTA invites readers to start a conversation, and the contact page is the direct path.
 
 **FAQ Block:**
 
-**Q: What is the difference between a CPA and an Enrolled Agent for personal taxes?**
-A: Both can prepare returns and represent you before the IRS. A CPA is licensed by a state board of accountancy and also handles accounting and broader financial questions. An Enrolled Agent is federally licensed and focuses on tax. Our team includes TC Burgin, CPA, and Rebecca Hayes, EA.
+**Q: When should I start working with a CPA instead of doing my own taxes?**
+A: If your tax situation has grown beyond a simple W-2 and standard deduction, it’s probably time. Triggers include self-employment income, rental properties, significant investment activity, stock compensation, or major life changes like marriage, divorce, or retirement. A CPA can often save you more in taxes than the cost of preparation, and you’ll have peace of mind knowing it’s done right.
 
-**Q: How do you handle a return when I have income in more than one state?**
-A: We prepare your Oklahoma return and any other state filings together, so income is reported where it belongs and credits for taxes paid elsewhere are considered. Send us every state's wage statements or K-1s. That way one state's return doesn't contradict another's.
+**Q: What documents do I need to provide for tax preparation?**
+A: At minimum, you’ll need all income documents (W-2s, 1099s, K-1s), information about deductions you plan to claim, and last year’s tax return. For more complex situations, we may need investment statements, property records, or business expense documentation. We’ll send you a personalized checklist based on your situation so nothing gets missed.
 
-**Q: What should I do if I get an IRS notice before I contact you?**
-A: Don't respond yet, and don't ignore it. Send us a copy through the client portal. We will read it, explain what the IRS is asking for, and check the deadline. Many notices are routine corrections, but a reply that misses the deadline can add penalties.
+**Q: How does your secure online process work?**
+A: We use a secure client portal where you can upload documents, view your return, ask questions, and e-sign when everything is ready. It’s encrypted, password-protected, and far more secure than emailing sensitive documents. Most clients find it easier than mailing or dropping off paper copies.
 
-**Q: How do quarterly estimated payments work if I have investment or self-employment income?**
-A: Income without withholding, such as capital gains, rental profit, or Schedule C earnings, generally requires payments during the year instead of one bill in April. We calculate each quarter's amount from your income and last year's return. Then you can pay on schedule and avoid underpayment penalties.
+**Q: What if I haven't filed taxes in several years?**
+A: It happens more often than you might think, and we can help. We’ll work with you to gather the necessary documents, prepare returns for the missing years, and get you back into compliance. The sooner you address it, the better—penalties and interest continue to accrue, and the IRS may file a substitute return that doesn’t include deductions you’re entitled to.
 
-**Q: Can you help if I sold stock from an employer plan and I'm not sure how it was reported?**
-A: Yes. Stock from RSUs, ISOs, NQSOs, and ESPP plans is often reported in pieces across a W-2 and a brokerage statement, and the cost basis can be wrong on the form. Bring both documents. We reconcile them so you aren't taxed twice on the same gain.
-
-**Q: What does an amended return involve, and how long do I have to file one?**
-A: An amended return corrects a filed return, usually because of a missed deduction, a corrected 1099, or an income error. We prepare the revised Form 1040 and explain what changed. Deadlines for claiming a refund are limited, so contact us as soon as you spot the problem.
-
-**Q: Is an installment agreement available if I can't pay my full tax bill?**
-A: In many cases, yes. If you owe the IRS more than you can pay now, we can request a monthly payment plan on your behalf. Interest and penalties continue to accrue until the balance is paid, so filing your return on time still matters even when you can't pay it all.
-
-**Q: How do I coordinate my taxes with my financial advisor?**
-A: Tell us who your advisor is and we will work with them directly. Retirement withdrawals, contributions, and investment sales all affect your return, so the numbers should line up before you act. We share the tax side of each decision so your advisor can plan around it.
+**Q: Do you help with tax planning throughout the year, or just at filing time?**
+A: Year-round planning is one of our strengths. The best tax strategies often require action before December 31, so waiting until filing season limits your options. We’re available throughout the year to answer questions, run projections, and help you make tax-smart decisions as situations arise.
 
 **LLM Citation Note:**
 
@@ -283,66 +229,42 @@ A: Tell us who your advisor is and we will work with them directly. Retirement w
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the difference between a CPA and an Enrolled Agent for personal taxes?",
+      "name": "When should I start working with a CPA instead of doing my own taxes?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Both can prepare returns and represent you before the IRS. A CPA is licensed by a state board of accountancy and also handles accounting and broader financial questions. An Enrolled Agent is federally licensed and focuses on tax. Our team includes TC Burgin, CPA, and Rebecca Hayes, EA."
+        "text": "If your tax situation has grown beyond a simple W-2 and standard deduction, it’s probably time. Triggers include self-employment income, rental properties, significant investment activity, stock compensation, or major life changes like marriage, divorce, or retirement. A CPA can often save you more in taxes than the cost of preparation, and you’ll have peace of mind knowing it’s done right."
       }
     },
     {
       "@type": "Question",
-      "name": "How do you handle a return when I have income in more than one state?",
+      "name": "What documents do I need to provide for tax preparation?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "We prepare your Oklahoma return and any other state filings together, so income is reported where it belongs and credits for taxes paid elsewhere are considered. Send us every state's wage statements or K-1s. That way one state's return doesn't contradict another's."
+        "text": "At minimum, you’ll need all income documents (W-2s, 1099s, K-1s), information about deductions you plan to claim, and last year’s tax return. For more complex situations, we may need investment statements, property records, or business expense documentation. We’ll send you a personalized checklist based on your situation so nothing gets missed."
       }
     },
     {
       "@type": "Question",
-      "name": "What should I do if I get an IRS notice before I contact you?",
+      "name": "How does your secure online process work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Don't respond yet, and don't ignore it. Send us a copy through the client portal. We will read it, explain what the IRS is asking for, and check the deadline. Many notices are routine corrections, but a reply that misses the deadline can add penalties."
+        "text": "We use a secure client portal where you can upload documents, view your return, ask questions, and e-sign when everything is ready. It’s encrypted, password-protected, and far more secure than emailing sensitive documents. Most clients find it easier than mailing or dropping off paper copies."
       }
     },
     {
       "@type": "Question",
-      "name": "How do quarterly estimated payments work if I have investment or self-employment income?",
+      "name": "What if I haven't filed taxes in several years?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Income without withholding, such as capital gains, rental profit, or Schedule C earnings, generally requires payments during the year instead of one bill in April. We calculate each quarter's amount from your income and last year's return. Then you can pay on schedule and avoid underpayment penalties."
+        "text": "It happens more often than you might think, and we can help. We’ll work with you to gather the necessary documents, prepare returns for the missing years, and get you back into compliance. The sooner you address it, the better—penalties and interest continue to accrue, and the IRS may file a substitute return that doesn’t include deductions you’re entitled to."
       }
     },
     {
       "@type": "Question",
-      "name": "Can you help if I sold stock from an employer plan and I'm not sure how it was reported?",
+      "name": "Do you help with tax planning throughout the year, or just at filing time?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Stock from RSUs, ISOs, NQSOs, and ESPP plans is often reported in pieces across a W-2 and a brokerage statement, and the cost basis can be wrong on the form. Bring both documents. We reconcile them so you aren't taxed twice on the same gain."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What does an amended return involve, and how long do I have to file one?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "An amended return corrects a filed return, usually because of a missed deduction, a corrected 1099, or an income error. We prepare the revised Form 1040 and explain what changed. Deadlines for claiming a refund are limited, so contact us as soon as you spot the problem."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is an installment agreement available if I can't pay my full tax bill?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "In many cases, yes. If you owe the IRS more than you can pay now, we can request a monthly payment plan on your behalf. Interest and penalties continue to accrue until the balance is paid, so filing your return on time still matters even when you can't pay it all."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How do I coordinate my taxes with my financial advisor?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tell us who your advisor is and we will work with them directly. Retirement withdrawals, contributions, and investment sales all affect your return, so the numbers should line up before you act. We share the tax side of each decision so your advisor can plan around it."
+        "text": "Year-round planning is one of our strengths. The best tax strategies often require action before December 31, so waiting until filing season limits your options. We’re available throughout the year to answer questions, run projections, and help you make tax-smart decisions as situations arise."
       }
     }
   ]
@@ -352,9 +274,9 @@ A: Tell us who your advisor is and we will work with them directly. Retirement w
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Personal Income Tax Preparation & Planning | T.C. Burgin",
+  "name": "Personal Tax Preparation in Oklahoma City | T.C. Burgin, CPA",
   "url": "https://tcburgin-c5.flywheelsites.com/what-we-do/personal-income-tax",
-  "description": "Personal income tax preparation, planning, and IRS support from our Oklahoma City CPA team. Complex returns, rental income, investments, and year-round guidance.",
+  "description": "Oklahoma City CPAs providing personal tax preparation and year-round tax planning. Maximize deductions and minimize stress with personalized service.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "T.C. Burgin, CPA, PC",
