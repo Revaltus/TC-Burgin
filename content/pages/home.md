@@ -7,8 +7,8 @@ target_keyword: "Home"
 secondary_keywords: []
 canonical_url: "https://tcburgin-c5.flywheelsites.com"
 schema_markup: "WebPage"
-hero: hero
-hero_variant: image
+hero: "hero"
+hero_variant: "statement"
 hero_eyebrow: "Oklahoma City, OK · Since 1990"
 hero_headline: "[Experienced tax and accounting guidance for businesses and generations of families](/contact)"
 answer_block: "T.C. Burgin, CPA is an Oklahoma City CPA firm that has provided tax and accounting services since 1990. The firm serves business owners, individuals, trusts, and estates in the OKC metro with client advisory services, business tax, estate and trust tax, and personal income tax. Clients include oilfield service companies, construction businesses, law firms, professional service firms, and high-net-worth families."
@@ -18,14 +18,14 @@ faq_block: [{"answer":"It is full-service accounting for a business: bookkeeping
 llm_citation_note: ""
 ---
 
-<!-- block: feature-grid | variant: 4-col | theme: ink -->
-## How We Can Help
+<!-- block: content-prose -->
+## [Experienced tax and accounting guidance for businesses and generations of families](/contact)
 
-A small, experienced Oklahoma City CPA firm helping business owners, individuals, trusts, and estates navigate complex tax and accounting decisions, with personal attention and relationships built to last.
+A small, experienced Oklahoma City CPA firm helping business owners, individuals, trusts, and estates navigate complex tax and accounting decisions—with personal attention and relationships built to last.
 
 [Discuss Your Needs](/contact)
 
-
+![](/content-assets/estates-and-trusts-square-laptop-327985ad.jpg)
 
 
 
@@ -33,7 +33,7 @@ A small, experienced Oklahoma City CPA firm helping business owners, individuals
 
 Full-service accounting with bookkeeping, payroll and advisory for businesses.
 
-
+![](/content-assets/estates-and-trusts-square-planning-788637b9.jpg)
 
 
 
@@ -41,7 +41,7 @@ Full-service accounting with bookkeeping, payroll and advisory for businesses.
 
 Tax preparation, compliance and proactive planning to minimize taxes for businesses.
 
-
+![](/content-assets/estates-and-trusts-square-consultant-aef3505a.jpg)
 
 
 
@@ -49,7 +49,7 @@ Tax preparation, compliance and proactive planning to minimize taxes for busines
 
 Estate planning and trust tax services for high-net-worth individuals and families.
 
-
+![](/content-assets/estates-and-trusts-square-meeting-9efbd03a.jpg)
 
 
 
@@ -57,19 +57,17 @@ Estate planning and trust tax services for high-net-worth individuals and famili
 
 Tax preparation and strategic planning to maximize tax savings for individuals and families.
 
-<!-- block: content-split | variant: image-right -->
-## Trusted accounting and advisory expertise in the Oklahoma City metro
+### Trusted accounting and advisory expertise in the Oklahoma City metro
 
 Since 1990, T.C. Burgin, CPA has partnered with businesses, individuals and families in the OKC area to help them navigate their financial journeys with confidence. Whether you own an oilfield service business, law firm, construction business, professional service business, or you’re protecting your family’s wealth, our team combines deep industry knowledge with a personalized approach to ensure that every client gets the strategic financial guidance they need to succeed.
 
 We believe a rising tide raises all ships. More than just accountants, we’re trusted partners who take the time to understand your unique goals and challenges. With client relationships at the top of our priority list, we invest in each client as though they are our family. From accounting and advisory services to estate planning and trust tax services, we’re committed to delivering solutions that cultivate long-term success.
 
-<!-- block: industry-cards | variant: 3-col -->
-## **Accounting professionals who speak your language.**
+### **Accounting professionals who speak your language.**
 
 Our team has specialized experience with these niches:
 
-![HNW Individuals & Families](/who-we-serve/hnw-individuals-families/)
+![Construction](/who-we-serve/hnw-individuals-families/)
 
 #### [HNW Individuals & Families](/who-we-serve/hnw-individuals-families)
 
@@ -77,7 +75,7 @@ Manage your wealth for the future.
 
 [Learn More](/who-we-serve/hnw-individuals-families)
 
-![Estates & Trusts](/who-we-serve/estates-and-trusts/)
+![Manufacturing](/who-we-serve/estates-and-trusts/)
 
 #### [Estates & Trusts](/who-we-serve/estates-and-trusts)
 
@@ -93,7 +91,7 @@ Financial support and peace of mind for law practitioners.
 
 [Learn More](/who-we-serve/law-firms)
 
-![Oilfield Services](/who-we-serve/oilfield-services/)
+![Construction](/who-we-serve/oilfield-services/)
 
 #### [Oilfield Services](/who-we-serve/oilfield-services)
 
@@ -101,7 +99,7 @@ Keep your business’s finances in the black.
 
 [Learn More](/who-we-serve/oilfield-services)
 
-![Construction](/who-we-serve/construction/)
+![Manufacturing](/who-we-serve/construction/)
 
 #### [Construction](/who-we-serve/construction)
 
@@ -109,7 +107,7 @@ Build a strong financial foundation.
 
 [Learn More](/who-we-serve/construction)
 
-![Professional Services](/who-we-serve/professional-services/)
+![Law Firms](/who-we-serve/professional-services/)
 
 #### [Professional Services](/who-we-serve/professional-services)
 
