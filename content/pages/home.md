@@ -7,8 +7,8 @@ target_keyword: "Home"
 secondary_keywords: []
 canonical_url: "https://tcburgin-c5.flywheelsites.com"
 schema_markup: "WebPage"
-hero: "hero"
-hero_variant: "statement"
+hero: hero
+hero_variant: image
 hero_eyebrow: "Oklahoma City, OK · Since 1990"
 hero_headline: "[Experienced tax and accounting guidance for businesses and generations of families](/contact)"
 answer_block: "T.C. Burgin, CPA is an Oklahoma City CPA firm that has provided tax and accounting services since 1990. The firm serves business owners, individuals, trusts, and estates in the OKC metro with client advisory services, business tax, estate and trust tax, and personal income tax. Clients include oilfield service companies, construction businesses, law firms, professional service firms, and high-net-worth families."
