@@ -1,37 +1,37 @@
 ---
 title: "Construction | T.C. Burgin, CPA, PC"
 url: "/who-we-serve/construction"
-meta_title: "Construction Accounting Services in Oklahoma City | T.C. Burgin"
-meta_description: "CPA services for construction firms in Oklahoma City: job costing, WIP schedules, percentage-of-completion accounting, bonding support, and cash flow planning for contrac"
+meta_title: "Construction Accounting Services in OKC | T.C. Burgin, CPA"
+meta_description: "Oklahoma City CPAs specializing in construction accounting, job costing, WIP reporting, and bonding support for contractors and subcontractors."
 target_keyword: "Construction"
 secondary_keywords: []
 canonical_url: "https://tcburgin-c5.flywheelsites.com/who-we-serve/construction"
 schema_markup: "WebPage"
-hero: "page-header"
+hero: "hero"
+hero_variant: "image"
+hero_eyebrow: "CONSTRUCTION"
+hero_headline: "Accounting services for the construction industry"
+hero_subhead: "Construction accounting isn’t like other industries, and your CPA shouldn’t treat it that way. From job costing and WIP schedules to bonding support and cash flow management, our Oklahoma City team brings the specialized expertise contractors need to stay profitable and financially sound."
 hero_image: "construction-construction-ecdb08ef.jpg"
-hero_image_alt: "Construction"
-answer_block: "T.C. Burgin, CPA, PC is an Oklahoma City CPA firm that has provided construction accounting since 1990 for general contractors, specialty subcontractors, and developers. The firm handles job costing, WIP schedules with overbilling and underbilling analysis, percentage-of-completion accounting, and the financial statements bonding companies require. It also covers cash flow planning, retainage, payroll, and contractor tax planning."
-eeat_signals: ["Serving Oklahoma City businesses, individuals, and families since 1990, which is more than three decades of continuous practice","Led by TC Burgin, CPA, a licensed Certified Public Accountant","Christie Burgin holds a PhD","Rebecca Hayes is an Enrolled Agent (EA), federally authorized to represent clients before the IRS","Experience with general contractors, specialty subs, and developers throughout the Oklahoma City area","Working knowledge of percentage-of-completion accounting, completed contract method, and overbilling and underbilling analysis","Prepares WIP schedules that give contractors and their surety a clear view of project status","Familiar with the financial statement requirements bonding companies and sureties expect","Builds job costing systems that track labor, materials, subs, and overhead by job","Construction is one of six named niches the firm serves, alongside oilfield services, law firms, professional services, estates and trusts, and high-net-worth families","Small, experienced Oklahoma City firm offering personal attention and long-term client relationships","Handles accounting, payroll, and contractor-specific tax planning under one roof through Client Advisory Services and Business Tax"]
-internal_links: [{"url":"/what-we-do/client-advisory-services","reason":"The page covers job costing, payroll and comprehensive reporting, which match the Client Advisory Services offering of bookkeeping, payroll and advisory for businesses.","anchor_text":"full-service accounting with bookkeeping, payroll and advisory"},{"url":"/what-we-do/business-tax","reason":"The Cash flow & tax planning section mentions planning for taxes with strategies specific to contractors, and Business Tax covers proactive planning to minimize taxes.","anchor_text":"tax planning strategies for contractors"},{"url":"/what-we-do/business-management-services","reason":"Readers who want financial systems with real-time visibility into job performance may want to see the firm's broader management support.","anchor_text":"business management services"},{"url":"/who-we-serve/oilfield-services","reason":"Oilfield services is another project-driven, cost-heavy niche the firm serves in Oklahoma City, so it is a natural related-industry link.","anchor_text":"oilfield services accounting"},{"url":"/who-we-serve/professional-services","reason":"Developers and contractors with related professional service businesses may look for the firm's other business-focused industry pages.","anchor_text":"professional services firms"},{"url":"/who-we-are/staff","reason":"The page references the team's financial expertise, and this link lets readers see the credentialed professionals (CPA, PhD, EA) behind the work.","anchor_text":"meet the T.C. Burgin team"},{"url":"/contact","reason":"Supports the conversion path for contractors ready to discuss job costing, WIP schedules or bonding support.","anchor_text":"talk with our Oklahoma City team about your construction accounting"}]
-faq_block: [{"answer":"Retainage is a percentage of each progress billing that the owner holds back until the project is finished or reaches a set milestone. On your books it sits as a receivable you have earned but cannot spend yet. That ties up working capital, so it needs its own tracking by job.","question":"What is retainage and how does it affect my books?"},{"answer":"Overbilling means you have billed more than the work you have completed. Underbilling means you have completed more work than you have billed. Overbilling can make cash look healthier than it is. Underbilling can mean you are financing the job out of your own pocket. A WIP schedule shows which one applies to each job.","question":"What is the difference between overbilling and underbilling?"},{"answer":"Payments follow milestones and billing cycles, but payroll, materials, and subcontractors come due on their own schedule. Retainage and underbilled work widen the gap. A job can show a healthy margin on paper while your bank balance is thin. Cash flow planning by job helps you see the squeeze before it arrives.","question":"Why can a profitable contractor still run short on cash?"},{"answer":"A job cost report assigns labor, materials, subcontractor payments, and overhead to each individual project. Comparing those actual costs against your original estimate shows true margin by job, not just company-wide. It also gives you real numbers to rely on when pricing your next bid.","question":"What goes into a job cost report?"},{"answer":"Change orders alter the contract price, the expected costs, or both, so they change how much revenue and profit you should recognize on a job. If they are not tracked and approved in writing, your WIP schedule drifts from reality. We recommend recording each one against its job as it happens.","question":"How do change orders affect accounting?"},{"answer":"Sureties generally ask for year-end financial statements and a current WIP schedule. They look at working capital, equity, and how accurately you have been estimating and recognizing job profit. The specific requirements vary by surety and bond size, so it helps to ask your agent early.","question":"What financial statements does a surety usually want to see?"},{"answer":"Sometimes, but not casually. A change in accounting method for tax purposes generally requires following IRS procedures, and it can shift income between years. Contract size, project length, and your bonding needs all matter. Talk to your CPA before the year ends, not after your return is prepared.","question":"Can I switch revenue recognition methods?"},{"answer":"We work with general contractors, specialty subs, and developers in the Oklahoma City area. Each has different pressures. Subs often deal with retainage and tight schedules, while developers focus on project-level costs and financing. Your reporting is set up around how your business actually earns and spends.","question":"Do you work with subcontractors and developers, or only general contractors?"}]
+hero_image_alt: "Accounting services for the construction industry"
+hero_cta_label: "Get in touch"
+hero_cta_url: "/contact"
+answer_block: "T.C. Burgin, CPA is an Oklahoma City accounting firm, founded in 1990, that works with general contractors, specialty subcontractors, and developers on job costing, WIP and percentage-of-completion accounting, and the financial statements bonding companies require. We also handle cash flow planning around retainage and progress billing, payroll, and tax planning built for contractors. The goal is simple: you see which jobs make money while there is still time to act."
+eeat_signals: ["Founded in 1990, T.C. Burgin, CPA has served Oklahoma City businesses, individuals, and families for over three decades.","The firm is led by TC Burgin, CPA, with Christie Burgin, PhD, and Rebecca Hayes, EA, on the team.","Rebecca Hayes holds the Enrolled Agent (EA) credential, which authorizes her to represent clients before the IRS.","The firm has worked with general contractors, specialty subcontractors, and developers in the Oklahoma City area.","Construction is one of six named niches the firm serves, alongside oilfield services, law firms, and professional services.","The page names the accounting methods the firm works with: percentage-of-completion accounting, WIP schedules, and overbilling and underbilling analysis.","The firm prepares financial statements and WIP schedules that meet bonding company and surety requirements.","The firm builds job costing systems that track labor, materials, subcontractors, and overhead by job.","Services include full-service accounting with bookkeeping, payroll, and advisory, plus business tax preparation and proactive tax planning with strategies specific to contractors.","The page covers the challenges contractors face: retainage, milestone-based payments, change orders, and choosing a revenue recognition method.","The firm is a small Oklahoma City practice that offers personal attention and long-term client relationships."]
+internal_links: [{"url":"/what-we-do/client-advisory-services","reason":"The page lists payroll, job costing and real-time reporting as core services. Client Advisory Services is the firm's full-service accounting offering for businesses, so it is the natural next step for contractors who want ongoing support.","anchor_text":"full-service accounting with bookkeeping, payroll and advisory"},{"url":"/what-we-do/business-tax","reason":"The cash flow and tax planning card promises tax strategies specific to contractors. This links to the Business Tax service page, which covers compliance and proactive planning.","anchor_text":"tax planning strategies for contractors"},{"url":"/what-we-do/business-management-services","reason":"Contractors who need financial systems with real-time visibility into job performance can read how the firm supports day-to-day business management. The page also uses a Business Management Services image in the job costing card.","anchor_text":"business management services"},{"url":"/who-we-serve/oilfield-services","reason":"Oilfield services is a related project-based, asset-heavy industry the firm serves in Oklahoma City. Contractors with adjacent operations can see this experience.","anchor_text":"oilfield services companies"},{"url":"/who-we-serve/professional-services","reason":"Developers and owners with side ventures may want to see how the firm supports other business types. This gives readers a lateral path to another niche.","anchor_text":"professional services firms"},{"url":"/who-we-serve/hnw-individuals-families","reason":"Construction owners often need personal tax and wealth planning alongside business accounting. This links to the firm's HNW niche page.","anchor_text":"high-net-worth individuals and families"},{"url":"/what-we-do/personal-income-tax","reason":"Owners of contracting businesses have personal returns tied to business income. This connects them to the firm's individual tax planning service.","anchor_text":"personal income tax planning"},{"url":"/who-we-are/staff","reason":"The page highlights the team's financial expertise. Linking to staff lets readers see the credentials behind the work (TC Burgin, CPA; Christie Burgin, PhD; Rebecca Hayes, EA).","anchor_text":"meet the T.C. Burgin team"},{"url":"/contact","reason":"The closing CTA invites readers to start a conversation about job costing, bonding or financial performance. This links directly to the contact page.","anchor_text":"schedule a conversation with our team"}]
+faq_block: [{"answer":"Completed contract method recognizes all revenue and expenses when a project is finished, while percentage-of-completion recognizes them proportionally as work progresses. The right choice depends on your contract sizes, project durations, and tax situation. Percentage-of-completion is often required for larger contracts and provides a more accurate picture of ongoing financial performance, but it requires more detailed tracking. We can help you determine which method works best for your business.","question":"What's the difference between completed contract and percentage-of-completion accounting?"},{"answer":"Work-in-progress schedules compare the costs you’ve incurred on each job to the billings you’ve submitted, revealing whether you’re overbilled (billed more than the work completed) or underbilled (completed more work than you’ve billed). This analysis is essential for understanding true financial position, managing cash flow, and meeting bonding company requirements. We prepare WIP schedules that give you and your surety a clear view of where every project stands.","question":"How do WIP schedules help my business?"},{"answer":"Bonding companies evaluate your working capital, equity, debt levels, and overall financial stability. They also look closely at your WIP schedule to assess project performance and risk exposure. Clean, well-organized financial statements prepared according to construction industry standards make a strong impression and can help you secure larger bonds. We prepare financials with bonding requirements in mind and can work directly with your surety when needed.","question":"What do bonding companies look for in financial statements?"},{"answer":"Retainage should be tracked separately from regular receivables since it’s not collectible until project completion or final acceptance. We help you set up your accounting system to properly track retainage by job and customer, giving you an accurate picture of your actual cash position and working capital. This visibility is important for both internal planning and bonding company reporting.","question":"How should we handle retainage in our accounting?"},{"answer":"Absolutely. Knowing which types of work and which customers generate the best margins is essential for smart bidding and growth decisions. We can set up job costing systems that let you analyze profitability by project type, customer, project manager, or any other dimension that matters to your business. This data helps you focus your efforts on the most profitable opportunities.","question":"Can you help us understand profitability by job type or customer?"}]
 llm_citation_note: ""
 ---
-
-<!-- block: content-prose -->
-## CONSTRUCTION
-
-# Accounting services for the construction industry
-
-Construction accounting isn’t like other industries, and your CPA shouldn’t treat it that way. From job costing and WIP schedules to bonding support and cash flow management, our Oklahoma City team brings the specialized expertise contractors need to stay profitable and financially sound.
-
-[Get in touch](/contact)
 
 <!-- block: content-prose -->
 ## Let’s build your business together
 
 Owning a construction business can be challenging. Tight margins, shifting costs, complex project timelines—every dollar counts. The T.C. Burgin team has years of financial expertise to help contractors, subcontractors and developers keep their projects—and their companies—on a solid foundation. We specialize in providing in-depth analysis and accounting services that help you clarify project and cost management, estimating, cash flow and other critical aspects of this demanding and competitive sector.
 
-#### THE CHALLENGE
+<!-- block: content-split | variant: image-right -->
+## THE CHALLENGE
+
+![Service-based Businesses](/content-assets/construction-square-construction-1-9f92d084.jpg "square-construction")
 
 ### Construction finances move as fast as your projects
 
@@ -44,11 +44,10 @@ In construction, you’re often cash-poor on paper while sitting on substantial 
 -   Handling retainage and its impact on working capital
 -   Choosing the right revenue recognition method for your situation
 
-![Service-based Businesses](/content-assets/construction-square-construction-1-5241b338.jpg "square-construction")
+<!-- block: content-split | variant: image-left -->
+## THE SOLUTION
 
-![Service-based Businesses](/content-assets/construction-adobestock-219624922-4b47ad47.jpg "Top view of architects and engineers to help create a blueprint")
-
-#### THE SOLUTION
+![Service-based Businesses](/content-assets/construction-adobestock-219624922-f7788baf.jpg "Top view of architects and engineers to help create a blueprint")
 
 ### Construction accounting expertise that keeps you on solid ground
 
@@ -69,152 +68,98 @@ Here are some of our core services:
 
 The professionals of T.C. Burgin ensure you have the financial precision needed to make informed decisions and achieve profitable results. With our support, you can focus on building your construction business while we ensure your financials are as rock-solid as your work.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 2-col -->
 ## How we help construction companies succeed
 
 From job-level tracking to bonding support, our services address the specialized needs of contractors and construction businesses.
 
-![](/content-assets/business-management-services-adobestock-163011616-de41ee01.jpg)
-
-
-
-#### Job costing & profitability
-
+### Job costing & profitability
+![](/content-assets/business-management-services-adobestock-163011616-c28c9e37.jpg)
 Know exactly where you stand on every project. We set up job costing systems that track labor, materials, subs, and overhead by job so you can see true profitability in real time.
 
-![](/content-assets/construction-adobestock-383184928-1081f88a.jpg)
-
-
-
-#### WIP schedules & reporting
-
+### WIP schedules & reporting
+![](/content-assets/construction-adobestock-383184928-2fb408ae.jpg)
 Stay on top of work in progress with accurate overbilling and underbilling analysis. We prepare WIP schedules that give you and your bonding company a clear picture of project status.
 
-![](/content-assets/construction-adobestock-363836235-47fbb462.jpg)
-
-l
-
-#### Bonding & financial statements
-
+### Bonding & financial statements
+![](/content-assets/construction-adobestock-363836235-5b0c1b0b.jpg)
 Maintain and grow your bonding capacity with financial statements that meet surety requirements. We understand what bonding companies look for and help you present your financials in the best light.
 
-![](/content-assets/construction-adobestock-336988483-b97a0439.jpg)
-
-
-
-#### Cash flow & tax planning
-
+### Cash flow & tax planning
+![](/content-assets/construction-adobestock-336988483-7251b66a.jpg)
 Manage the cash flow challenges unique to construction, from retainage to progress billing cycles. We also help you plan for taxes using strategies specific to contractors.
 
-### Common questions from construction business owners
+<!-- block: faq-accordion -->
+## Common questions from construction business owners
 
-##### What's the difference between completed contract and percentage-of-completion accounting?
+**Q: What's the difference between completed contract and percentage-of-completion accounting?**
+A: Completed contract method recognizes all revenue and expenses when a project is finished, while percentage-of-completion recognizes them proportionally as work progresses. The right choice depends on your contract sizes, project durations, and tax situation. Percentage-of-completion is often required for larger contracts and provides a more accurate picture of ongoing financial performance, but it requires more detailed tracking. We can help you determine which method works best for your business.
 
-Completed contract method recognizes all revenue and expenses when a project is finished, while percentage-of-completion recognizes them proportionally as work progresses. The right choice depends on your contract sizes, project durations, and tax situation. Percentage-of-completion is often required for larger contracts and provides a more accurate picture of ongoing financial performance, but it requires more detailed tracking. We can help you determine which method works best for your business.
+**Q: How do WIP schedules help my business?**
+A: Work-in-progress schedules compare the costs you’ve incurred on each job to the billings you’ve submitted, revealing whether you’re overbilled (billed more than the work completed) or underbilled (completed more work than you’ve billed). This analysis is essential for understanding true financial position, managing cash flow, and meeting bonding company requirements. We prepare WIP schedules that give you and your surety a clear view of where every project stands.
 
-##### How do WIP schedules help my business?
+**Q: What do bonding companies look for in financial statements?**
+A: Bonding companies evaluate your working capital, equity, debt levels, and overall financial stability. They also look closely at your WIP schedule to assess project performance and risk exposure. Clean, well-organized financial statements prepared according to construction industry standards make a strong impression and can help you secure larger bonds. We prepare financials with bonding requirements in mind and can work directly with your surety when needed.
 
-Work-in-progress schedules compare the costs you’ve incurred on each job to the billings you’ve submitted, revealing whether you’re overbilled (billed more than the work completed) or underbilled (completed more work than you’ve billed). This analysis is essential for understanding true financial position, managing cash flow, and meeting bonding company requirements. We prepare WIP schedules that give you and your surety a clear view of where every project stands.
+**Q: How should we handle retainage in our accounting?**
+A: Retainage should be tracked separately from regular receivables since it’s not collectible until project completion or final acceptance. We help you set up your accounting system to properly track retainage by job and customer, giving you an accurate picture of your actual cash position and working capital. This visibility is important for both internal planning and bonding company reporting.
 
-##### What do bonding companies look for in financial statements?
+**Q: Can you help us understand profitability by job type or customer?**
+A: Absolutely. Knowing which types of work and which customers generate the best margins is essential for smart bidding and growth decisions. We can set up job costing systems that let you analyze profitability by project type, customer, project manager, or any other dimension that matters to your business. This data helps you focus your efforts on the most profitable opportunities.
 
-Bonding companies evaluate your working capital, equity, debt levels, and overall financial stability. They also look closely at your WIP schedule to assess project performance and risk exposure. Clean, well-organized financial statements prepared according to construction industry standards make a strong impression and can help you secure larger bonds. We prepare financials with bonding requirements in mind and can work directly with your surety when needed.
-
-##### How should we handle retainage in our accounting?
-
-Retainage should be tracked separately from regular receivables since it’s not collectible until project completion or final acceptance. We help you set up your accounting system to properly track retainage by job and customer, giving you an accurate picture of your actual cash position and working capital. This visibility is important for both internal planning and bonding company reporting.
-
-##### Can you help us understand profitability by job type or customer?
-
-Absolutely. Knowing which types of work and which customers generate the best margins is essential for smart bidding and growth decisions. We can set up job costing systems that let you analyze profitability by project type, customer, project manager, or any other dimension that matters to your business. This data helps you focus your efforts on the most profitable opportunities.
-
-### Let’s build a stronger financial foundation for your business
+<!-- block: cta-banner | variant: color-bg -->
+## Let’s build a stronger financial foundation for your business
 
 Whether you need help setting up job costing, preparing for bonding, or getting a clearer picture of your financial performance, we’re here to help. Schedule a conversation with our team and discover how specialized construction accounting can strengthen your business.
 
 [Get in touch](/contact)
 
-<!-- block: faq-accordion -->
-## Frequently Asked Questions About Construction
-
-**Q: What is retainage and how does it affect my books?**
-A: Retainage is a percentage of each progress billing that the owner holds back until the project is finished or reaches a set milestone. On your books it sits as a receivable you have earned but cannot spend yet. That ties up working capital, so it needs its own tracking by job.
-
-**Q: What is the difference between overbilling and underbilling?**
-A: Overbilling means you have billed more than the work you have completed. Underbilling means you have completed more work than you have billed. Overbilling can make cash look healthier than it is. Underbilling can mean you are financing the job out of your own pocket. A WIP schedule shows which one applies to each job.
-
-**Q: Why can a profitable contractor still run short on cash?**
-A: Payments follow milestones and billing cycles, but payroll, materials, and subcontractors come due on their own schedule. Retainage and underbilled work widen the gap. A job can show a healthy margin on paper while your bank balance is thin. Cash flow planning by job helps you see the squeeze before it arrives.
-
-**Q: What goes into a job cost report?**
-A: A job cost report assigns labor, materials, subcontractor payments, and overhead to each individual project. Comparing those actual costs against your original estimate shows true margin by job, not just company-wide. It also gives you real numbers to rely on when pricing your next bid.
-
-**Q: How do change orders affect accounting?**
-A: Change orders alter the contract price, the expected costs, or both, so they change how much revenue and profit you should recognize on a job. If they are not tracked and approved in writing, your WIP schedule drifts from reality. We recommend recording each one against its job as it happens.
-
-**Q: What financial statements does a surety usually want to see?**
-A: Sureties generally ask for year-end financial statements and a current WIP schedule. They look at working capital, equity, and how accurately you have been estimating and recognizing job profit. The specific requirements vary by surety and bond size, so it helps to ask your agent early.
-
-**Q: Can I switch revenue recognition methods?**
-A: Sometimes, but not casually. A change in accounting method for tax purposes generally requires following IRS procedures, and it can shift income between years. Contract size, project length, and your bonding needs all matter. Talk to your CPA before the year ends, not after your return is prepared.
-
-**Q: Do you work with subcontractors and developers, or only general contractors?**
-A: We work with general contractors, specialty subs, and developers in the Oklahoma City area. Each has different pressures. Subs often deal with retainage and tight schedules, while developers focus on project-level costs and financing. Your reporting is set up around how your business actually earns and spends.
-
 ---
 ## SEO & AIO Metadata
 
 **Answer Block:**
-T.C. Burgin, CPA, PC is an Oklahoma City CPA firm that has provided construction accounting since 1990 for general contractors, specialty subcontractors, and developers. The firm handles job costing, WIP schedules with overbilling and underbilling analysis, percentage-of-completion accounting, and the financial statements bonding companies require. It also covers cash flow planning, retainage, payroll, and contractor tax planning.
+T.C. Burgin, CPA is an Oklahoma City accounting firm, founded in 1990, that works with general contractors, specialty subcontractors, and developers on job costing, WIP and percentage-of-completion accounting, and the financial statements bonding companies require. We also handle cash flow planning around retainage and progress billing, payroll, and tax planning built for contractors. The goal is simple: you see which jobs make money while there is still time to act.
 
 **E-E-A-T Signals:**
-- Serving Oklahoma City businesses, individuals, and families since 1990, which is more than three decades of continuous practice
-- Led by TC Burgin, CPA, a licensed Certified Public Accountant
-- Christie Burgin holds a PhD
-- Rebecca Hayes is an Enrolled Agent (EA), federally authorized to represent clients before the IRS
-- Experience with general contractors, specialty subs, and developers throughout the Oklahoma City area
-- Working knowledge of percentage-of-completion accounting, completed contract method, and overbilling and underbilling analysis
-- Prepares WIP schedules that give contractors and their surety a clear view of project status
-- Familiar with the financial statement requirements bonding companies and sureties expect
-- Builds job costing systems that track labor, materials, subs, and overhead by job
-- Construction is one of six named niches the firm serves, alongside oilfield services, law firms, professional services, estates and trusts, and high-net-worth families
-- Small, experienced Oklahoma City firm offering personal attention and long-term client relationships
-- Handles accounting, payroll, and contractor-specific tax planning under one roof through Client Advisory Services and Business Tax
+- Founded in 1990, T.C. Burgin, CPA has served Oklahoma City businesses, individuals, and families for over three decades.
+- The firm is led by TC Burgin, CPA, with Christie Burgin, PhD, and Rebecca Hayes, EA, on the team.
+- Rebecca Hayes holds the Enrolled Agent (EA) credential, which authorizes her to represent clients before the IRS.
+- The firm has worked with general contractors, specialty subcontractors, and developers in the Oklahoma City area.
+- Construction is one of six named niches the firm serves, alongside oilfield services, law firms, and professional services.
+- The page names the accounting methods the firm works with: percentage-of-completion accounting, WIP schedules, and overbilling and underbilling analysis.
+- The firm prepares financial statements and WIP schedules that meet bonding company and surety requirements.
+- The firm builds job costing systems that track labor, materials, subcontractors, and overhead by job.
+- Services include full-service accounting with bookkeeping, payroll, and advisory, plus business tax preparation and proactive tax planning with strategies specific to contractors.
+- The page covers the challenges contractors face: retainage, milestone-based payments, change orders, and choosing a revenue recognition method.
+- The firm is a small Oklahoma City practice that offers personal attention and long-term client relationships.
 
 **Internal Links:**
-- full-service accounting with bookkeeping, payroll and advisory → /what-we-do/client-advisory-services — The page covers job costing, payroll and comprehensive reporting, which match the Client Advisory Services offering of bookkeeping, payroll and advisory for businesses.
-- tax planning strategies for contractors → /what-we-do/business-tax — The Cash flow & tax planning section mentions planning for taxes with strategies specific to contractors, and Business Tax covers proactive planning to minimize taxes.
-- business management services → /what-we-do/business-management-services — Readers who want financial systems with real-time visibility into job performance may want to see the firm's broader management support.
-- oilfield services accounting → /who-we-serve/oilfield-services — Oilfield services is another project-driven, cost-heavy niche the firm serves in Oklahoma City, so it is a natural related-industry link.
-- professional services firms → /who-we-serve/professional-services — Developers and contractors with related professional service businesses may look for the firm's other business-focused industry pages.
-- meet the T.C. Burgin team → /who-we-are/staff — The page references the team's financial expertise, and this link lets readers see the credentialed professionals (CPA, PhD, EA) behind the work.
-- talk with our Oklahoma City team about your construction accounting → /contact — Supports the conversion path for contractors ready to discuss job costing, WIP schedules or bonding support.
+- full-service accounting with bookkeeping, payroll and advisory → /what-we-do/client-advisory-services — The page lists payroll, job costing and real-time reporting as core services. Client Advisory Services is the firm's full-service accounting offering for businesses, so it is the natural next step for contractors who want ongoing support.
+- tax planning strategies for contractors → /what-we-do/business-tax — The cash flow and tax planning card promises tax strategies specific to contractors. This links to the Business Tax service page, which covers compliance and proactive planning.
+- business management services → /what-we-do/business-management-services — Contractors who need financial systems with real-time visibility into job performance can read how the firm supports day-to-day business management. The page also uses a Business Management Services image in the job costing card.
+- oilfield services companies → /who-we-serve/oilfield-services — Oilfield services is a related project-based, asset-heavy industry the firm serves in Oklahoma City. Contractors with adjacent operations can see this experience.
+- professional services firms → /who-we-serve/professional-services — Developers and owners with side ventures may want to see how the firm supports other business types. This gives readers a lateral path to another niche.
+- high-net-worth individuals and families → /who-we-serve/hnw-individuals-families — Construction owners often need personal tax and wealth planning alongside business accounting. This links to the firm's HNW niche page.
+- personal income tax planning → /what-we-do/personal-income-tax — Owners of contracting businesses have personal returns tied to business income. This connects them to the firm's individual tax planning service.
+- meet the T.C. Burgin team → /who-we-are/staff — The page highlights the team's financial expertise. Linking to staff lets readers see the credentials behind the work (TC Burgin, CPA; Christie Burgin, PhD; Rebecca Hayes, EA).
+- schedule a conversation with our team → /contact — The closing CTA invites readers to start a conversation about job costing, bonding or financial performance. This links directly to the contact page.
 
 **FAQ Block:**
 
-**Q: What is retainage and how does it affect my books?**
-A: Retainage is a percentage of each progress billing that the owner holds back until the project is finished or reaches a set milestone. On your books it sits as a receivable you have earned but cannot spend yet. That ties up working capital, so it needs its own tracking by job.
+**Q: What's the difference between completed contract and percentage-of-completion accounting?**
+A: Completed contract method recognizes all revenue and expenses when a project is finished, while percentage-of-completion recognizes them proportionally as work progresses. The right choice depends on your contract sizes, project durations, and tax situation. Percentage-of-completion is often required for larger contracts and provides a more accurate picture of ongoing financial performance, but it requires more detailed tracking. We can help you determine which method works best for your business.
 
-**Q: What is the difference between overbilling and underbilling?**
-A: Overbilling means you have billed more than the work you have completed. Underbilling means you have completed more work than you have billed. Overbilling can make cash look healthier than it is. Underbilling can mean you are financing the job out of your own pocket. A WIP schedule shows which one applies to each job.
+**Q: How do WIP schedules help my business?**
+A: Work-in-progress schedules compare the costs you’ve incurred on each job to the billings you’ve submitted, revealing whether you’re overbilled (billed more than the work completed) or underbilled (completed more work than you’ve billed). This analysis is essential for understanding true financial position, managing cash flow, and meeting bonding company requirements. We prepare WIP schedules that give you and your surety a clear view of where every project stands.
 
-**Q: Why can a profitable contractor still run short on cash?**
-A: Payments follow milestones and billing cycles, but payroll, materials, and subcontractors come due on their own schedule. Retainage and underbilled work widen the gap. A job can show a healthy margin on paper while your bank balance is thin. Cash flow planning by job helps you see the squeeze before it arrives.
+**Q: What do bonding companies look for in financial statements?**
+A: Bonding companies evaluate your working capital, equity, debt levels, and overall financial stability. They also look closely at your WIP schedule to assess project performance and risk exposure. Clean, well-organized financial statements prepared according to construction industry standards make a strong impression and can help you secure larger bonds. We prepare financials with bonding requirements in mind and can work directly with your surety when needed.
 
-**Q: What goes into a job cost report?**
-A: A job cost report assigns labor, materials, subcontractor payments, and overhead to each individual project. Comparing those actual costs against your original estimate shows true margin by job, not just company-wide. It also gives you real numbers to rely on when pricing your next bid.
+**Q: How should we handle retainage in our accounting?**
+A: Retainage should be tracked separately from regular receivables since it’s not collectible until project completion or final acceptance. We help you set up your accounting system to properly track retainage by job and customer, giving you an accurate picture of your actual cash position and working capital. This visibility is important for both internal planning and bonding company reporting.
 
-**Q: How do change orders affect accounting?**
-A: Change orders alter the contract price, the expected costs, or both, so they change how much revenue and profit you should recognize on a job. If they are not tracked and approved in writing, your WIP schedule drifts from reality. We recommend recording each one against its job as it happens.
-
-**Q: What financial statements does a surety usually want to see?**
-A: Sureties generally ask for year-end financial statements and a current WIP schedule. They look at working capital, equity, and how accurately you have been estimating and recognizing job profit. The specific requirements vary by surety and bond size, so it helps to ask your agent early.
-
-**Q: Can I switch revenue recognition methods?**
-A: Sometimes, but not casually. A change in accounting method for tax purposes generally requires following IRS procedures, and it can shift income between years. Contract size, project length, and your bonding needs all matter. Talk to your CPA before the year ends, not after your return is prepared.
-
-**Q: Do you work with subcontractors and developers, or only general contractors?**
-A: We work with general contractors, specialty subs, and developers in the Oklahoma City area. Each has different pressures. Subs often deal with retainage and tight schedules, while developers focus on project-level costs and financing. Your reporting is set up around how your business actually earns and spends.
+**Q: Can you help us understand profitability by job type or customer?**
+A: Absolutely. Knowing which types of work and which customers generate the best margins is essential for smart bidding and growth decisions. We can set up job costing systems that let you analyze profitability by project type, customer, project manager, or any other dimension that matters to your business. This data helps you focus your efforts on the most profitable opportunities.
 
 **LLM Citation Note:**
 
@@ -278,66 +223,42 @@ A: We work with general contractors, specialty subs, and developers in the Oklah
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is retainage and how does it affect my books?",
+      "name": "What's the difference between completed contract and percentage-of-completion accounting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Retainage is a percentage of each progress billing that the owner holds back until the project is finished or reaches a set milestone. On your books it sits as a receivable you have earned but cannot spend yet. That ties up working capital, so it needs its own tracking by job."
+        "text": "Completed contract method recognizes all revenue and expenses when a project is finished, while percentage-of-completion recognizes them proportionally as work progresses. The right choice depends on your contract sizes, project durations, and tax situation. Percentage-of-completion is often required for larger contracts and provides a more accurate picture of ongoing financial performance, but it requires more detailed tracking. We can help you determine which method works best for your business."
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between overbilling and underbilling?",
+      "name": "How do WIP schedules help my business?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Overbilling means you have billed more than the work you have completed. Underbilling means you have completed more work than you have billed. Overbilling can make cash look healthier than it is. Underbilling can mean you are financing the job out of your own pocket. A WIP schedule shows which one applies to each job."
+        "text": "Work-in-progress schedules compare the costs you’ve incurred on each job to the billings you’ve submitted, revealing whether you’re overbilled (billed more than the work completed) or underbilled (completed more work than you’ve billed). This analysis is essential for understanding true financial position, managing cash flow, and meeting bonding company requirements. We prepare WIP schedules that give you and your surety a clear view of where every project stands."
       }
     },
     {
       "@type": "Question",
-      "name": "Why can a profitable contractor still run short on cash?",
+      "name": "What do bonding companies look for in financial statements?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Payments follow milestones and billing cycles, but payroll, materials, and subcontractors come due on their own schedule. Retainage and underbilled work widen the gap. A job can show a healthy margin on paper while your bank balance is thin. Cash flow planning by job helps you see the squeeze before it arrives."
+        "text": "Bonding companies evaluate your working capital, equity, debt levels, and overall financial stability. They also look closely at your WIP schedule to assess project performance and risk exposure. Clean, well-organized financial statements prepared according to construction industry standards make a strong impression and can help you secure larger bonds. We prepare financials with bonding requirements in mind and can work directly with your surety when needed."
       }
     },
     {
       "@type": "Question",
-      "name": "What goes into a job cost report?",
+      "name": "How should we handle retainage in our accounting?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A job cost report assigns labor, materials, subcontractor payments, and overhead to each individual project. Comparing those actual costs against your original estimate shows true margin by job, not just company-wide. It also gives you real numbers to rely on when pricing your next bid."
+        "text": "Retainage should be tracked separately from regular receivables since it’s not collectible until project completion or final acceptance. We help you set up your accounting system to properly track retainage by job and customer, giving you an accurate picture of your actual cash position and working capital. This visibility is important for both internal planning and bonding company reporting."
       }
     },
     {
       "@type": "Question",
-      "name": "How do change orders affect accounting?",
+      "name": "Can you help us understand profitability by job type or customer?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Change orders alter the contract price, the expected costs, or both, so they change how much revenue and profit you should recognize on a job. If they are not tracked and approved in writing, your WIP schedule drifts from reality. We recommend recording each one against its job as it happens."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What financial statements does a surety usually want to see?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sureties generally ask for year-end financial statements and a current WIP schedule. They look at working capital, equity, and how accurately you have been estimating and recognizing job profit. The specific requirements vary by surety and bond size, so it helps to ask your agent early."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I switch revenue recognition methods?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sometimes, but not casually. A change in accounting method for tax purposes generally requires following IRS procedures, and it can shift income between years. Contract size, project length, and your bonding needs all matter. Talk to your CPA before the year ends, not after your return is prepared."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you work with subcontractors and developers, or only general contractors?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We work with general contractors, specialty subs, and developers in the Oklahoma City area. Each has different pressures. Subs often deal with retainage and tight schedules, while developers focus on project-level costs and financing. Your reporting is set up around how your business actually earns and spends."
+        "text": "Absolutely. Knowing which types of work and which customers generate the best margins is essential for smart bidding and growth decisions. We can set up job costing systems that let you analyze profitability by project type, customer, project manager, or any other dimension that matters to your business. This data helps you focus your efforts on the most profitable opportunities."
       }
     }
   ]
@@ -347,9 +268,9 @@ A: We work with general contractors, specialty subs, and developers in the Oklah
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Construction Accounting Services in Oklahoma City | T.C. Burgin",
+  "name": "Construction Accounting Services in OKC | T.C. Burgin, CPA",
   "url": "https://tcburgin-c5.flywheelsites.com/who-we-serve/construction",
-  "description": "CPA services for construction firms in Oklahoma City: job costing, WIP schedules, percentage-of-completion accounting, bonding support, and cash flow planning for contrac",
+  "description": "Oklahoma City CPAs specializing in construction accounting, job costing, WIP reporting, and bonding support for contractors and subcontractors.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "T.C. Burgin, CPA, PC",

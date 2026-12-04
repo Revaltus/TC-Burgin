@@ -1,28 +1,25 @@
 ---
 title: "Client Advisory Services | T.C. Burgin, CPA, PC"
 url: "/what-we-do/client-advisory-services"
-meta_title: "Client Advisory Services | T.C. Burgin CPA"
-meta_description: "Accounting, bookkeeping, payroll, budgeting, and financial analysis from T.C. Burgin CPA. Get ongoing financial insight and fixed monthly pricing for your business."
+meta_title: "Client Advisory Services in OKC | T.C. Burgin, CPA"
+meta_description: "T.C. Burgin offers bookkeeping, payroll, accounting, and proactive business guidance to help business owners in the OKC area."
 target_keyword: "Client Advisory Services"
 secondary_keywords: []
 canonical_url: "https://tcburgin-c5.flywheelsites.com/what-we-do/client-advisory-services"
 schema_markup: "WebPage"
-hero: "page-header"
+hero: "hero"
+hero_variant: "image"
+hero_eyebrow: "CLIENT ADVISORY SERVICES"
+hero_headline: "Financial insight to help your business move forward"
+hero_subhead: "Strategic planning that provides confidence in your business’s financial position"
 hero_image: "client-advisory-services-back-office-support-7b93f532.jpg"
-hero_image_alt: "Client Advisory Services"
-answer_block: "Client advisory services from T.C. Burgin, CPA combine bookkeeping, payroll through Gusto, and accounting with budgeting, forecasting, and financial analysis for Oklahoma City businesses. Pricing is a fixed monthly fee, so there are no billing surprises. The firm has served OKC-area business owners since 1990, and can step up to controller or virtual CFO support when decisions get bigger."
-eeat_signals: ["Serving Oklahoma City businesses, individuals, and families since 1990, more than three decades of continuous practice","TC Burgin is a Certified Public Accountant (CPA), the licensed professional behind the firm's accounting and attest work","Christie Burgin holds a PhD, adding academic depth to the firm's financial analysis and advisory work","Rebecca Hayes is an Enrolled Agent (EA), federally authorized to represent clients before the IRS","Compilation and review engagements are offered, which are CPA-performed attest-level services for outside stakeholders","Payroll runs on Gusto, a named platform, with unlimited monthly payrolls, free administration, and no hidden fees","Fixed monthly pricing is stated on the page, so clients know what to expect before they commit","Services are specific and named: bookkeeping, payroll, accounting, controller services, and virtual CFO services","Budgeting and forecasting work includes annual budget development, monthly budget-to-actual variance analysis, rolling forecasts, and cash flow projections","Experience with Oklahoma City metro industries, including oilfield services, construction, law firms, and professional services","Small firm model with personal attention, where clients work directly with experienced professionals and build long-term relationships"]
-internal_links: [{"url":"/what-we-do/business-management-services","reason":"The page covers controller and virtual CFO support. Business management services is the closest related offering for owners who want more help running the business.","anchor_text":"business management services"},{"url":"/what-we-do/business-tax","reason":"Business owners who use CAS for clean books and financial reporting also need tax preparation and proactive planning. Linking the two connects accounting to tax decisions.","anchor_text":"business tax planning and compliance"},{"url":"/who-we-serve/construction","reason":"The page uses construction imagery and covers job-relevant topics like cash flow planning and cost analysis. Construction is one of the firm's named niches.","anchor_text":"construction companies"},{"url":"/who-we-serve/oilfield-services","reason":"Budgeting, forecasting, and cash flow projections matter to oilfield services firms, a named niche. This gives those visitors a direct path to industry-specific information.","anchor_text":"oilfield services businesses"},{"url":"/who-we-serve/law-firms","reason":"Law firms are an ideal client type that can use outsourced bookkeeping, payroll, and financial reporting. The link supports niche relevance.","anchor_text":"law firms"},{"url":"/who-we-serve/professional-services","reason":"Professional services firms benefit from fixed monthly pricing and time saved on bookkeeping and payroll, both of which the page highlights.","anchor_text":"professional services firms"},{"url":"/who-we-are/staff","reason":"The page promises experienced guidance and a trusted relationship. The staff page shows the credentialed people (CPA, PhD, EA) who deliver the work.","anchor_text":"meet the team behind your accounting"},{"url":"/contact","reason":"Visitors ready to act on bookkeeping, payroll, or advisory support need a clear next step. This matches the page's Get Started calls to action.","anchor_text":"talk with us about your books and payroll"}]
-faq_block: [{"answer":"Bookkeeping records what happened: classifying transactions, tracking expenses, and reconciling accounts. Client advisory services include bookkeeping, then add payroll, financial reporting, budgeting, and guidance on what the numbers mean. You get clean books plus someone who reads them with you and helps you decide what to do next.","question":"What is the difference between bookkeeping and client advisory services?"},{"answer":"A compilation formats your financial data into proper financial statements. It gives cost-effective reporting, but no assurance. A review adds analytics and questions from our team, so we can provide limited assurance that the statements need no major changes. Review engagements are usually what outside stakeholders ask for.","question":"What is the difference between a compilation and a review engagement?"},{"answer":"A bookkeeper keeps records current. A controller oversees accounting, internal financial processes, and reporting. A Virtual CFO looks forward: long-term planning, profitability analysis, and support for major business decisions. Many businesses start with bookkeeping and controller support, then add CFO-level guidance as decisions get bigger.","question":"What does a Virtual CFO do that a bookkeeper or controller does not?"},{"answer":"You pay a set monthly fee for the services you choose, so you can budget for accounting the same way you budget for rent. Payroll is similar: unlimited monthly payrolls, free administration, and no hidden fees. Ask us about your situation and we will explain what your monthly fee covers.","question":"How does fixed monthly pricing work?"},{"answer":"Gusto is our preferred payroll platform because it offers big-business features built for small business clients. Employees get a digital dashboard and mobile app, and it integrates with other tools. It also supports benefits like health insurance, 401(k), and workers' comp, and we can help you choose plans.","question":"Why do you use Gusto for payroll?"},{"answer":"Yes. Our ongoing accounting and close support includes aligning workflows with the software you already use. We handle account reconciliation and prepare standard monthly or quarterly financial statements. You do not need to start over with a new system just to work with us.","question":"Can you help if my business already has accounting software?"},{"answer":"Tax planning focuses on minimizing what you owe. Budgeting and forecasting focus on running the business through the year. We build budgets from your actual performance data, compare budget to actual each month, and project cash flow so you can see shortfalls coming. Both inform each other.","question":"How does budgeting and forecasting differ from my tax planning?"},{"answer":"Our Oklahoma City clients include oilfield services, construction, law firms, and professional services businesses. The common thread is an owner who wants accurate books, timely payroll, and clear reporting without spending evenings on them. If your business has outgrown spreadsheets or a part-time bookkeeper, this service fits.","question":"What kinds of businesses use client advisory services?"}]
+hero_image_alt: "Financial insight to help your business move forward"
+answer_block: "Client Advisory Services from T.C. Burgin, CPA in Oklahoma City give business owners full-service accounting in one place: bookkeeping, payroll through Gusto, financial statements, and advisory work such as budgeting, forecasting, and KPI tracking. Pricing is a fixed monthly fee, so there are no billing surprises. The firm has served Oklahoma City businesses since 1990."
+eeat_signals: ["Serving Oklahoma City businesses, individuals, and families since 1990, which is more than three decades of continuous practice.","Led by TC Burgin, CPA, a licensed Certified Public Accountant.","Christie Burgin holds a PhD, which adds academic depth to the firm's financial guidance.","Rebecca Hayes is an Enrolled Agent (EA), a federally authorized tax credential.","Compilation and review engagements are described on the page. Those are formal CPA-performed attest-related services, and review engagements provide limited assurance for outside stakeholders.","Payroll runs on Gusto, which the firm names as its preferred platform. Services include benefits support for health insurance, 401(k), and workers' comp.","Client Advisory Services cover bookkeeping, payroll, accounting, controller services, and virtual CFO support under one roof for Oklahoma City metro business owners.","Fixed monthly pricing and unlimited monthly payrolls with free administration are stated on the page, so clients know costs up front.","Budgeting, forecasting, KPI tracking, and industry benchmarking are spelled out with specific deliverables, such as monthly budget-to-actual variance analysis and rolling forecasts.","The firm works with Oilfield Services, Construction, Law Firms, and Professional Services businesses in the Oklahoma City metro, as well as HNW individuals, estates, and trusts.","A small firm structure means clients work with an experienced team that builds long-term relationships, which matches the firm's positioning."]
+internal_links: [{"url":"/what-we-do/business-management-services","reason":"The page covers controller and virtual CFO support. Business Management Services is the closest related offering for owners who want broader oversight.","anchor_text":"business management services"},{"url":"/what-we-do/business-tax","reason":"Clients who get monthly bookkeeping and financial reporting also need tax preparation and planning built on those records.","anchor_text":"business tax planning"},{"url":"/who-we-serve/construction","reason":"A page image is tagged construction, and the budgeting, COGS and cash flow content fits contractors. The link points to the firm's construction niche.","anchor_text":"accounting for construction companies"},{"url":"/who-we-serve/oilfield-services","reason":"KPI tracking, cash flow projections and expense analysis are relevant to oilfield services businesses, one of the firm's ideal client niches.","anchor_text":"oilfield services accounting"},{"url":"/who-we-serve/law-firms","reason":"Law firms are a listed niche, and the bookkeeping, bill pay, invoicing and reporting content applies to their operations.","anchor_text":"accounting for law firms"},{"url":"/who-we-serve/professional-services","reason":"Fixed monthly pricing, KPI dashboards and financial analysis suit professional services firms, a listed client niche.","anchor_text":"professional services firms"},{"url":"/who-we-are/staff","reason":"The page promises experienced guidance from the team. This link lets readers see the CPA, PhD and EA credentials behind it.","anchor_text":"meet the T.C. Burgin team"},{"url":"/contact","reason":"This gives readers ready to ask about fixed monthly pricing or advisory support a direct next step.","anchor_text":"talk with our team about your business"}]
+faq_block: [{"answer":"We assess your business needs and transaction volume during our initial consultation, then provide a flat monthly rate that covers all the services in your chosen plan. No hourly billing, no surprise","question":"How does the fixed monthly fee work?"},{"answer":"Absolutely. We work through secure online platforms that give you real-time access to your books, reports, and documents whenever you need them. You’ll never be in the dark about your own finances. Many clients tell us they actually have better visibility into their numbers after outsourcing than they did when handling everything themselves.","question":"Will I still have access to my financial data?"},{"answer":"That’s exactly why we offer three service levels. Our Standard plan adds payroll to the core reconciliation and tax services without requiring full bookkeeping support. We’ll help you find the right fit based on what you actually need, not what we want to sell you.","question":"What if I only need help with payroll, not full bookkeeping?"},{"answer":"We make the transition as smooth as possible. We’ll work with your existing records, clean up any backlog if needed, and get your accounts set up in our system. Most clients are fully onboarded within a few weeks, and we handle the heavy lifting so you don’t have to.","question":"How do you handle the transition from our current system?"},{"answer":"Yes. We work with QuickBooks Online, QuickBooks Desktop, and other major platforms. If you’re happy with your current software, we’ll work within it. If you’re open to a change or starting fresh, we can recommend the best solution for your business and handle the setup.","question":"Can you work with our existing accounting software?"}]
 llm_citation_note: ""
 ---
-
-<!-- block: content-prose -->
-## CLIENT ADVISORY SERVICES
-
-# **Financial insight to help your business move forward**
-
-Strategic planning that provides confidence in your business’s financial position
 
 <!-- block: content-prose -->
 ## More than accounting. A partner in your business’s future.
@@ -33,31 +30,19 @@ At T.C. Burgin CPA, our Client Advisory Services (CAS) bring together reliable a
 
 With ongoing financial insight and experienced guidance from our team, you gain a clearer picture of your financial health, greater confidence in your decisions, and a trusted partner invested in your long-term success.
 
-<!-- block: content-prose -->
+<!-- block: service-cards | variant: 3-col -->
 ## Why business owners choose client advisory services
 
-![](/content-assets/construction-adobestock-336988483-b97a0439.jpg)
-
-
-
-#### Confidence
-
+### Confidence
+![](/content-assets/construction-adobestock-336988483-7251b66a.jpg)
 Trust that your accounting work is processed accurately and on time, every time. No more wondering if things are falling through the cracks.
 
-![](/content-assets/client-advisory-services-adobestock-223462370-4e8a57e4.jpg)
-
-
-
-#### Efficiency
-
+### Efficiency
+![](/content-assets/client-advisory-services-adobestock-223462370-afe3e4c7.jpg)
 Take back the hours you’ve been spending on bookkeeping and payroll. Put that time toward growing your business instead.
 
-![](/content-assets/construction-adobestock-383184928-1081f88a.jpg)
-
-
-
-#### Economy
-
+### Economy
+![](/content-assets/construction-adobestock-383184928-2fb408ae.jpg)
 Fixed monthly pricing means no billing surprises. You’ll know exactly what to expect, making it easy to budget for your accounting needs.
 
 <!-- block: content-prose -->
@@ -179,115 +164,76 @@ What’s included:
 
 [**Get Started >**](/contact)
 
-### FAQs about outsourced accounting
+<!-- block: faq-accordion -->
+## FAQs about outsourced accounting
 
-##### How does the fixed monthly fee work?
+**Q: How does the fixed monthly fee work?**
+A: We assess your business needs and transaction volume during our initial consultation, then provide a flat monthly rate that covers all the services in your chosen plan. No hourly billing, no surprise
 
-We assess your business needs and transaction volume during our initial consultation, then provide a flat monthly rate that covers all the services in your chosen plan. No hourly billing, no surprise
+**Q: Will I still have access to my financial data?**
+A: Absolutely. We work through secure online platforms that give you real-time access to your books, reports, and documents whenever you need them. You’ll never be in the dark about your own finances. Many clients tell us they actually have better visibility into their numbers after outsourcing than they did when handling everything themselves.
 
-##### Will I still have access to my financial data?
+**Q: What if I only need help with payroll, not full bookkeeping?**
+A: That’s exactly why we offer three service levels. Our Standard plan adds payroll to the core reconciliation and tax services without requiring full bookkeeping support. We’ll help you find the right fit based on what you actually need, not what we want to sell you.
 
-Absolutely. We work through secure online platforms that give you real-time access to your books, reports, and documents whenever you need them. You’ll never be in the dark about your own finances. Many clients tell us they actually have better visibility into their numbers after outsourcing than they did when handling everything themselves.
+**Q: How do you handle the transition from our current system?**
+A: We make the transition as smooth as possible. We’ll work with your existing records, clean up any backlog if needed, and get your accounts set up in our system. Most clients are fully onboarded within a few weeks, and we handle the heavy lifting so you don’t have to.
 
-##### What if I only need help with payroll, not full bookkeeping?
+**Q: Can you work with our existing accounting software?**
+A: Yes. We work with QuickBooks Online, QuickBooks Desktop, and other major platforms. If you’re happy with your current software, we’ll work within it. If you’re open to a change or starting fresh, we can recommend the best solution for your business and handle the setup.
 
-That’s exactly why we offer three service levels. Our Standard plan adds payroll to the core reconciliation and tax services without requiring full bookkeeping support. We’ll help you find the right fit based on what you actually need, not what we want to sell you.
-
-##### How do you handle the transition from our current system?
-
-We make the transition as smooth as possible. We’ll work with your existing records, clean up any backlog if needed, and get your accounts set up in our system. Most clients are fully onboarded within a few weeks, and we handle the heavy lifting so you don’t have to.
-
-##### Can you work with our existing accounting software?
-
-Yes. We work with QuickBooks Online, QuickBooks Desktop, and other major platforms. If you’re happy with your current software, we’ll work within it. If you’re open to a change or starting fresh, we can recommend the best solution for your business and handle the setup.
-
-### Ready to take your back office off your plate?
+<!-- block: cta-banner | variant: color-bg -->
+## Ready to take your back office off your plate?
 
 Stop spending your valuable time on bookkeeping and payroll. Let’s talk about how our back office support services can free you up to focus on what you do best.
 
 [Get in touch](/contact)
 
-<!-- block: faq-accordion -->
-## Frequently Asked Questions About Client Advisory Services
-
-**Q: What is the difference between bookkeeping and client advisory services?**
-A: Bookkeeping records what happened: classifying transactions, tracking expenses, and reconciling accounts. Client advisory services include bookkeeping, then add payroll, financial reporting, budgeting, and guidance on what the numbers mean. You get clean books plus someone who reads them with you and helps you decide what to do next.
-
-**Q: What is the difference between a compilation and a review engagement?**
-A: A compilation formats your financial data into proper financial statements. It gives cost-effective reporting, but no assurance. A review adds analytics and questions from our team, so we can provide limited assurance that the statements need no major changes. Review engagements are usually what outside stakeholders ask for.
-
-**Q: What does a Virtual CFO do that a bookkeeper or controller does not?**
-A: A bookkeeper keeps records current. A controller oversees accounting, internal financial processes, and reporting. A Virtual CFO looks forward: long-term planning, profitability analysis, and support for major business decisions. Many businesses start with bookkeeping and controller support, then add CFO-level guidance as decisions get bigger.
-
-**Q: How does fixed monthly pricing work?**
-A: You pay a set monthly fee for the services you choose, so you can budget for accounting the same way you budget for rent. Payroll is similar: unlimited monthly payrolls, free administration, and no hidden fees. Ask us about your situation and we will explain what your monthly fee covers.
-
-**Q: Why do you use Gusto for payroll?**
-A: Gusto is our preferred payroll platform because it offers big-business features built for small business clients. Employees get a digital dashboard and mobile app, and it integrates with other tools. It also supports benefits like health insurance, 401(k), and workers' comp, and we can help you choose plans.
-
-**Q: Can you help if my business already has accounting software?**
-A: Yes. Our ongoing accounting and close support includes aligning workflows with the software you already use. We handle account reconciliation and prepare standard monthly or quarterly financial statements. You do not need to start over with a new system just to work with us.
-
-**Q: How does budgeting and forecasting differ from my tax planning?**
-A: Tax planning focuses on minimizing what you owe. Budgeting and forecasting focus on running the business through the year. We build budgets from your actual performance data, compare budget to actual each month, and project cash flow so you can see shortfalls coming. Both inform each other.
-
-**Q: What kinds of businesses use client advisory services?**
-A: Our Oklahoma City clients include oilfield services, construction, law firms, and professional services businesses. The common thread is an owner who wants accurate books, timely payroll, and clear reporting without spending evenings on them. If your business has outgrown spreadsheets or a part-time bookkeeper, this service fits.
-
 ---
 ## SEO & AIO Metadata
 
 **Answer Block:**
-Client advisory services from T.C. Burgin, CPA combine bookkeeping, payroll through Gusto, and accounting with budgeting, forecasting, and financial analysis for Oklahoma City businesses. Pricing is a fixed monthly fee, so there are no billing surprises. The firm has served OKC-area business owners since 1990, and can step up to controller or virtual CFO support when decisions get bigger.
+Client Advisory Services from T.C. Burgin, CPA in Oklahoma City give business owners full-service accounting in one place: bookkeeping, payroll through Gusto, financial statements, and advisory work such as budgeting, forecasting, and KPI tracking. Pricing is a fixed monthly fee, so there are no billing surprises. The firm has served Oklahoma City businesses since 1990.
 
 **E-E-A-T Signals:**
-- Serving Oklahoma City businesses, individuals, and families since 1990, more than three decades of continuous practice
-- TC Burgin is a Certified Public Accountant (CPA), the licensed professional behind the firm's accounting and attest work
-- Christie Burgin holds a PhD, adding academic depth to the firm's financial analysis and advisory work
-- Rebecca Hayes is an Enrolled Agent (EA), federally authorized to represent clients before the IRS
-- Compilation and review engagements are offered, which are CPA-performed attest-level services for outside stakeholders
-- Payroll runs on Gusto, a named platform, with unlimited monthly payrolls, free administration, and no hidden fees
-- Fixed monthly pricing is stated on the page, so clients know what to expect before they commit
-- Services are specific and named: bookkeeping, payroll, accounting, controller services, and virtual CFO services
-- Budgeting and forecasting work includes annual budget development, monthly budget-to-actual variance analysis, rolling forecasts, and cash flow projections
-- Experience with Oklahoma City metro industries, including oilfield services, construction, law firms, and professional services
-- Small firm model with personal attention, where clients work directly with experienced professionals and build long-term relationships
+- Serving Oklahoma City businesses, individuals, and families since 1990, which is more than three decades of continuous practice.
+- Led by TC Burgin, CPA, a licensed Certified Public Accountant.
+- Christie Burgin holds a PhD, which adds academic depth to the firm's financial guidance.
+- Rebecca Hayes is an Enrolled Agent (EA), a federally authorized tax credential.
+- Compilation and review engagements are described on the page. Those are formal CPA-performed attest-related services, and review engagements provide limited assurance for outside stakeholders.
+- Payroll runs on Gusto, which the firm names as its preferred platform. Services include benefits support for health insurance, 401(k), and workers' comp.
+- Client Advisory Services cover bookkeeping, payroll, accounting, controller services, and virtual CFO support under one roof for Oklahoma City metro business owners.
+- Fixed monthly pricing and unlimited monthly payrolls with free administration are stated on the page, so clients know costs up front.
+- Budgeting, forecasting, KPI tracking, and industry benchmarking are spelled out with specific deliverables, such as monthly budget-to-actual variance analysis and rolling forecasts.
+- The firm works with Oilfield Services, Construction, Law Firms, and Professional Services businesses in the Oklahoma City metro, as well as HNW individuals, estates, and trusts.
+- A small firm structure means clients work with an experienced team that builds long-term relationships, which matches the firm's positioning.
 
 **Internal Links:**
-- business management services → /what-we-do/business-management-services — The page covers controller and virtual CFO support. Business management services is the closest related offering for owners who want more help running the business.
-- business tax planning and compliance → /what-we-do/business-tax — Business owners who use CAS for clean books and financial reporting also need tax preparation and proactive planning. Linking the two connects accounting to tax decisions.
-- construction companies → /who-we-serve/construction — The page uses construction imagery and covers job-relevant topics like cash flow planning and cost analysis. Construction is one of the firm's named niches.
-- oilfield services businesses → /who-we-serve/oilfield-services — Budgeting, forecasting, and cash flow projections matter to oilfield services firms, a named niche. This gives those visitors a direct path to industry-specific information.
-- law firms → /who-we-serve/law-firms — Law firms are an ideal client type that can use outsourced bookkeeping, payroll, and financial reporting. The link supports niche relevance.
-- professional services firms → /who-we-serve/professional-services — Professional services firms benefit from fixed monthly pricing and time saved on bookkeeping and payroll, both of which the page highlights.
-- meet the team behind your accounting → /who-we-are/staff — The page promises experienced guidance and a trusted relationship. The staff page shows the credentialed people (CPA, PhD, EA) who deliver the work.
-- talk with us about your books and payroll → /contact — Visitors ready to act on bookkeeping, payroll, or advisory support need a clear next step. This matches the page's Get Started calls to action.
+- business management services → /what-we-do/business-management-services — The page covers controller and virtual CFO support. Business Management Services is the closest related offering for owners who want broader oversight.
+- business tax planning → /what-we-do/business-tax — Clients who get monthly bookkeeping and financial reporting also need tax preparation and planning built on those records.
+- accounting for construction companies → /who-we-serve/construction — A page image is tagged construction, and the budgeting, COGS and cash flow content fits contractors. The link points to the firm's construction niche.
+- oilfield services accounting → /who-we-serve/oilfield-services — KPI tracking, cash flow projections and expense analysis are relevant to oilfield services businesses, one of the firm's ideal client niches.
+- accounting for law firms → /who-we-serve/law-firms — Law firms are a listed niche, and the bookkeeping, bill pay, invoicing and reporting content applies to their operations.
+- professional services firms → /who-we-serve/professional-services — Fixed monthly pricing, KPI dashboards and financial analysis suit professional services firms, a listed client niche.
+- meet the T.C. Burgin team → /who-we-are/staff — The page promises experienced guidance from the team. This link lets readers see the CPA, PhD and EA credentials behind it.
+- talk with our team about your business → /contact — This gives readers ready to ask about fixed monthly pricing or advisory support a direct next step.
 
 **FAQ Block:**
 
-**Q: What is the difference between bookkeeping and client advisory services?**
-A: Bookkeeping records what happened: classifying transactions, tracking expenses, and reconciling accounts. Client advisory services include bookkeeping, then add payroll, financial reporting, budgeting, and guidance on what the numbers mean. You get clean books plus someone who reads them with you and helps you decide what to do next.
+**Q: How does the fixed monthly fee work?**
+A: We assess your business needs and transaction volume during our initial consultation, then provide a flat monthly rate that covers all the services in your chosen plan. No hourly billing, no surprise
 
-**Q: What is the difference between a compilation and a review engagement?**
-A: A compilation formats your financial data into proper financial statements. It gives cost-effective reporting, but no assurance. A review adds analytics and questions from our team, so we can provide limited assurance that the statements need no major changes. Review engagements are usually what outside stakeholders ask for.
+**Q: Will I still have access to my financial data?**
+A: Absolutely. We work through secure online platforms that give you real-time access to your books, reports, and documents whenever you need them. You’ll never be in the dark about your own finances. Many clients tell us they actually have better visibility into their numbers after outsourcing than they did when handling everything themselves.
 
-**Q: What does a Virtual CFO do that a bookkeeper or controller does not?**
-A: A bookkeeper keeps records current. A controller oversees accounting, internal financial processes, and reporting. A Virtual CFO looks forward: long-term planning, profitability analysis, and support for major business decisions. Many businesses start with bookkeeping and controller support, then add CFO-level guidance as decisions get bigger.
+**Q: What if I only need help with payroll, not full bookkeeping?**
+A: That’s exactly why we offer three service levels. Our Standard plan adds payroll to the core reconciliation and tax services without requiring full bookkeeping support. We’ll help you find the right fit based on what you actually need, not what we want to sell you.
 
-**Q: How does fixed monthly pricing work?**
-A: You pay a set monthly fee for the services you choose, so you can budget for accounting the same way you budget for rent. Payroll is similar: unlimited monthly payrolls, free administration, and no hidden fees. Ask us about your situation and we will explain what your monthly fee covers.
+**Q: How do you handle the transition from our current system?**
+A: We make the transition as smooth as possible. We’ll work with your existing records, clean up any backlog if needed, and get your accounts set up in our system. Most clients are fully onboarded within a few weeks, and we handle the heavy lifting so you don’t have to.
 
-**Q: Why do you use Gusto for payroll?**
-A: Gusto is our preferred payroll platform because it offers big-business features built for small business clients. Employees get a digital dashboard and mobile app, and it integrates with other tools. It also supports benefits like health insurance, 401(k), and workers' comp, and we can help you choose plans.
-
-**Q: Can you help if my business already has accounting software?**
-A: Yes. Our ongoing accounting and close support includes aligning workflows with the software you already use. We handle account reconciliation and prepare standard monthly or quarterly financial statements. You do not need to start over with a new system just to work with us.
-
-**Q: How does budgeting and forecasting differ from my tax planning?**
-A: Tax planning focuses on minimizing what you owe. Budgeting and forecasting focus on running the business through the year. We build budgets from your actual performance data, compare budget to actual each month, and project cash flow so you can see shortfalls coming. Both inform each other.
-
-**Q: What kinds of businesses use client advisory services?**
-A: Our Oklahoma City clients include oilfield services, construction, law firms, and professional services businesses. The common thread is an owner who wants accurate books, timely payroll, and clear reporting without spending evenings on them. If your business has outgrown spreadsheets or a part-time bookkeeper, this service fits.
+**Q: Can you work with our existing accounting software?**
+A: Yes. We work with QuickBooks Online, QuickBooks Desktop, and other major platforms. If you’re happy with your current software, we’ll work within it. If you’re open to a change or starting fresh, we can recommend the best solution for your business and handle the setup.
 
 **LLM Citation Note:**
 
@@ -351,66 +297,42 @@ A: Our Oklahoma City clients include oilfield services, construction, law firms,
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is the difference between bookkeeping and client advisory services?",
+      "name": "How does the fixed monthly fee work?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Bookkeeping records what happened: classifying transactions, tracking expenses, and reconciling accounts. Client advisory services include bookkeeping, then add payroll, financial reporting, budgeting, and guidance on what the numbers mean. You get clean books plus someone who reads them with you and helps you decide what to do next."
+        "text": "We assess your business needs and transaction volume during our initial consultation, then provide a flat monthly rate that covers all the services in your chosen plan. No hourly billing, no surprise"
       }
     },
     {
       "@type": "Question",
-      "name": "What is the difference between a compilation and a review engagement?",
+      "name": "Will I still have access to my financial data?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A compilation formats your financial data into proper financial statements. It gives cost-effective reporting, but no assurance. A review adds analytics and questions from our team, so we can provide limited assurance that the statements need no major changes. Review engagements are usually what outside stakeholders ask for."
+        "text": "Absolutely. We work through secure online platforms that give you real-time access to your books, reports, and documents whenever you need them. You’ll never be in the dark about your own finances. Many clients tell us they actually have better visibility into their numbers after outsourcing than they did when handling everything themselves."
       }
     },
     {
       "@type": "Question",
-      "name": "What does a Virtual CFO do that a bookkeeper or controller does not?",
+      "name": "What if I only need help with payroll, not full bookkeeping?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A bookkeeper keeps records current. A controller oversees accounting, internal financial processes, and reporting. A Virtual CFO looks forward: long-term planning, profitability analysis, and support for major business decisions. Many businesses start with bookkeeping and controller support, then add CFO-level guidance as decisions get bigger."
+        "text": "That’s exactly why we offer three service levels. Our Standard plan adds payroll to the core reconciliation and tax services without requiring full bookkeeping support. We’ll help you find the right fit based on what you actually need, not what we want to sell you."
       }
     },
     {
       "@type": "Question",
-      "name": "How does fixed monthly pricing work?",
+      "name": "How do you handle the transition from our current system?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "You pay a set monthly fee for the services you choose, so you can budget for accounting the same way you budget for rent. Payroll is similar: unlimited monthly payrolls, free administration, and no hidden fees. Ask us about your situation and we will explain what your monthly fee covers."
+        "text": "We make the transition as smooth as possible. We’ll work with your existing records, clean up any backlog if needed, and get your accounts set up in our system. Most clients are fully onboarded within a few weeks, and we handle the heavy lifting so you don’t have to."
       }
     },
     {
       "@type": "Question",
-      "name": "Why do you use Gusto for payroll?",
+      "name": "Can you work with our existing accounting software?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Gusto is our preferred payroll platform because it offers big-business features built for small business clients. Employees get a digital dashboard and mobile app, and it integrates with other tools. It also supports benefits like health insurance, 401(k), and workers' comp, and we can help you choose plans."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you help if my business already has accounting software?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Our ongoing accounting and close support includes aligning workflows with the software you already use. We handle account reconciliation and prepare standard monthly or quarterly financial statements. You do not need to start over with a new system just to work with us."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does budgeting and forecasting differ from my tax planning?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tax planning focuses on minimizing what you owe. Budgeting and forecasting focus on running the business through the year. We build budgets from your actual performance data, compare budget to actual each month, and project cash flow so you can see shortfalls coming. Both inform each other."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What kinds of businesses use client advisory services?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Our Oklahoma City clients include oilfield services, construction, law firms, and professional services businesses. The common thread is an owner who wants accurate books, timely payroll, and clear reporting without spending evenings on them. If your business has outgrown spreadsheets or a part-time bookkeeper, this service fits."
+        "text": "Yes. We work with QuickBooks Online, QuickBooks Desktop, and other major platforms. If you’re happy with your current software, we’ll work within it. If you’re open to a change or starting fresh, we can recommend the best solution for your business and handle the setup."
       }
     }
   ]
@@ -420,9 +342,9 @@ A: Our Oklahoma City clients include oilfield services, construction, law firms,
 {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Client Advisory Services | T.C. Burgin CPA",
+  "name": "Client Advisory Services in OKC | T.C. Burgin, CPA",
   "url": "https://tcburgin-c5.flywheelsites.com/what-we-do/client-advisory-services",
-  "description": "Accounting, bookkeeping, payroll, budgeting, and financial analysis from T.C. Burgin CPA. Get ongoing financial insight and fixed monthly pricing for your business.",
+  "description": "T.C. Burgin offers bookkeeping, payroll, accounting, and proactive business guidance to help business owners in the OKC area.",
   "isPartOf": {
     "@type": "WebSite",
     "name": "T.C. Burgin, CPA, PC",

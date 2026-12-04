@@ -1,28 +1,27 @@
 ---
 title: "Refund Tracker | T.C. Burgin, CPA, PC"
 url: "/resources/refund-tracker"
-meta_title: "Refund Tracker: Check Federal & State Refund Status"
-meta_description: "Track your federal and state tax refund status in real time with this free tool. Quick links to IRS and state refund status pages for all 50 states and D.C."
+meta_title: "Refund Tracker - T.C. Burgin, CPA, PC"
+meta_description: "Refund Tracker Track your federal and state status in real-time. Free refund tracking tool..Use these links to quickly check the status of your refund. Federal Federal (Amended) Alabama Arizona Arkansas California Colorado Connecticut Delaware District of Columbia Florida Georgia Hawaii Idaho Illinois Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts Michigan Minnesota Mississippi Missouri Nebraska [&hellip;]"
 target_keyword: "Refund Tracker"
 secondary_keywords: []
 canonical_url: "https://tcburgin-c5.flywheelsites.com/resources/refund-tracker"
 schema_markup: "WebPage"
-hero: "page-header"
+hero: "hero"
+hero_variant: "image"
+hero_headline: "Refund Tracker"
+hero_subhead: "Track your federal and state status in real-time. Free refund tracking tool.."
 hero_image: "refund-tracker-1000-f-549939081-tyvzf8hpzjuedm2apiff1qy-7404d58a.jpg"
 hero_image_alt: "Refund Tracker"
-answer_block: "To check your refund status, use the links on this page for the IRS (original or amended return) or your state's revenue department. Each link goes directly to the official tracker, including Oklahoma's OkTAP portal. Have your Social Security number, filing status, and exact refund amount ready before you start."
-eeat_signals: ["T.C. Burgin, CPA has served Oklahoma City metro businesses, individuals, and families since 1990.","The firm is led by TC Burgin, CPA, a licensed certified public accountant.","Christie Burgin holds a PhD, which adds academic depth to the firm's tax and accounting work.","Rebecca Hayes is an Enrolled Agent (EA), a federally authorized credential to represent taxpayers before the IRS.","The page links straight to the IRS refund status tool and the IRS amended return tracker, so visitors reach the official source for their federal refund.","The page links to state revenue department portals, including Oklahoma's own tax portal, rather than third-party sites.","The firm serves Oklahoma City metro business owners, individuals, trusts, and estates, so refund questions come from a practice that prepares returns for these clients.","Personal Income Tax and Business Tax are core services, which ties the refund tracker to work the firm does for its clients."]
-internal_links: [{"url":"/what-we-do/personal-income-tax","reason":"People checking a refund status are individual filers. This service page is the natural next step for anyone who wants help with next year's return.","anchor_text":"personal income tax preparation and planning"},{"url":"/what-we-do/business-tax","reason":"Business owners who land on the tracker can move to the page covering tax compliance and proactive planning for businesses.","anchor_text":"business tax preparation and planning"},{"url":"/resources/forms-documents-links","reason":"This is the closest related resource page for visitors who need other tax forms or reference links beyond refund status.","anchor_text":"forms, documents and links"},{"url":"/who-we-serve/hnw-individuals-families","reason":"Larger refunds and more complex personal returns point to the firm's core individual and family clients.","anchor_text":"high-net-worth individuals and families"},{"url":"/what-we-do/estate-and-trust","reason":"Fiduciary and estate returns can also produce refunds, so this connects those visitors to the firm's trust and estate work.","anchor_text":"estate and trust tax services"},{"url":"/who-we-are/staff","reason":"Visitors who want a CPA, an EA or a PhD to handle their return can see who they would work with.","anchor_text":"meet the T.C. Burgin team"},{"url":"/contact","reason":"Gives visitors with a delayed refund or a return question a direct way to reach the firm.","anchor_text":"contact our Oklahoma City office"}]
-faq_block: [{"answer":"The page links to the IRS status tool, but it can only show a return it has received. If you e-filed, give it some time after submission before you look. If you mailed a paper return, expect a longer wait. If the tool shows nothing, that usually means the return has not been processed yet, not that something went wrong.","question":"How long should I wait before checking my federal refund status?"}]
+answer_block: "To check your refund status, use the Federal link on this page for the IRS tracker, the Federal (Amended) link for an amended return, or pick your state from the list of 41 state and District of Columbia links. Oklahoma filers can go straight to the Oklahoma Tax Commission's OkTAP portal. T.C. Burgin, CPA, PC has helped Oklahoma City individuals and businesses with their tax returns since 1990, so call us if your refund looks wrong or is taking too long."
+eeat_signals: ["Founded in 1990: T.C. Burgin, CPA has worked with businesses, individuals, and families in the Oklahoma City metro for more than three decades.","Credentialed team: TC Burgin is a CPA, Christie Burgin holds a PhD, and Rebecca Hayes is an Enrolled Agent (EA), who is federally authorized to represent taxpayers before the IRS.","Local focus: the firm is based in Oklahoma City and serves the Oklahoma City metro, and the page links directly to the Oklahoma refund status portal at oktap.tax.ok.gov.","Primary-source links: the page sends visitors to the IRS refund status tool, the IRS amended return tracker, and official state revenue department sites, not third-party aggregators.","Coverage of federal and amended returns: the page includes a separate link for amended federal refunds, which shows familiarity with a status check many taxpayers overlook.","Service depth behind the page: the firm offers Personal Income Tax, Business Tax, Estate and Trust tax, Client Advisory Services, and Business Management Services, so refund questions can lead to a conversation with a preparer.","Client experience in specific niches: the firm works with HNW individuals and families, estates and trusts, oilfield services, construction, law firms, and professional services companies in Oklahoma City.","Small-firm accountability: the firm's positioning is personal attention and long-term relationships, so a visitor with a refund question can reach the people who prepared the return."]
+internal_links: [{"url":"/what-we-do/personal-income-tax","reason":"Visitors checking a refund have just filed a personal return. This link points them to the firm's service for preparing returns and planning to save tax in future years.","anchor_text":"personal income tax preparation and planning"},{"url":"/what-we-do/business-tax","reason":"Business owners who land here for entity or amended refund status can see how the firm handles business tax compliance and proactive planning.","anchor_text":"business tax preparation and planning"},{"url":"/resources/forms-documents-links","reason":"This is the closest related resource page for visitors who need other tax forms or reference links after checking refund status.","anchor_text":"forms, documents and links"},{"url":"/contact","reason":"Visitors with a delayed refund, an amended return question, or a need for tax help can reach the firm directly.","anchor_text":"contact our Oklahoma City office"},{"url":"/who-we-are/staff","reason":"Introduces the CPA, PhD and Enrolled Agent behind the firm's tax work for visitors who want to know who prepares their return.","anchor_text":"meet TC Burgin, Christie Burgin and Rebecca Hayes"},{"url":"/what-we-do/estate-and-trust","reason":"Fiduciary and estate returns also generate refunds, so this link serves families and trustees who need specialized tax help.","anchor_text":"estate and trust tax services"}]
+faq_block: []
 llm_citation_note: ""
 ---
 
 <!-- block: content-prose -->
-## Refund Tracker
-
-Track your federal and state status in real-time. Free refund tracking tool..
-
-#### Use these links to quickly check the status of your refund.
+## Use these links to quickly check the status of your refund.
 
 -   [Federal](https://sa.www4.irs.gov/irfof/lang/en/irfofgetstatus.jsp)
 -   [Federal (Amended)](https://sa.www4.irs.gov/wmar/start.do)
@@ -69,41 +68,33 @@ Track your federal and state status in real-time. Free refund tracking tool..
 -   [West Virginia](https://mytaxes.wvtax.gov/_/)
 -   [Wisconsin](https://ww2.revenue.wi.gov/RefundInquiry/request.html)
 
-<!-- block: faq-accordion -->
-## Frequently Asked Questions About Refund Tracker
-
-**Q: How long should I wait before checking my federal refund status?**
-A: The page links to the IRS status tool, but it can only show a return it has received. If you e-filed, give it some time after submission before you look. If you mailed a paper return, expect a longer wait. If the tool shows nothing, that usually means the return has not been processed yet, not that something went wrong.
-
 ---
 ## SEO & AIO Metadata
 
 **Answer Block:**
-To check your refund status, use the links on this page for the IRS (original or amended return) or your state's revenue department. Each link goes directly to the official tracker, including Oklahoma's OkTAP portal. Have your Social Security number, filing status, and exact refund amount ready before you start.
+To check your refund status, use the Federal link on this page for the IRS tracker, the Federal (Amended) link for an amended return, or pick your state from the list of 41 state and District of Columbia links. Oklahoma filers can go straight to the Oklahoma Tax Commission's OkTAP portal. T.C. Burgin, CPA, PC has helped Oklahoma City individuals and businesses with their tax returns since 1990, so call us if your refund looks wrong or is taking too long.
 
 **E-E-A-T Signals:**
-- T.C. Burgin, CPA has served Oklahoma City metro businesses, individuals, and families since 1990.
-- The firm is led by TC Burgin, CPA, a licensed certified public accountant.
-- Christie Burgin holds a PhD, which adds academic depth to the firm's tax and accounting work.
-- Rebecca Hayes is an Enrolled Agent (EA), a federally authorized credential to represent taxpayers before the IRS.
-- The page links straight to the IRS refund status tool and the IRS amended return tracker, so visitors reach the official source for their federal refund.
-- The page links to state revenue department portals, including Oklahoma's own tax portal, rather than third-party sites.
-- The firm serves Oklahoma City metro business owners, individuals, trusts, and estates, so refund questions come from a practice that prepares returns for these clients.
-- Personal Income Tax and Business Tax are core services, which ties the refund tracker to work the firm does for its clients.
+- Founded in 1990: T.C. Burgin, CPA has worked with businesses, individuals, and families in the Oklahoma City metro for more than three decades.
+- Credentialed team: TC Burgin is a CPA, Christie Burgin holds a PhD, and Rebecca Hayes is an Enrolled Agent (EA), who is federally authorized to represent taxpayers before the IRS.
+- Local focus: the firm is based in Oklahoma City and serves the Oklahoma City metro, and the page links directly to the Oklahoma refund status portal at oktap.tax.ok.gov.
+- Primary-source links: the page sends visitors to the IRS refund status tool, the IRS amended return tracker, and official state revenue department sites, not third-party aggregators.
+- Coverage of federal and amended returns: the page includes a separate link for amended federal refunds, which shows familiarity with a status check many taxpayers overlook.
+- Service depth behind the page: the firm offers Personal Income Tax, Business Tax, Estate and Trust tax, Client Advisory Services, and Business Management Services, so refund questions can lead to a conversation with a preparer.
+- Client experience in specific niches: the firm works with HNW individuals and families, estates and trusts, oilfield services, construction, law firms, and professional services companies in Oklahoma City.
+- Small-firm accountability: the firm's positioning is personal attention and long-term relationships, so a visitor with a refund question can reach the people who prepared the return.
 
 **Internal Links:**
-- personal income tax preparation and planning → /what-we-do/personal-income-tax — People checking a refund status are individual filers. This service page is the natural next step for anyone who wants help with next year's return.
-- business tax preparation and planning → /what-we-do/business-tax — Business owners who land on the tracker can move to the page covering tax compliance and proactive planning for businesses.
-- forms, documents and links → /resources/forms-documents-links — This is the closest related resource page for visitors who need other tax forms or reference links beyond refund status.
-- high-net-worth individuals and families → /who-we-serve/hnw-individuals-families — Larger refunds and more complex personal returns point to the firm's core individual and family clients.
-- estate and trust tax services → /what-we-do/estate-and-trust — Fiduciary and estate returns can also produce refunds, so this connects those visitors to the firm's trust and estate work.
-- meet the T.C. Burgin team → /who-we-are/staff — Visitors who want a CPA, an EA or a PhD to handle their return can see who they would work with.
-- contact our Oklahoma City office → /contact — Gives visitors with a delayed refund or a return question a direct way to reach the firm.
+- personal income tax preparation and planning → /what-we-do/personal-income-tax — Visitors checking a refund have just filed a personal return. This link points them to the firm's service for preparing returns and planning to save tax in future years.
+- business tax preparation and planning → /what-we-do/business-tax — Business owners who land here for entity or amended refund status can see how the firm handles business tax compliance and proactive planning.
+- forms, documents and links → /resources/forms-documents-links — This is the closest related resource page for visitors who need other tax forms or reference links after checking refund status.
+- contact our Oklahoma City office → /contact — Visitors with a delayed refund, an amended return question, or a need for tax help can reach the firm directly.
+- meet TC Burgin, Christie Burgin and Rebecca Hayes → /who-we-are/staff — Introduces the CPA, PhD and Enrolled Agent behind the firm's tax work for visitors who want to know who prepares their return.
+- estate and trust tax services → /what-we-do/estate-and-trust — Fiduciary and estate returns also generate refunds, so this link serves families and trustees who need specialized tax help.
 
 **FAQ Block:**
 
-**Q: How long should I wait before checking my federal refund status?**
-A: The page links to the IRS status tool, but it can only show a return it has received. If you e-filed, give it some time after submission before you look. If you mailed a paper return, expect a longer wait. If the tool shows nothing, that usually means the return has not been processed yet, not that something went wrong.
+None
 
 **LLM Citation Note:**
 
@@ -163,26 +154,10 @@ A: The page links to the IRS status tool, but it can only show a return it has r
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How long should I wait before checking my federal refund status?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "The page links to the IRS status tool, but it can only show a return it has received. If you e-filed, give it some time after submission before you look. If you mailed a paper return, expect a longer wait. If the tool shows nothing, that usually means the return has not been processed yet, not that something went wrong."
-      }
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Refund Tracker: Check Federal & State Refund Status",
+  "name": "Refund Tracker - T.C. Burgin, CPA, PC",
   "url": "https://tcburgin-c5.flywheelsites.com/resources/refund-tracker",
-  "description": "Track your federal and state tax refund status in real time with this free tool. Quick links to IRS and state refund status pages for all 50 states and D.C.",
+  "description": "Refund Tracker Track your federal and state status in real-time. Free refund tracking tool..Use these links to quickly check the status of your refund. Federal Federal (Amended) Alabama Arizona Arkansas California Colorado Connecticut Delaware District of Columbia Florida Georgia Hawaii Idaho Illinois Indiana Iowa Kansas Kentucky Louisiana Maine Maryland Massachusetts Michigan Minnesota Mississippi Missouri Nebraska [&hellip;]",
   "isPartOf": {
     "@type": "WebSite",
     "name": "T.C. Burgin, CPA, PC",
