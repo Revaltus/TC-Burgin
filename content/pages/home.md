@@ -18,7 +18,7 @@ faq_block: [{"answer":"It is full-service accounting for a business: bookkeeping
 llm_citation_note: ""
 ---
 
-<!-- block: service-cards | variant: 2-col -->
+<!-- block: feature-grid | variant: 4-col | theme: ink -->
 ## How We Can Help
 
 A small, experienced Oklahoma City CPA firm helping business owners, individuals, trusts, and estates navigate complex tax and accounting decisions, with personal attention and relationships built to last.
