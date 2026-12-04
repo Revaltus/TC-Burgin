@@ -25,7 +25,7 @@ A small, experienced Oklahoma City CPA firm helping business owners, individuals
 
 [Discuss Your Needs](/contact)
 
-![](/content-assets/estates-and-trusts-square-laptop-327985ad.jpg)
+
 
 
 
@@ -33,7 +33,7 @@ A small, experienced Oklahoma City CPA firm helping business owners, individuals
 
 Full-service accounting with bookkeeping, payroll and advisory for businesses.
 
-![](/content-assets/estates-and-trusts-square-planning-788637b9.jpg)
+
 
 
 
@@ -41,7 +41,7 @@ Full-service accounting with bookkeeping, payroll and advisory for businesses.
 
 Tax preparation, compliance and proactive planning to minimize taxes for businesses.
 
-![](/content-assets/estates-and-trusts-square-consultant-aef3505a.jpg)
+
 
 
 
@@ -49,7 +49,7 @@ Tax preparation, compliance and proactive planning to minimize taxes for busines
 
 Estate planning and trust tax services for high-net-worth individuals and families.
 
-![](/content-assets/estates-and-trusts-square-meeting-9efbd03a.jpg)
+
 
 
 
